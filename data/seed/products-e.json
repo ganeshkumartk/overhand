@@ -1,0 +1,3240 @@
+[
+ {
+  "slug": "printed-bandana",
+  "name": "Printed cotton bandana",
+  "category": "socks",
+  "range": "everyday",
+  "blurb": "A square cotton bandana for rides, runs and offsite days.",
+  "body": "Printed in one or two colours. It folds flat into a welcome kit or event envelope.",
+  "prices": [
+   [
+    100,
+    75
+   ],
+   [
+    250,
+    62
+   ],
+   [
+    500,
+    52
+   ],
+   [
+    1000,
+    44
+   ],
+   [
+    2500,
+    38
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-printed-bandana"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#b3262d"
+   ],
+   [
+    "Blue",
+    "#2f5d8a"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "sublimation"
+  ],
+  "spec": {
+   "Size": "55 x 55 cm",
+   "Fabric": "Cotton"
+  },
+  "tags": [
+   "bandana",
+   "event",
+   "outdoor",
+   "season:holi",
+   "season:independence"
+  ],
+  "active": true
+ },
+ {
+  "slug": "printed-silk-finish-scarf",
+  "name": "Printed satin scarf",
+  "category": "socks",
+  "range": "everyday",
+  "blurb": "A light printed scarf with a silk-like finish.",
+  "body": "Choose a stock floral or have your own artwork printed edge to edge. It is polyester satin, not silk.",
+  "prices": [
+   [
+    25,
+    390
+   ],
+   [
+    50,
+    345
+   ],
+   [
+    100,
+    310
+   ],
+   [
+    250,
+    275
+   ],
+   [
+    500,
+    245
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-printed-silk-finish-scarf"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Yellow",
+    "#e5c23a"
+   ],
+   [
+    "Blue",
+    "#2f5d8a"
+   ],
+   [
+    "Pink",
+    "#e3a1b0"
+   ]
+  ],
+  "marks": [
+   "sublimation",
+   "woven label"
+  ],
+  "spec": {
+   "Size": "90 x 90 cm",
+   "Fabric": "Polyester satin"
+  },
+  "tags": [
+   "scarf",
+   "womens",
+   "festive",
+   "season:womensday",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "striped-woven-muffler",
+  "name": "Striped woven muffler",
+  "category": "socks",
+  "range": "everyday",
+  "blurb": "A soft striped muffler with fringed ends.",
+  "body": "A winter gift that suits men and women. Add a woven label at one end or send it in a printed sleeve.",
+  "prices": [
+   [
+    25,
+    650
+   ],
+   [
+    50,
+    590
+   ],
+   [
+    100,
+    540
+   ],
+   [
+    250,
+    495
+   ],
+   [
+    500,
+    460
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-striped-woven-muffler"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ],
+   [
+    "Grey",
+    "#8d8f91"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "paper band",
+   "embroidery"
+  ],
+  "spec": {
+   "Length": "180 cm",
+   "Fabric": "Acrylic wool blend"
+  },
+  "tags": [
+   "muffler",
+   "scarf",
+   "winter",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "sport-wrap-sunglasses",
+  "name": "Sports sunglasses",
+  "category": "socks",
+  "range": "everyday",
+  "blurb": "Wraparound shades for runs, rides and sports day.",
+  "body": "A light plastic frame with tinted lenses. A small print goes on the side arm.",
+  "prices": [
+   [
+    100,
+    190
+   ],
+   [
+    250,
+    165
+   ],
+   [
+    500,
+    145
+   ],
+   [
+    1000,
+    128
+   ],
+   [
+    2500,
+    112
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-sport-wrap-sunglasses"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Blue",
+    "#2f5d8a"
+   ],
+   [
+    "Red",
+    "#b3262d"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Frame": "Polycarbonate",
+   "Protection": "UV400, confirm with supplier"
+  },
+  "tags": [
+   "sunglasses",
+   "sports",
+   "event",
+   "season:holi",
+   "season:independence"
+  ],
+  "active": true
+ },
+ {
+  "slug": "classic-dark-sunglasses",
+  "name": "Classic dark sunglasses",
+  "category": "socks",
+  "range": "everyday",
+  "blurb": "A simple black frame with dark lenses, in a soft pouch.",
+  "body": "A safe shape for a mixed team at offsites. Brand the pouch or the side arm.",
+  "prices": [
+   [
+    25,
+    420
+   ],
+   [
+    50,
+    375
+   ],
+   [
+    100,
+    335
+   ],
+   [
+    250,
+    299
+   ],
+   [
+    500,
+    270
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-classic-dark-sunglasses"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Brown",
+    "#6b4a32"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving",
+   "deboss"
+  ],
+  "spec": {
+   "Frame": "Plastic",
+   "Includes": "Soft pouch",
+   "Protection": "UV400, confirm with supplier"
+  },
+  "tags": [
+   "sunglasses",
+   "offsite",
+   "travel",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "metal-square-aviators",
+  "name": "Metal aviator sunglasses",
+  "category": "socks",
+  "range": "everyday",
+  "blurb": "A metal frame aviator in a hard case, for senior gifts.",
+  "body": "A premium pick for leadership and client gifting. Engrave the case, and the arm if the supplier allows it.",
+  "prices": [
+   [
+    25,
+    1850
+   ],
+   [
+    50,
+    1700
+   ],
+   [
+    100,
+    1550
+   ],
+   [
+    250,
+    1420
+   ],
+   [
+    500,
+    1300
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-metal-square-aviators"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Gold",
+    "#c2a14d"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Frame": "Metal",
+   "Includes": "Hard case and cloth",
+   "Lens": "Polarised, confirm with supplier"
+  },
+  "tags": [
+   "sunglasses",
+   "premium",
+   "client",
+   "season:diwali",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "basic-skipping-rope",
+  "name": "Skipping rope",
+  "category": "fitness",
+  "range": "everyday",
+  "blurb": "A light skipping rope with plastic handles.",
+  "body": "An easy wellness day giveaway that packs small. The print area on the handle is narrow.",
+  "prices": [
+   [
+    100,
+    95
+   ],
+   [
+    250,
+    82
+   ],
+   [
+    500,
+    70
+   ],
+   [
+    1000,
+    60
+   ],
+   [
+    2500,
+    52
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-basic-skipping-rope"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Blue",
+    "#2f5d8a"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "paper band"
+  ],
+  "spec": {
+   "Length": "2.7 m, adjustable",
+   "Handle": "Plastic"
+  },
+  "tags": [
+   "fitness",
+   "rope",
+   "giveaway",
+   "season:newyear",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "spring-hand-grip",
+  "name": "Spring hand grip",
+  "category": "fitness",
+  "range": "everyday",
+  "blurb": "A small grip trainer that lives in a desk drawer.",
+  "body": "Cheap, useful and light to courier to remote staff. Printing is limited to the handle or the sleeve.",
+  "prices": [
+   [
+    100,
+    110
+   ],
+   [
+    250,
+    96
+   ],
+   [
+    500,
+    84
+   ],
+   [
+    1000,
+    74
+   ],
+   [
+    2500,
+    66
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-spring-hand-grip"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Green",
+    "#3f6b4a"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "paper band"
+  ],
+  "spec": {
+   "Resistance": "Fixed, medium",
+   "Handle": "Foam grip"
+  },
+  "tags": [
+   "fitness",
+   "grip",
+   "desk",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "resistance-tube-handles",
+  "name": "Resistance tube with handles",
+  "category": "fitness",
+  "range": "everyday",
+  "blurb": "A stretch tube with two padded handles and a pouch.",
+  "body": "A full body workout tool that fits in a laptop bag. Brand the pouch.",
+  "prices": [
+   [
+    50,
+    265
+   ],
+   [
+    100,
+    240
+   ],
+   [
+    250,
+    210
+   ],
+   [
+    500,
+    185
+   ],
+   [
+    1000,
+    165
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-resistance-tube-handles"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "woven label"
+  ],
+  "spec": {
+   "Set": "1 tube, 2 handles",
+   "Material": "Latex with foam grip",
+   "Includes": "Pouch"
+  },
+  "tags": [
+   "fitness",
+   "resistance",
+   "travel",
+   "season:newyear",
+   "season:womensday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cotton-gym-towel",
+  "name": "Cotton gym towel",
+  "category": "fitness",
+  "range": "everyday",
+  "blurb": "A rolled cotton hand towel sized for the gym.",
+  "body": "Embroider the logo on one corner. Darker shades hide wear better.",
+  "prices": [
+   [
+    100,
+    180
+   ],
+   [
+    250,
+    160
+   ],
+   [
+    500,
+    145
+   ],
+   [
+    1000,
+    130
+   ],
+   [
+    2500,
+    118
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-cotton-gym-towel"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8d8f91"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "40 x 70 cm",
+   "Fabric": "Cotton terry"
+  },
+  "tags": [
+   "towel",
+   "gym",
+   "sports",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "protein-shaker-bottle",
+  "name": "Shaker bottle",
+  "category": "fitness",
+  "range": "everyday",
+  "blurb": "A leak resistant shaker with measure marks.",
+  "body": "Popular for gym memberships and sports weeks. Wash before first use.",
+  "prices": [
+   [
+    100,
+    145
+   ],
+   [
+    250,
+    128
+   ],
+   [
+    500,
+    112
+   ],
+   [
+    1000,
+    98
+   ],
+   [
+    2500,
+    86
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-protein-shaker-bottle"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Orange",
+    "#d9742b"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Capacity": "700 ml",
+   "Material": "Food grade plastic"
+  },
+  "tags": [
+   "shaker",
+   "gym",
+   "sports",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "rolled-yoga-mat",
+  "name": "Yoga mat with strap",
+  "category": "fitness",
+  "range": "everyday",
+  "blurb": "A cushioned mat with a carry strap.",
+  "body": "Fits Yoga Day in June as well as wellness kits. Print on the mat corner or on the strap.",
+  "prices": [
+   [
+    25,
+    520
+   ],
+   [
+    50,
+    470
+   ],
+   [
+    100,
+    425
+   ],
+   [
+    250,
+    385
+   ],
+   [
+    500,
+    350
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-rolled-yoga-mat"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#b3262d"
+   ],
+   [
+    "Green",
+    "#3f6b4a"
+   ],
+   [
+    "Blue",
+    "#2f5d8a"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "woven label"
+  ],
+  "spec": {
+   "Size": "183 x 61 cm",
+   "Thickness": "6 mm",
+   "Material": "TPE"
+  },
+  "tags": [
+   "yoga",
+   "mat",
+   "wellness",
+   "season:newyear",
+   "season:womensday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "textured-foam-roller",
+  "name": "Textured foam roller",
+  "category": "fitness",
+  "range": "everyday",
+  "blurb": "A ridged roller for stiff backs and legs.",
+  "body": "Useful for running clubs and sports teams. It is bulky, so check courier cost for home delivery.",
+  "prices": [
+   [
+    25,
+    620
+   ],
+   [
+    50,
+    560
+   ],
+   [
+    100,
+    510
+   ],
+   [
+    250,
+    465
+   ],
+   [
+    500,
+    425
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-textured-foam-roller"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Blue",
+    "#2f5d8a"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "paper band"
+  ],
+  "spec": {
+   "Length": "33 cm",
+   "Core": "Hollow plastic with foam"
+  },
+  "tags": [
+   "fitness",
+   "recovery",
+   "sports",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "badminton-racket-set",
+  "name": "Badminton set",
+  "category": "fitness",
+  "range": "everyday",
+  "blurb": "Two rackets, shuttles and a carry cover.",
+  "body": "A shared gift for families or team play. Brand the cover, not the strings.",
+  "prices": [
+   [
+    25,
+    890
+   ],
+   [
+    50,
+    820
+   ],
+   [
+    100,
+    750
+   ],
+   [
+    250,
+    690
+   ],
+   [
+    500,
+    630
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-badminton-racket-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Orange",
+    "#d9742b"
+   ],
+   [
+    "Blue",
+    "#2f5d8a"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "embroidery"
+  ],
+  "spec": {
+   "Set": "2 rackets, 3 shuttles, cover",
+   "Frame": "Aluminium"
+  },
+  "tags": [
+   "badminton",
+   "sports",
+   "outdoor",
+   "season:republicday",
+   "season:pongal"
+  ],
+  "active": true
+ },
+ {
+  "slug": "hex-dumbbell-pair",
+  "name": "Hex dumbbell pair, 5 kg",
+  "category": "fitness",
+  "range": "everyday",
+  "blurb": "Two rubber coated 5 kg dumbbells.",
+  "body": "A premium home fitness gift. Heavy to ship, so plan one drop to the office where possible.",
+  "prices": [
+   [
+    25,
+    2300
+   ],
+   [
+    50,
+    2150
+   ],
+   [
+    100,
+    1990
+   ],
+   [
+    250,
+    1850
+   ],
+   [
+    500,
+    1720
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-hex-dumbbell-pair"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "5 kg each",
+   "Coating": "Rubber",
+   "Handle": "Chrome steel"
+  },
+  "tags": [
+   "dumbbell",
+   "home gym",
+   "premium",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "tinned-lip-balm",
+  "name": "Lip balm pot",
+  "category": "wellness",
+  "range": "everyday",
+  "blurb": "A small pot of balm for dry office air and winter.",
+  "body": "Low cost and easy to add to any box. Check the expiry date on each batch.",
+  "prices": [
+   [
+    100,
+    65
+   ],
+   [
+    250,
+    55
+   ],
+   [
+    500,
+    46
+   ],
+   [
+    1000,
+    39
+   ],
+   [
+    2500,
+    32
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-tinned-lip-balm"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Cream",
+    "#efe6d3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Fill": "8 g",
+   "Shelf life": "Confirm with batch"
+  },
+  "tags": [
+   "lip balm",
+   "self care",
+   "giveaway",
+   "season:womensday",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "herbal-soap-bars",
+  "name": "Handmade soap set of 4",
+  "category": "wellness",
+  "range": "everyday",
+  "blurb": "Four handmade bars with different herbs and oils.",
+  "body": "Tie them with a printed band for a festive pack. Scents can be mixed to your list.",
+  "prices": [
+   [
+    50,
+    320
+   ],
+   [
+    100,
+    285
+   ],
+   [
+    250,
+    255
+   ],
+   [
+    500,
+    230
+   ],
+   [
+    1000,
+    205
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-herbal-soap-bars"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Cream",
+    "#efe6d3"
+   ],
+   [
+    "Brown",
+    "#6b4a32"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Set": "4 bars",
+   "Weight": "80 g each"
+  },
+  "tags": [
+   "soap",
+   "handmade",
+   "festive",
+   "season:diwali",
+   "season:eid"
+  ],
+  "active": true
+ },
+ {
+  "slug": "floral-bath-salts",
+  "name": "Bath salts jar",
+  "category": "wellness",
+  "range": "everyday",
+  "blurb": "Bath or foot soak salts with dried petals in a glass jar.",
+  "body": "Put your name on the label and lid tag. It works as a foot soak where there is no tub.",
+  "prices": [
+   [
+    100,
+    190
+   ],
+   [
+    250,
+    170
+   ],
+   [
+    500,
+    150
+   ],
+   [
+    1000,
+    135
+   ],
+   [
+    2500,
+    120
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-floral-bath-salts"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Pink",
+    "#e3a1b0"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "foil",
+   "paper band"
+  ],
+  "spec": {
+   "Weight": "150 g",
+   "Jar": "Glass"
+  },
+  "tags": [
+   "bath salts",
+   "spa",
+   "self care",
+   "season:womensday",
+   "season:holi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "hand-cream-tube",
+  "name": "Hand cream tube",
+  "category": "wellness",
+  "range": "everyday",
+  "blurb": "A travel size hand cream in a plain tube.",
+  "body": "The blank tube takes your own label well. Good for desks and handbags.",
+  "prices": [
+   [
+    100,
+    140
+   ],
+   [
+    250,
+    122
+   ],
+   [
+    500,
+    108
+   ],
+   [
+    1000,
+    95
+   ],
+   [
+    2500,
+    84
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-hand-cream-tube"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Fill": "50 ml",
+   "Pack": "Squeeze tube"
+  },
+  "tags": [
+   "hand cream",
+   "self care",
+   "desk",
+   "season:womensday",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "essential-oil-duo",
+  "name": "Essential oil pair",
+  "category": "wellness",
+  "range": "everyday",
+  "blurb": "Two amber bottles of essential oil for diffusers.",
+  "body": "Common picks are lavender and lemongrass. Do not apply to skin without diluting.",
+  "prices": [
+   [
+    50,
+    390
+   ],
+   [
+    100,
+    350
+   ],
+   [
+    250,
+    315
+   ],
+   [
+    500,
+    285
+   ],
+   [
+    1000,
+    260
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-essential-oil-duo"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Brown",
+    "#6b4a32"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "uv print",
+   "foil"
+  ],
+  "spec": {
+   "Set": "2 x 15 ml",
+   "Bottle": "Amber glass"
+  },
+  "tags": [
+   "essential oil",
+   "aroma",
+   "self care",
+   "season:navratri",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "satin-sleep-mask",
+  "name": "Satin sleep mask",
+  "category": "wellness",
+  "range": "everyday",
+  "blurb": "A soft padded eye mask with an elastic band.",
+  "body": "Suits travel kits and rest week campaigns. Only the mask is included, not the tray items shown.",
+  "prices": [
+   [
+    100,
+    130
+   ],
+   [
+    250,
+    112
+   ],
+   [
+    500,
+    98
+   ],
+   [
+    1000,
+    86
+   ],
+   [
+    2500,
+    75
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-satin-sleep-mask"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Pink",
+    "#e3a1b0"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "screen print"
+  ],
+  "spec": {
+   "Fabric": "Satin",
+   "Strap": "Elastic"
+  },
+  "tags": [
+   "sleep mask",
+   "travel",
+   "self care",
+   "season:womensday",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "stone-face-roller",
+  "name": "Stone face roller",
+  "category": "wellness",
+  "range": "everyday",
+  "blurb": "A double ended stone roller for face massage.",
+  "body": "Comes in a box that can carry a sleeve with your message. Stone colour varies piece to piece.",
+  "prices": [
+   [
+    50,
+    380
+   ],
+   [
+    100,
+    340
+   ],
+   [
+    250,
+    305
+   ],
+   [
+    500,
+    275
+   ],
+   [
+    1000,
+    248
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-stone-face-roller"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Green",
+    "#3f6b4a"
+   ],
+   [
+    "Pink",
+    "#e3a1b0"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Material": "Stone with metal frame",
+   "Ends": "2"
+  },
+  "tags": [
+   "face roller",
+   "spa",
+   "self care",
+   "season:womensday",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "mist-aroma-diffuser",
+  "name": "Electric aroma diffuser",
+  "category": "wellness",
+  "range": "everyday",
+  "blurb": "A plug in diffuser that mists water and a few drops of oil.",
+  "body": "A good desk or home gift for senior staff. Pair it with the oil pair.",
+  "prices": [
+   [
+    25,
+    1150
+   ],
+   [
+    50,
+    1050
+   ],
+   [
+    100,
+    960
+   ],
+   [
+    250,
+    880
+   ],
+   [
+    500,
+    810
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-mist-aroma-diffuser"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8d8f91"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Tank": "About 300 ml",
+   "Power": "Mains adapter or USB, confirm model"
+  },
+  "tags": [
+   "diffuser",
+   "aroma",
+   "premium",
+   "season:diwali",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "waffle-bathrobe",
+  "name": "Cotton bathrobe",
+  "category": "wellness",
+  "range": "everyday",
+  "blurb": "A full length cotton robe with a tie belt.",
+  "body": "A premium gift for leaders and top clients, with a name embroidered on the chest. The photo shows two, price is for one.",
+  "prices": [
+   [
+    25,
+    1750
+   ],
+   [
+    50,
+    1620
+   ],
+   [
+    100,
+    1500
+   ],
+   [
+    250,
+    1390
+   ],
+   [
+    500,
+    1290
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-waffle-bathrobe"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Grey",
+    "#8d8f91"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label"
+  ],
+  "spec": {
+   "Fabric": "Cotton",
+   "Size": "Free, adult"
+  },
+  "tags": [
+   "bathrobe",
+   "premium",
+   "spa",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "playing-card-deck",
+  "name": "Printed playing cards",
+  "category": "games",
+  "range": "everyday",
+  "blurb": "A full deck with your artwork on the backs.",
+  "body": "A low cost gift that gets used at offsites and festivals. The photo shows a standard deck.",
+  "prices": [
+   [
+    100,
+    90
+   ],
+   [
+    250,
+    75
+   ],
+   [
+    500,
+    62
+   ],
+   [
+    1000,
+    52
+   ],
+   [
+    2500,
+    44
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-playing-card-deck"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "foil",
+   "paper band"
+  ],
+  "spec": {
+   "Cards": "52 plus jokers",
+   "Stock": "Coated card",
+   "Case": "Printed tuck box"
+  },
+  "tags": [
+   "cards",
+   "game",
+   "offsite",
+   "season:diwali",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "speed-puzzle-cube",
+  "name": "Three by three puzzle cube",
+  "category": "games",
+  "range": "everyday",
+  "blurb": "The familiar twisting cube, with logo faces on request.",
+  "body": "Print your logo on one or more centre tiles. Good for tech events and desk drops.",
+  "prices": [
+   [
+    100,
+    130
+   ],
+   [
+    250,
+    115
+   ],
+   [
+    500,
+    100
+   ],
+   [
+    1000,
+    88
+   ],
+   [
+    2500,
+    76
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-speed-puzzle-cube"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "5.6 cm",
+   "Material": "ABS plastic"
+  },
+  "tags": [
+   "puzzle",
+   "cube",
+   "desk",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-burr-puzzle",
+  "name": "Wooden interlocking puzzle",
+  "category": "games",
+  "range": "everyday",
+  "blurb": "A take apart and rebuild puzzle in solid wood.",
+  "body": "It sits well on a desk between attempts. Engrave the box or one face.",
+  "prices": [
+   [
+    100,
+    220
+   ],
+   [
+    250,
+    195
+   ],
+   [
+    500,
+    175
+   ],
+   [
+    1000,
+    155
+   ],
+   [
+    2500,
+    138
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-wooden-burr-puzzle"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c9a97c"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Material": "Wood",
+   "Size": "About 8 cm"
+  },
+  "tags": [
+   "puzzle",
+   "wooden",
+   "desk",
+   "season:ganesha",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-labyrinth-box",
+  "name": "Wooden labyrinth game",
+  "category": "games",
+  "range": "everyday",
+  "blurb": "Tilt the board to roll a steel ball through the maze.",
+  "body": "Takes engraving on the side panel. A talking point for a reception or a client desk.",
+  "prices": [
+   [
+    25,
+    850
+   ],
+   [
+    50,
+    780
+   ],
+   [
+    100,
+    710
+   ],
+   [
+    250,
+    650
+   ],
+   [
+    500,
+    590
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-wooden-labyrinth-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c9a97c"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Material": "Wood",
+   "Includes": "Steel balls"
+  },
+  "tags": [
+   "maze",
+   "wooden",
+   "client",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "dot-dominoes-set",
+  "name": "Domino set",
+  "category": "games",
+  "range": "everyday",
+  "blurb": "Colour dot dominoes in a storage tin.",
+  "body": "Easy rules, so families with children can join in. The tin lid carries your print.",
+  "prices": [
+   [
+    50,
+    240
+   ],
+   [
+    100,
+    210
+   ],
+   [
+    250,
+    185
+   ],
+   [
+    500,
+    165
+   ],
+   [
+    1000,
+    148
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-dot-dominoes-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print",
+   "paper band"
+  ],
+  "spec": {
+   "Tiles": "Set size to confirm",
+   "Case": "Tin"
+  },
+  "tags": [
+   "dominoes",
+   "family",
+   "game",
+   "season:pongal",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "tumbling-tower-blocks",
+  "name": "Tumbling tower blocks",
+  "category": "games",
+  "range": "everyday",
+  "blurb": "Stack, pull and try not to topple it.",
+  "body": "A ready icebreaker for team rooms. Engrave a few blocks with values or team names.",
+  "prices": [
+   [
+    50,
+    420
+   ],
+   [
+    100,
+    380
+   ],
+   [
+    250,
+    340
+   ],
+   [
+    500,
+    305
+   ],
+   [
+    1000,
+    275
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-tumbling-tower-blocks"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c9a97c"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Blocks": "54",
+   "Material": "Pine"
+  },
+  "tags": [
+   "blocks",
+   "team",
+   "game",
+   "season:newyear",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "custom-jigsaw-puzzle",
+  "name": "Custom photo jigsaw",
+  "category": "games",
+  "range": "everyday",
+  "blurb": "Your artwork or team photo cut into a jigsaw.",
+  "body": "Send a high resolution image. Boxes can carry a note from the leadership team.",
+  "prices": [
+   [
+    50,
+    380
+   ],
+   [
+    100,
+    335
+   ],
+   [
+    250,
+    300
+   ],
+   [
+    500,
+    270
+   ],
+   [
+    1000,
+    240
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-custom-jigsaw-puzzle"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "sublimation"
+  ],
+  "spec": {
+   "Pieces": "500",
+   "Material": "Board",
+   "Box": "Printed"
+  },
+  "tags": [
+   "jigsaw",
+   "custom",
+   "family",
+   "season:onam",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "folding-ludo-board",
+  "name": "Ludo board set",
+  "category": "games",
+  "range": "everyday",
+  "blurb": "A folding ludo board with pawns and dice.",
+  "body": "A low cost family game for Diwali and summer holidays. The outer face can be branded.",
+  "prices": [
+   [
+    100,
+    160
+   ],
+   [
+    250,
+    140
+   ],
+   [
+    500,
+    122
+   ],
+   [
+    1000,
+    108
+   ],
+   [
+    2500,
+    95
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-folding-ludo-board"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Size": "About 30 cm",
+   "Includes": "16 pawns, 2 dice"
+  },
+  "tags": [
+   "ludo",
+   "board game",
+   "family",
+   "season:diwali",
+   "season:pongal"
+  ],
+  "active": true
+ },
+ {
+  "slug": "full-size-carrom-board",
+  "name": "Carrom board",
+  "category": "games",
+  "range": "everyday",
+  "blurb": "A full size wooden board with coins and striker.",
+  "body": "Suits break rooms and family gifting. It ships as a large parcel, so confirm delivery addresses early.",
+  "prices": [
+   [
+    25,
+    2400
+   ],
+   [
+    50,
+    2250
+   ],
+   [
+    100,
+    2100
+   ],
+   [
+    250,
+    1950
+   ],
+   [
+    500,
+    1800
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-full-size-carrom-board"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c9a97c"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Size": "81 x 81 cm",
+   "Includes": "Coins, striker, powder"
+  },
+  "tags": [
+   "carrom",
+   "board game",
+   "premium",
+   "season:pongal",
+   "season:onam"
+  ],
+  "active": true
+ },
+ {
+  "slug": "dartboard-with-darts",
+  "name": "Dartboard with darts",
+  "category": "games",
+  "range": "everyday",
+  "blurb": "A wall board with six darts for the break room.",
+  "body": "Choose soft tip boards for offices with less space. Brand the carton or add a plate below the board.",
+  "prices": [
+   [
+    25,
+    1300
+   ],
+   [
+    50,
+    1200
+   ],
+   [
+    100,
+    1100
+   ],
+   [
+    250,
+    1000
+   ],
+   [
+    500,
+    920
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-dartboard-with-darts"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Green",
+    "#3f6b4a"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Diameter": "45 cm",
+   "Includes": "6 darts"
+  },
+  "tags": [
+   "darts",
+   "office",
+   "game",
+   "season:republicday",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "bamboo-toothbrush",
+  "name": "Bamboo toothbrush",
+  "category": "eco",
+  "range": "everyday",
+  "blurb": "A toothbrush with a bamboo handle and soft bristles.",
+  "body": "Engrave a name or logo on the handle. The bristles are usually nylon, so remove them before composting.",
+  "prices": [
+   [
+    100,
+    45
+   ],
+   [
+    250,
+    38
+   ],
+   [
+    500,
+    32
+   ],
+   [
+    1000,
+    27
+   ],
+   [
+    2500,
+    22
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-bamboo-toothbrush"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c9a97c"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Handle": "Bamboo",
+   "Bristles": "Soft nylon"
+  },
+  "tags": [
+   "bamboo",
+   "eco",
+   "giveaway",
+   "season:newyear-april",
+   "season:ugadi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "steel-straw-kit",
+  "name": "Steel straw kit",
+  "category": "eco",
+  "range": "everyday",
+  "blurb": "A reusable steel straw with a cleaning brush and pouch.",
+  "body": "Useful for canteen and event kits that are cutting plastic. Only the straw is shown.",
+  "prices": [
+   [
+    100,
+    95
+   ],
+   [
+    250,
+    82
+   ],
+   [
+    500,
+    70
+   ],
+   [
+    1000,
+    60
+   ],
+   [
+    2500,
+    52
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-steel-straw-kit"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8d8f91"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Includes": "Straw, brush, cotton pouch",
+   "Material": "Stainless steel"
+  },
+  "tags": [
+   "straw",
+   "eco",
+   "canteen",
+   "season:holi",
+   "season:ugadi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "bamboo-cutlery-roll",
+  "name": "Bamboo cutlery kit",
+  "category": "eco",
+  "range": "everyday",
+  "blurb": "Spoon, fork, knife and chopsticks in a cloth roll.",
+  "body": "Carry it to lunch or on travel. Print the roll and engrave the spoon if you like.",
+  "prices": [
+   [
+    100,
+    210
+   ],
+   [
+    250,
+    185
+   ],
+   [
+    500,
+    162
+   ],
+   [
+    1000,
+    145
+   ],
+   [
+    2500,
+    130
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-bamboo-cutlery-roll"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c9a97c"
+   ],
+   [
+    "Grey",
+    "#8d8f91"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "laser engraving",
+   "woven label"
+  ],
+  "spec": {
+   "Material": "Bamboo",
+   "Case": "Cotton roll"
+  },
+  "tags": [
+   "bamboo",
+   "cutlery",
+   "travel",
+   "season:ugadi",
+   "season:onam"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cork-coaster-set",
+  "name": "Cork coaster set",
+  "category": "eco",
+  "range": "everyday",
+  "blurb": "Four round cork coasters tied with a band.",
+  "body": "Cork takes a single colour print or a burnt mark well. The glass is not included.",
+  "prices": [
+   [
+    100,
+    120
+   ],
+   [
+    250,
+    105
+   ],
+   [
+    500,
+    92
+   ],
+   [
+    1000,
+    80
+   ],
+   [
+    2500,
+    70
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-cork-coaster-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c9a97c"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Set": "4",
+   "Diameter": "9 cm"
+  },
+  "tags": [
+   "cork",
+   "coaster",
+   "desk",
+   "season:ugadi",
+   "season:independence"
+  ],
+  "active": true
+ },
+ {
+  "slug": "seedling-grow-kit",
+  "name": "Seed starter kit",
+  "category": "eco",
+  "range": "everyday",
+  "blurb": "Plantable pots, soil discs and seeds in one small box.",
+  "body": "Good for Environment Day in June and green campaigns. Seed choice depends on season and city.",
+  "prices": [
+   [
+    100,
+    180
+   ],
+   [
+    250,
+    160
+   ],
+   [
+    500,
+    142
+   ],
+   [
+    1000,
+    128
+   ],
+   [
+    2500,
+    115
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-seedling-grow-kit"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Brown",
+    "#6b4a32"
+   ],
+   [
+    "Green",
+    "#3f6b4a"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "screen print"
+  ],
+  "spec": {
+   "Includes": "3 pots, soil discs, seed packets",
+   "Pots": "Biodegradable fibre"
+  },
+  "tags": [
+   "seeds",
+   "plant",
+   "eco",
+   "season:ugadi",
+   "season:independence"
+  ],
+  "active": true
+ },
+ {
+  "slug": "plantable-seed-cards",
+  "name": "Plantable seed paper cards",
+  "category": "eco",
+  "range": "everyday",
+  "blurb": "Handmade paper cards with seeds set in the pulp.",
+  "body": "Print your greeting on one side. Recipients soak and plant the card after reading it.",
+  "prices": [
+   [
+    100,
+    38
+   ],
+   [
+    250,
+    31
+   ],
+   [
+    500,
+    26
+   ],
+   [
+    1000,
+    21
+   ],
+   [
+    2500,
+    18
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-plantable-seed-cards"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Cream",
+    "#efe6d3"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "foil"
+  ],
+  "spec": {
+   "Size": "A6",
+   "Paper": "Recycled pulp with seeds",
+   "Envelope": "Included"
+  },
+  "tags": [
+   "seed paper",
+   "cards",
+   "greeting",
+   "season:diwali",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "coconut-shell-bowl",
+  "name": "Coconut shell bowl",
+  "category": "eco",
+  "range": "everyday",
+  "blurb": "A polished bowl made from a real coconut shell.",
+  "body": "Each one differs a little in size and grain. Wash by hand and keep it out of the microwave.",
+  "prices": [
+   [
+    100,
+    230
+   ],
+   [
+    250,
+    205
+   ],
+   [
+    500,
+    182
+   ],
+   [
+    1000,
+    162
+   ],
+   [
+    2500,
+    145
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-coconut-shell-bowl"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Brown",
+    "#6b4a32"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Material": "Coconut shell",
+   "Capacity": "About 400 ml"
+  },
+  "tags": [
+   "coconut",
+   "bowl",
+   "handmade",
+   "season:onam",
+   "season:pongal"
+  ],
+  "active": true
+ },
+ {
+  "slug": "carved-wooden-comb",
+  "name": "Wooden comb",
+  "category": "eco",
+  "range": "everyday",
+  "blurb": "A wide tooth wooden comb.",
+  "body": "Neem wood is the usual choice. The comb is supplied alone, without the hair accessories in the photo.",
+  "prices": [
+   [
+    100,
+    85
+   ],
+   [
+    250,
+    74
+   ],
+   [
+    500,
+    64
+   ],
+   [
+    1000,
+    55
+   ],
+   [
+    2500,
+    48
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-carved-wooden-comb"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c9a97c"
+   ],
+   [
+    "Brown",
+    "#6b4a32"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Material": "Neem or sheesham wood, confirm",
+   "Length": "About 14 cm"
+  },
+  "tags": [
+   "comb",
+   "wooden",
+   "eco",
+   "season:womensday",
+   "season:ugadi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cotton-net-bag",
+  "name": "Cotton net shopping bag",
+  "category": "eco",
+  "range": "everyday",
+  "blurb": "A stretchy net bag for fruit and vegetables.",
+  "body": "It folds to fist size. Branding goes on a sewn label.",
+  "prices": [
+   [
+    100,
+    140
+   ],
+   [
+    250,
+    122
+   ],
+   [
+    500,
+    108
+   ],
+   [
+    1000,
+    95
+   ],
+   [
+    2500,
+    84
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-cotton-net-bag"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Natural",
+    "#c9a97c"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Fabric": "Cotton net",
+   "Handles": "Cotton"
+  },
+  "tags": [
+   "bag",
+   "reusable",
+   "eco",
+   "season:pongal",
+   "season:independence"
+  ],
+  "active": true
+ },
+ {
+  "slug": "bamboo-lid-glass-jars",
+  "name": "Bamboo lid jar set",
+  "category": "eco",
+  "range": "everyday",
+  "blurb": "Three glass storage jars with bamboo lids.",
+  "body": "A kitchen gift that replaces plastic tins. Print a simple design on the glass or engrave the lids. The photo shows mixed sizes and some white lids.",
+  "prices": [
+   [
+    25,
+    650
+   ],
+   [
+    50,
+    590
+   ],
+   [
+    100,
+    535
+   ],
+   [
+    250,
+    485
+   ],
+   [
+    500,
+    440
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-bamboo-lid-glass-jars"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c9a97c"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Set": "3 jars",
+   "Lids": "Bamboo with seal"
+  },
+  "tags": [
+   "jar",
+   "kitchen",
+   "eco",
+   "season:pongal",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wax-crayon-pack",
+  "name": "Wax crayon pack",
+  "category": "kids",
+  "range": "everyday",
+  "blurb": "A box of 12 bright crayons with a printed sleeve.",
+  "body": "A cheap add on for family day. Ask for a non toxic certificate with the order.",
+  "prices": [
+   [
+    100,
+    40
+   ],
+   [
+    250,
+    34
+   ],
+   [
+    500,
+    29
+   ],
+   [
+    1000,
+    25
+   ],
+   [
+    2500,
+    21
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-wax-crayon-pack"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Count": "12",
+   "Age": "3 years and up"
+  },
+  "tags": [
+   "kids",
+   "crayons",
+   "family day",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "colouring-activity-kit",
+  "name": "Colouring activity kit",
+  "category": "kids",
+  "range": "everyday",
+  "blurb": "Colouring sheets and pencils in one folder.",
+  "body": "Pages can carry your mascot or office drawings. Good for bring your child to work day.",
+  "prices": [
+   [
+    100,
+    130
+   ],
+   [
+    250,
+    115
+   ],
+   [
+    500,
+    100
+   ],
+   [
+    1000,
+    88
+   ],
+   [
+    2500,
+    76
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-colouring-activity-kit"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Includes": "Colouring pages, 12 pencils, folder"
+  },
+  "tags": [
+   "kids",
+   "colouring",
+   "family day",
+   "season:christmas",
+   "season:ganesha"
+  ],
+  "active": true
+ },
+ {
+  "slug": "modelling-dough-set",
+  "name": "Modelling dough set",
+  "category": "kids",
+  "range": "everyday",
+  "blurb": "Tubs of soft dough in several colours.",
+  "body": "Pick a wheat free mix if allergies are a concern. Adults should supervise small children.",
+  "prices": [
+   [
+    50,
+    195
+   ],
+   [
+    100,
+    175
+   ],
+   [
+    250,
+    155
+   ],
+   [
+    500,
+    138
+   ],
+   [
+    1000,
+    122
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-modelling-dough-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Set": "6 tubs",
+   "Age": "3 years and up"
+  },
+  "tags": [
+   "kids",
+   "dough",
+   "craft",
+   "season:ganesha",
+   "season:holi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "watercolour-art-set",
+  "name": "Watercolour art set",
+  "category": "kids",
+  "range": "everyday",
+  "blurb": "A tin of paint pans with brushes for older children.",
+  "body": "A step up from crayons for ages six and above. Engrave the child name on the lid if you collect a list.",
+  "prices": [
+   [
+    50,
+    420
+   ],
+   [
+    100,
+    375
+   ],
+   [
+    250,
+    335
+   ],
+   [
+    500,
+    300
+   ],
+   [
+    1000,
+    270
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-watercolour-art-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Blue",
+    "#2f5d8a"
+   ],
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Colours": "18 pans",
+   "Includes": "2 brushes",
+   "Age": "6 years and up"
+  },
+  "tags": [
+   "kids",
+   "paint",
+   "art",
+   "season:navratri",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "plush-teddy-bear",
+  "name": "Plush teddy bear",
+  "category": "kids",
+  "range": "everyday",
+  "blurb": "A soft teddy with a ribbon bow.",
+  "body": "Brand the ribbon or a small tee. Ask for child safe stitched or locked eyes.",
+  "prices": [
+   [
+    50,
+    360
+   ],
+   [
+    100,
+    325
+   ],
+   [
+    250,
+    292
+   ],
+   [
+    500,
+    262
+   ],
+   [
+    1000,
+    235
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-plush-teddy-bear"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Cream",
+    "#efe6d3"
+   ],
+   [
+    "Brown",
+    "#6b4a32"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "screen print",
+   "woven label"
+  ],
+  "spec": {
+   "Height": "About 30 cm",
+   "Filling": "Polyester fibre"
+  },
+  "tags": [
+   "kids",
+   "soft toy",
+   "teddy",
+   "season:christmas",
+   "season:eid"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-pull-train",
+  "name": "Wooden toy train",
+  "category": "kids",
+  "range": "everyday",
+  "blurb": "An engine and wagons in solid wood.",
+  "body": "A keepsake for new parents on the team. The exact wagon design varies by maker.",
+  "prices": [
+   [
+    25,
+    780
+   ],
+   [
+    50,
+    710
+   ],
+   [
+    100,
+    650
+   ],
+   [
+    250,
+    590
+   ],
+   [
+    500,
+    540
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-wooden-pull-train"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c9a97c"
+   ],
+   [
+    "Brown",
+    "#6b4a32"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Material": "Wood",
+   "Age": "3 years and up"
+  },
+  "tags": [
+   "kids",
+   "wooden toy",
+   "new parent",
+   "season:christmas",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "colour-building-blocks",
+  "name": "Coloured building blocks",
+  "category": "kids",
+  "range": "everyday",
+  "blurb": "A box of wooden blocks in bright shapes.",
+  "body": "Open ended play for toddlers and up. Confirm paint safety certificates before ordering.",
+  "prices": [
+   [
+    25,
+    540
+   ],
+   [
+    50,
+    485
+   ],
+   [
+    100,
+    440
+   ],
+   [
+    250,
+    398
+   ],
+   [
+    500,
+    360
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-colour-building-blocks"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "50",
+   "Material": "Wood",
+   "Age": "2 years and up"
+  },
+  "tags": [
+   "kids",
+   "blocks",
+   "learning",
+   "season:christmas",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "stacking-ring-toy",
+  "name": "Stacking ring toy",
+  "category": "kids",
+  "range": "everyday",
+  "blurb": "Coloured rings on a post for little hands.",
+  "body": "A gentle gift for a new baby hamper. Check the finish is child safe.",
+  "prices": [
+   [
+    100,
+    230
+   ],
+   [
+    250,
+    205
+   ],
+   [
+    500,
+    182
+   ],
+   [
+    1000,
+    162
+   ],
+   [
+    2500,
+    145
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-stacking-ring-toy"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "laser engraving"
+  ],
+  "spec": {
+   "Material": "Wood",
+   "Age": "1 year and up"
+  },
+  "tags": [
+   "kids",
+   "baby",
+   "wooden toy",
+   "season:newyear",
+   "season:onam"
+  ],
+  "active": true
+ },
+ {
+  "slug": "kids-character-backpack",
+  "name": "Kids backpack",
+  "category": "kids",
+  "range": "everyday",
+  "blurb": "A small light backpack for preschool and outings.",
+  "body": "A back to school gift in June. The character shown is an example, and your design is made to order.",
+  "prices": [
+   [
+    50,
+    480
+   ],
+   [
+    100,
+    430
+   ],
+   [
+    250,
+    385
+   ],
+   [
+    500,
+    345
+   ],
+   [
+    1000,
+    310
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-kids-character-backpack"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Pink",
+    "#e3a1b0"
+   ],
+   [
+    "Blue",
+    "#2f5d8a"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "embroidery",
+   "woven label"
+  ],
+  "spec": {
+   "Size": "About 30 cm",
+   "Fabric": "Polyester"
+  },
+  "tags": [
+   "kids",
+   "bag",
+   "school",
+   "season:newyear-april",
+   "season:ugadi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "printed-kids-kite",
+  "name": "Printed kite set",
+  "category": "kids",
+  "range": "everyday",
+  "blurb": "A bright kite with tail and string spool.",
+  "body": "A natural fit for Sankranti, Pongal and Independence Day family events. Fly away from power lines and use plain cotton string.",
+  "prices": [
+   [
+    100,
+    160
+   ],
+   [
+    250,
+    140
+   ],
+   [
+    500,
+    122
+   ],
+   [
+    1000,
+    108
+   ],
+   [
+    2500,
+    95
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-printed-kids-kite"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#c9563c"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Includes": "Kite, tail, string spool",
+   "Fabric": "Ripstop polyester"
+  },
+  "tags": [
+   "kids",
+   "kite",
+   "family",
+   "season:pongal",
+   "season:independence"
+  ],
+  "active": true
+ }
+]

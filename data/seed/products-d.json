@@ -1,0 +1,3826 @@
+[
+ {
+  "slug": "eid-dates-box",
+  "name": "Dates gift box",
+  "category": "hampers",
+  "range": "everyday",
+  "blurb": "Soft whole dates packed in a plain white box.",
+  "body": "A simple box for Eid and for anyone avoiding added sugar. Choose a sleeve or foil mark for the lid.",
+  "prices": [
+   [
+    50,
+    395
+   ],
+   [
+    100,
+    365
+   ],
+   [
+    250,
+    340
+   ],
+   [
+    500,
+    318
+   ],
+   [
+    1000,
+    296
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-eid-dates-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f7f6f2"
+   ],
+   [
+    "Green",
+    "#2f5d46"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "400 g",
+   "Pack": "Card box",
+   "Shelf life": "4 months"
+  },
+  "tags": [
+   "hamper",
+   "dates",
+   "dry-fruit",
+   "box",
+   "season:eid",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "holi-gulal-bowl-kit",
+  "name": "Holi gulal kit",
+  "category": "hampers",
+  "range": "everyday",
+  "blurb": "Coloured gulal powders for an office Holi, with bowls to serve from.",
+  "body": "We pack skin safe powders in sealed pouches with a set of small serving bowls. Ask for the ingredient sheet before ordering.",
+  "prices": [
+   [
+    50,
+    449
+   ],
+   [
+    100,
+    419
+   ],
+   [
+    250,
+    389
+   ],
+   [
+    500,
+    362
+   ],
+   [
+    1000,
+    340
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-holi-gulal-bowl-kit"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Assorted",
+    "#d94f8c"
+   ],
+   [
+    "Green",
+    "#5fae3a"
+   ],
+   [
+    "Yellow",
+    "#e8c32e"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Colours": "Five, 100 g each",
+   "Bowls": "Five",
+   "Type": "Herbal gulal"
+  },
+  "tags": [
+   "hamper",
+   "holi",
+   "colours",
+   "gulal",
+   "season:holi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "dry-fruit-bowl-hamper",
+  "name": "Dry fruit and bowl hamper",
+  "category": "hampers",
+  "range": "everyday",
+  "blurb": "Almonds, cashews, walnuts, pistachios and dates with five white serving bowls.",
+  "body": "The bowls stay in use after the nuts are finished. Nuts ship sealed in pouches and the bowls are packed apart.",
+  "prices": [
+   [
+    25,
+    1650
+   ],
+   [
+    50,
+    1540
+   ],
+   [
+    100,
+    1450
+   ],
+   [
+    250,
+    1360
+   ],
+   [
+    500,
+    1290
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-dry-fruit-bowl-hamper"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f4f3ee"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Nuts": "500 g across five kinds",
+   "Bowls": "Five ceramic",
+   "Shelf life": "4 months"
+  },
+  "tags": [
+   "hamper",
+   "dry-fruit",
+   "nuts",
+   "bowls",
+   "season:diwali",
+   "season:newyear",
+   "season:eid"
+  ],
+  "active": true
+ },
+ {
+  "slug": "christmas-bauble-cookie-box",
+  "name": "Christmas bauble and cookie box",
+  "category": "hampers",
+  "range": "everyday",
+  "blurb": "Red baubles, cookies and pine cones packed in a kraft box.",
+  "body": "Ready to hand out in the second week of December. Baubles are packed in shred but should still be handled with care.",
+  "prices": [
+   [
+    25,
+    890
+   ],
+   [
+    50,
+    830
+   ],
+   [
+    100,
+    780
+   ],
+   [
+    250,
+    730
+   ],
+   [
+    500,
+    690
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-christmas-bauble-cookie-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#a8201f"
+   ],
+   [
+    "Gold",
+    "#c59b3a"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "screen print"
+  ],
+  "spec": {
+   "Box": "30 x 18 x 8 cm",
+   "Contents": "Six baubles, cookies, pine cones",
+   "Shelf life": "3 months for cookies"
+  },
+  "tags": [
+   "hamper",
+   "christmas",
+   "cookies",
+   "baubles",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "new-year-picnic-basket",
+  "name": "Wicker picnic basket hamper",
+  "category": "hampers",
+  "range": "everyday",
+  "blurb": "A lidded wicker basket with a handle, ready to fill with your choice of treats.",
+  "body": "Price covers the basket and lining. Fillings are quoted separately so you can match the budget for each team or client.",
+  "prices": [
+   [
+    25,
+    1350
+   ],
+   [
+    50,
+    1270
+   ],
+   [
+    100,
+    1190
+   ],
+   [
+    250,
+    1110
+   ],
+   [
+    500,
+    1050
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-new-year-picnic-basket"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c99a5b"
+   ],
+   [
+    "White",
+    "#e9e2d2"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "40 x 28 x 20 cm",
+   "Material": "Wicker",
+   "Contents": "Not included"
+  },
+  "tags": [
+   "hamper",
+   "basket",
+   "wicker",
+   "picnic",
+   "season:newyear",
+   "season:newyear-april",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "pongal-harvest-hamper",
+  "name": "Pongal harvest hamper",
+  "category": "hampers",
+  "range": "everyday",
+  "blurb": "A clay pot with rice, jaggery and the other makings of sweet pongal.",
+  "body": "Built for teams in Tamil Nadu and nearby. Fresh items such as sugarcane, turmeric plant and fruit can be added only for local delivery.",
+  "prices": [
+   [
+    25,
+    780
+   ],
+   [
+    50,
+    730
+   ],
+   [
+    100,
+    685
+   ],
+   [
+    250,
+    645
+   ],
+   [
+    500,
+    610
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-pongal-harvest-hamper"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Terracotta",
+    "#a8583a"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "screen print"
+  ],
+  "spec": {
+   "Pot": "1.5 litre clay",
+   "Contents": "Rice, moong dal, jaggery, spices",
+   "Delivery": "Fresh items local only"
+  },
+  "tags": [
+   "hamper",
+   "pongal",
+   "harvest",
+   "jaggery",
+   "season:pongal"
+  ],
+  "active": true
+ },
+ {
+  "slug": "diwali-three-box-stack",
+  "name": "Diwali three box tower",
+  "category": "hampers",
+  "range": "everyday",
+  "blurb": "Three wrapped boxes tied with ribbon and stacked as one gift.",
+  "body": "Fill each tier with sweets, nuts or a small keepsake. Lights and flowers in the photo are for styling and are not included.",
+  "prices": [
+   [
+    25,
+    1250
+   ],
+   [
+    50,
+    1170
+   ],
+   [
+    100,
+    1095
+   ],
+   [
+    250,
+    1025
+   ],
+   [
+    500,
+    970
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-diwali-three-box-stack"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red and gold",
+    "#b7351f"
+   ],
+   [
+    "Green",
+    "#2f5d46"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Boxes": "Three, graded sizes",
+   "Contents": "Quoted as chosen",
+   "Lights": "Not included"
+  },
+  "tags": [
+   "hamper",
+   "diwali",
+   "boxes",
+   "tower",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "sesame-chikki-pack",
+  "name": "Sesame chikki pack",
+  "category": "sweets",
+  "range": "everyday",
+  "blurb": "Crisp sesame and jaggery pieces in a small sealed pack.",
+  "body": "It travels well and suits large headcounts. Keep it dry once opened.",
+  "prices": [
+   [
+    100,
+    65
+   ],
+   [
+    250,
+    58
+   ],
+   [
+    500,
+    53
+   ],
+   [
+    1000,
+    48
+   ],
+   [
+    2500,
+    44
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-sesame-chikki-pack"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#9b2d2a"
+   ],
+   [
+    "Gold",
+    "#c59b3a"
+   ],
+   [
+    "Ivory",
+    "#f1ece0"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "150 g",
+   "Pack": "Printed box",
+   "Shelf life": "60 days"
+  },
+  "tags": [
+   "mithai",
+   "sweets",
+   "chikki",
+   "jaggery",
+   "sesame",
+   "season:pongal",
+   "season:republicday",
+   "season:independence"
+  ],
+  "active": true
+ },
+ {
+  "slug": "soan-papdi-box",
+  "name": "Soan papdi box",
+  "category": "sweets",
+  "range": "everyday",
+  "blurb": "Flaky cubes of soan papdi with pistachio.",
+  "body": "A familiar, affordable box with a long shelf life for couriered orders.",
+  "prices": [
+   [
+    100,
+    145
+   ],
+   [
+    250,
+    132
+   ],
+   [
+    500,
+    122
+   ],
+   [
+    1000,
+    112
+   ],
+   [
+    2500,
+    104
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-soan-papdi-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#9b2d2a"
+   ],
+   [
+    "Gold",
+    "#c59b3a"
+   ],
+   [
+    "Ivory",
+    "#f1ece0"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "250 g",
+   "Pack": "Printed box",
+   "Shelf life": "60 days"
+  },
+  "tags": [
+   "mithai",
+   "sweets",
+   "soan-papdi",
+   "season:diwali",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "coconut-ladoo-box",
+  "name": "Coconut jaggery ladoo box",
+  "category": "sweets",
+  "range": "everyday",
+  "blurb": "Soft coconut ladoos sweetened with jaggery.",
+  "body": "Made fresh, so order close to the date and keep delivery within the city where possible.",
+  "prices": [
+   [
+    50,
+    240
+   ],
+   [
+    100,
+    222
+   ],
+   [
+    250,
+    205
+   ],
+   [
+    500,
+    190
+   ],
+   [
+    1000,
+    178
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-coconut-ladoo-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#9b2d2a"
+   ],
+   [
+    "Gold",
+    "#c59b3a"
+   ],
+   [
+    "Ivory",
+    "#f1ece0"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "250 g",
+   "Pack": "Printed box",
+   "Shelf life": "7 days"
+  },
+  "tags": [
+   "mithai",
+   "sweets",
+   "ladoo",
+   "coconut",
+   "season:onam",
+   "season:ganesha",
+   "season:ugadi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "motichoor-ladoo-box",
+  "name": "Motichoor ladoo box",
+  "category": "sweets",
+  "range": "everyday",
+  "blurb": "Twelve motichoor ladoos set in a lined box.",
+  "body": "The safe choice for a company wide festival day. Plan delivery within two days of making.",
+  "prices": [
+   [
+    50,
+    340
+   ],
+   [
+    100,
+    318
+   ],
+   [
+    250,
+    295
+   ],
+   [
+    500,
+    278
+   ],
+   [
+    1000,
+    262
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-motichoor-ladoo-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#9b2d2a"
+   ],
+   [
+    "Gold",
+    "#c59b3a"
+   ],
+   [
+    "Ivory",
+    "#f1ece0"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "500 g",
+   "Pack": "Printed box",
+   "Shelf life": "5 days"
+  },
+  "tags": [
+   "mithai",
+   "sweets",
+   "ladoo",
+   "motichoor",
+   "season:diwali",
+   "season:ganesha",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "besan-barfi-box",
+  "name": "Besan barfi box",
+  "category": "sweets",
+  "range": "everyday",
+  "blurb": "Gram flour barfi topped with almond and pistachio.",
+  "body": "Firm enough to stack and send to other cities.",
+  "prices": [
+   [
+    50,
+    360
+   ],
+   [
+    100,
+    335
+   ],
+   [
+    250,
+    312
+   ],
+   [
+    500,
+    292
+   ],
+   [
+    1000,
+    275
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-besan-barfi-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#9b2d2a"
+   ],
+   [
+    "Gold",
+    "#c59b3a"
+   ],
+   [
+    "Ivory",
+    "#f1ece0"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "400 g",
+   "Pack": "Printed box",
+   "Shelf life": "15 days"
+  },
+  "tags": [
+   "mithai",
+   "sweets",
+   "barfi",
+   "besan",
+   "season:diwali",
+   "season:holi",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "gulab-jamun-tin",
+  "name": "Gulab jamun tin",
+  "category": "sweets",
+  "range": "everyday",
+  "blurb": "Gulab jamun in syrup, sealed in a tin.",
+  "body": "Sealing lets it ship across India. Serve warm and refrigerate after opening.",
+  "prices": [
+   [
+    50,
+    260
+   ],
+   [
+    100,
+    242
+   ],
+   [
+    250,
+    225
+   ],
+   [
+    500,
+    210
+   ],
+   [
+    1000,
+    196
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-gulab-jamun-tin"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#9b2d2a"
+   ],
+   [
+    "Gold",
+    "#c59b3a"
+   ],
+   [
+    "Ivory",
+    "#f1ece0"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "1 kg with syrup",
+   "Pack": "Printed box",
+   "Shelf life": "6 months"
+  },
+  "tags": [
+   "mithai",
+   "sweets",
+   "gulab-jamun",
+   "tin",
+   "season:holi",
+   "season:eid",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "saffron-modak-box",
+  "name": "Saffron modak box",
+  "category": "sweets",
+  "range": "everyday",
+  "blurb": "Saffron modaks for Ganesh Chaturthi.",
+  "body": "Six to a box with a printed sleeve. These are made fresh and are best shared the same day.",
+  "prices": [
+   [
+    50,
+    390
+   ],
+   [
+    100,
+    365
+   ],
+   [
+    250,
+    340
+   ],
+   [
+    500,
+    318
+   ],
+   [
+    1000,
+    298
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-saffron-modak-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#9b2d2a"
+   ],
+   [
+    "Gold",
+    "#c59b3a"
+   ],
+   [
+    "Ivory",
+    "#f1ece0"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "Six pieces, 240 g",
+   "Pack": "Printed box",
+   "Shelf life": "3 days"
+  },
+  "tags": [
+   "mithai",
+   "sweets",
+   "modak",
+   "saffron",
+   "season:ganesha"
+  ],
+  "active": true
+ },
+ {
+  "slug": "silver-leaf-kalakand",
+  "name": "Silver leaf kalakand box",
+  "category": "sweets",
+  "range": "everyday",
+  "blurb": "Milk kalakand cut into squares and finished with silver leaf.",
+  "body": "A soft milk sweet for local delivery. Keep it chilled and eat within two days.",
+  "prices": [
+   [
+    25,
+    520
+   ],
+   [
+    50,
+    490
+   ],
+   [
+    100,
+    462
+   ],
+   [
+    250,
+    438
+   ],
+   [
+    500,
+    420
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-silver-leaf-kalakand"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#9b2d2a"
+   ],
+   [
+    "Gold",
+    "#c59b3a"
+   ],
+   [
+    "Ivory",
+    "#f1ece0"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "500 g",
+   "Pack": "Printed box",
+   "Shelf life": "3 days"
+  },
+  "tags": [
+   "mithai",
+   "sweets",
+   "kalakand",
+   "milk",
+   "season:diwali",
+   "season:newyear-april",
+   "season:onam"
+  ],
+  "active": true
+ },
+ {
+  "slug": "almond-barfi-box",
+  "name": "Almond barfi box",
+  "category": "sweets",
+  "range": "everyday",
+  "blurb": "Almond barfi with silver leaf and whole almonds.",
+  "body": "A richer box for clients and senior staff.",
+  "prices": [
+   [
+    25,
+    720
+   ],
+   [
+    50,
+    685
+   ],
+   [
+    100,
+    650
+   ],
+   [
+    250,
+    615
+   ],
+   [
+    500,
+    590
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-almond-barfi-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#9b2d2a"
+   ],
+   [
+    "Gold",
+    "#c59b3a"
+   ],
+   [
+    "Ivory",
+    "#f1ece0"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "500 g",
+   "Pack": "Printed box",
+   "Shelf life": "15 days"
+  },
+  "tags": [
+   "mithai",
+   "sweets",
+   "barfi",
+   "almond",
+   "premium",
+   "season:diwali",
+   "season:eid",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "assorted-mithai-thali",
+  "name": "Assorted mithai platter",
+  "category": "sweets",
+  "range": "everyday",
+  "blurb": "A mix of milk and nut sweets arranged on a reusable metal platter.",
+  "body": "For leadership and key client gifting. The platter design depends on stock, so we confirm it with a sample.",
+  "prices": [
+   [
+    25,
+    1450
+   ],
+   [
+    50,
+    1370
+   ],
+   [
+    100,
+    1290
+   ],
+   [
+    250,
+    1220
+   ],
+   [
+    500,
+    1160
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-assorted-mithai-thali"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Brass gold",
+    "#b8923f"
+   ],
+   [
+    "Silver",
+    "#c9ccce"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Weight": "600 g",
+   "Pack": "Metal platter in a box",
+   "Shelf life": "5 days"
+  },
+  "tags": [
+   "mithai",
+   "sweets",
+   "assorted",
+   "platter",
+   "thali",
+   "season:diwali",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-cooking-spoon-set",
+  "name": "Wooden cooking spoon set",
+  "category": "kitchen",
+  "range": "everyday",
+  "blurb": "Four wooden spoons and spatulas for daily cooking.",
+  "body": "Light, useful and cheap to courier. The logo is burnt on to the handle.",
+  "prices": [
+   [
+    100,
+    175
+   ],
+   [
+    250,
+    160
+   ],
+   [
+    500,
+    148
+   ],
+   [
+    1000,
+    138
+   ],
+   [
+    2500,
+    128
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-wooden-cooking-spoon-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural wood",
+    "#d8b483"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Four",
+   "Length": "30 cm",
+   "Material": "Wood"
+  },
+  "tags": [
+   "kitchen",
+   "spoons",
+   "wood",
+   "cooking",
+   "season:womensday",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-coaster-stand",
+  "name": "Patterned coaster set with stand",
+  "category": "kitchen",
+  "range": "everyday",
+  "blurb": "Round patterned coasters held in a small wire stand.",
+  "body": "Works on a desk as well as a dining table. A small logo can sit at the centre of each coaster.",
+  "prices": [
+   [
+    50,
+    260
+   ],
+   [
+    100,
+    240
+   ],
+   [
+    250,
+    222
+   ],
+   [
+    500,
+    205
+   ],
+   [
+    1000,
+    190
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-wooden-coaster-stand"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#b98a5e"
+   ],
+   [
+    "Walnut",
+    "#5c4030"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Four with stand",
+   "Diameter": "10 cm",
+   "Material": "Wood with cork back"
+  },
+  "tags": [
+   "kitchen",
+   "coaster",
+   "wood",
+   "desk",
+   "season:newyear",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "acacia-chopping-board",
+  "name": "Acacia chopping board",
+  "category": "kitchen",
+  "range": "everyday",
+  "blurb": "A solid acacia board with a handle, for chopping or serving.",
+  "body": "Grain and shade differ from board to board. Oil it now and then to keep it from drying.",
+  "prices": [
+   [
+    50,
+    520
+   ],
+   [
+    100,
+    485
+   ],
+   [
+    250,
+    450
+   ],
+   [
+    500,
+    420
+   ],
+   [
+    1000,
+    395
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-acacia-chopping-board"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Acacia",
+    "#8a5a2b"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "38 x 20 cm",
+   "Material": "Acacia wood",
+   "Care": "Hand wash"
+  },
+  "tags": [
+   "kitchen",
+   "board",
+   "wood",
+   "serving",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "stone-mortar-pestle",
+  "name": "Stone mortar and pestle",
+  "category": "kitchen",
+  "range": "everyday",
+  "blurb": "A heavy granite style stone mortar with its pestle.",
+  "body": "Good for spice pastes and chutneys. Its weight adds to courier cost, so plan for that on far deliveries.",
+  "prices": [
+   [
+    50,
+    620
+   ],
+   [
+    100,
+    580
+   ],
+   [
+    250,
+    540
+   ],
+   [
+    500,
+    505
+   ],
+   [
+    1000,
+    475
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-stone-mortar-pestle"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#b8b8b4"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "laser engraving"
+  ],
+  "spec": {
+   "Diameter": "12 cm",
+   "Material": "Stone",
+   "Weight": "About 1.8 kg"
+  },
+  "tags": [
+   "kitchen",
+   "mortar",
+   "stone",
+   "spice",
+   "season:pongal",
+   "season:womensday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "steel-masala-dabba",
+  "name": "Steel masala box",
+  "category": "kitchen",
+  "range": "everyday",
+  "blurb": "A round steel spice box with seven small bowls.",
+  "body": "A kitchen staple that people use for years. Spices can be filled on request and are quoted apart.",
+  "prices": [
+   [
+    50,
+    580
+   ],
+   [
+    100,
+    540
+   ],
+   [
+    250,
+    505
+   ],
+   [
+    500,
+    470
+   ],
+   [
+    1000,
+    440
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-steel-masala-dabba"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Steel",
+    "#c9ccce"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Bowls": "Seven with spoon",
+   "Diameter": "20 cm",
+   "Material": "Stainless steel"
+  },
+  "tags": [
+   "kitchen",
+   "masala",
+   "spice",
+   "steel",
+   "season:diwali",
+   "season:pongal",
+   "season:ugadi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "steel-lidded-bowl-set",
+  "name": "Steel bowls with lids",
+  "category": "kitchen",
+  "range": "everyday",
+  "blurb": "Steel bowls with snug coloured lids for mixing and storing.",
+  "body": "Practical for leftovers and fridge use. Lid colours depend on stock.",
+  "prices": [
+   [
+    50,
+    690
+   ],
+   [
+    100,
+    645
+   ],
+   [
+    250,
+    600
+   ],
+   [
+    500,
+    560
+   ],
+   [
+    1000,
+    525
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-steel-lidded-bowl-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Steel",
+    "#c9ccce"
+   ],
+   [
+    "Orange",
+    "#e89a2c"
+   ],
+   [
+    "Pink",
+    "#d6549a"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Two bowls with lids",
+   "Sizes": "1 and 2 litre",
+   "Material": "Stainless steel"
+  },
+  "tags": [
+   "kitchen",
+   "bowls",
+   "steel",
+   "storage",
+   "season:pongal",
+   "season:womensday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-snack-bowls",
+  "name": "Wooden snack bowls",
+  "category": "kitchen",
+  "range": "everyday",
+  "blurb": "A nest of small wooden bowls for nuts and snacks.",
+  "body": "Hand finished, so each one varies a little. Not for soup or the dishwasher.",
+  "prices": [
+   [
+    50,
+    540
+   ],
+   [
+    100,
+    505
+   ],
+   [
+    250,
+    470
+   ],
+   [
+    500,
+    440
+   ],
+   [
+    1000,
+    415
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-wooden-snack-bowls"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural wood",
+    "#b47a48"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Four",
+   "Diameter": "11 cm",
+   "Material": "Wood"
+  },
+  "tags": [
+   "kitchen",
+   "bowls",
+   "wood",
+   "serveware",
+   "season:diwali",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "stoneware-serving-bowls",
+  "name": "Marbled ceramic serving bowls",
+  "category": "kitchen",
+  "range": "everyday",
+  "blurb": "A set of white ceramic bowls with a soft marbled finish.",
+  "body": "The pattern differs on every bowl. Packed with dividers to cut breakage in transit.",
+  "prices": [
+   [
+    25,
+    980
+   ],
+   [
+    50,
+    920
+   ],
+   [
+    100,
+    860
+   ],
+   [
+    250,
+    805
+   ],
+   [
+    500,
+    760
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-stoneware-serving-bowls"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Marble white",
+    "#d9d3ca"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Six",
+   "Diameter": "10 to 14 cm",
+   "Material": "Ceramic"
+  },
+  "tags": [
+   "kitchen",
+   "ceramic",
+   "bowls",
+   "serveware",
+   "season:diwali",
+   "season:newyear",
+   "season:onam"
+  ],
+  "active": true
+ },
+ {
+  "slug": "oval-serving-pan",
+  "name": "Oval serving pan with two handles",
+  "category": "kitchen",
+  "range": "everyday",
+  "blurb": "A dark oval pan that goes from the stove to the table.",
+  "body": "Suits sizzlers, roast vegetables and shared dishes. We confirm the metal and induction fit with a sample.",
+  "prices": [
+   [
+    25,
+    1190
+   ],
+   [
+    50,
+    1120
+   ],
+   [
+    100,
+    1050
+   ],
+   [
+    250,
+    985
+   ],
+   [
+    500,
+    935
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-oval-serving-pan"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#232b33"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "35 x 26 cm",
+   "Handles": "Two",
+   "Finish": "Dark coated metal"
+  },
+  "tags": [
+   "kitchen",
+   "pan",
+   "cookware",
+   "serveware",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "gold-cutlery-stand-set",
+  "name": "Gold tone cutlery set with stand",
+  "category": "kitchen",
+  "range": "everyday",
+  "blurb": "Twenty four pieces of gold tone steel cutlery on a matching stand.",
+  "body": "A showpiece gift for milestones and senior clients. Hand washing keeps the colour longer.",
+  "prices": [
+   [
+    25,
+    2450
+   ],
+   [
+    50,
+    2320
+   ],
+   [
+    100,
+    2190
+   ],
+   [
+    250,
+    2080
+   ],
+   [
+    500,
+    1990
+   ]
+  ],
+  "days": 21,
+  "images": [
+   "p-gold-cutlery-stand-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Gold",
+    "#c9a44c"
+   ],
+   [
+    "Silver",
+    "#c9ccce"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "24 with stand",
+   "Material": "Stainless steel, gold tone",
+   "Serves": "Six"
+  },
+  "tags": [
+   "kitchen",
+   "cutlery",
+   "gold",
+   "dining",
+   "premium",
+   "season:diwali",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "everyday-water-glasses",
+  "name": "Everyday water glass set",
+  "category": "glassware",
+  "range": "everyday",
+  "blurb": "Plain clear glasses for water and juice, packed as a set.",
+  "body": "The lowest cost glass gift here. A one colour print sits well on the side.",
+  "prices": [
+   [
+    100,
+    190
+   ],
+   [
+    250,
+    175
+   ],
+   [
+    500,
+    162
+   ],
+   [
+    1000,
+    150
+   ],
+   [
+    2500,
+    140
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-everyday-water-glasses"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Clear",
+    "#e8eef0"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Three",
+   "Capacity": "300 ml",
+   "Material": "Glass"
+  },
+  "tags": [
+   "glass",
+   "tumbler",
+   "water",
+   "season:newyear",
+   "season:ugadi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cutting-chai-glasses",
+  "name": "Cutting chai glass set",
+  "category": "glassware",
+  "range": "everyday",
+  "blurb": "Small dimpled glasses for tea, the kind from a roadside stall.",
+  "body": "Six to a box. It works well for office pantries and welcome kits.",
+  "prices": [
+   [
+    100,
+    195
+   ],
+   [
+    250,
+    180
+   ],
+   [
+    500,
+    166
+   ],
+   [
+    1000,
+    155
+   ],
+   [
+    2500,
+    145
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-cutting-chai-glasses"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Clear",
+    "#e8eef0"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Six",
+   "Capacity": "100 ml",
+   "Material": "Glass"
+  },
+  "tags": [
+   "glass",
+   "chai",
+   "tea",
+   "cutting",
+   "season:republicday",
+   "season:independence",
+   "season:ugadi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "glass-bottle-wood-cap",
+  "name": "Glass bottle with sleeve",
+  "category": "glassware",
+  "range": "everyday",
+  "blurb": "A glass water bottle with a wooden cap and a soft sleeve.",
+  "body": "The sleeve protects the glass and carries the logo. Fill with room temperature or cold water only.",
+  "prices": [
+   [
+    50,
+    340
+   ],
+   [
+    100,
+    315
+   ],
+   [
+    250,
+    292
+   ],
+   [
+    500,
+    272
+   ],
+   [
+    1000,
+    255
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-glass-bottle-wood-cap"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Ivory",
+    "#ece6de"
+   ],
+   [
+    "Sage",
+    "#a9b89a"
+   ],
+   [
+    "Slate",
+    "#5f6b73"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Capacity": "550 ml",
+   "Cap": "Bamboo or wood",
+   "Material": "Borosilicate glass"
+  },
+  "tags": [
+   "glass",
+   "bottle",
+   "water",
+   "sleeve",
+   "season:womensday",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "clip-top-glass-jars",
+  "name": "Clip top glass jar set",
+  "category": "glassware",
+  "range": "everyday",
+  "blurb": "Airtight jars with clip lids for cookies, coffee or dry goods.",
+  "body": "Send them empty or filled. Filled jars need extra packing and are quoted apart.",
+  "prices": [
+   [
+    50,
+    420
+   ],
+   [
+    100,
+    390
+   ],
+   [
+    250,
+    362
+   ],
+   [
+    500,
+    338
+   ],
+   [
+    1000,
+    318
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-clip-top-glass-jars"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Clear",
+    "#e8eef0"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band",
+   "laser engraving"
+  ],
+  "spec": {
+   "Pieces": "Three",
+   "Sizes": "350 ml to 1 litre",
+   "Material": "Glass, steel clip"
+  },
+  "tags": [
+   "glass",
+   "jar",
+   "storage",
+   "kitchen",
+   "season:diwali",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "double-wall-coffee-glasses",
+  "name": "Double wall coffee mugs",
+  "category": "glassware",
+  "range": "everyday",
+  "blurb": "Two clear double wall mugs that keep coffee warm and hands cool.",
+  "body": "A neat gift for coffee drinkers. Laser marks show as a frosted white on the glass.",
+  "prices": [
+   [
+    50,
+    560
+   ],
+   [
+    100,
+    525
+   ],
+   [
+    250,
+    490
+   ],
+   [
+    500,
+    458
+   ],
+   [
+    1000,
+    430
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-double-wall-coffee-glasses"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Clear",
+    "#e8eef0"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Pieces": "Two",
+   "Capacity": "250 ml",
+   "Material": "Borosilicate glass"
+  },
+  "tags": [
+   "glass",
+   "coffee",
+   "mug",
+   "double-wall",
+   "season:newyear",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "frosted-glass-bowls",
+  "name": "Frosted glass bowl set",
+  "category": "glassware",
+  "range": "everyday",
+  "blurb": "Frosted glass bowls for dessert and snacks.",
+  "body": "Stackable and easy to store. Each bowl has a slightly uneven, icy surface.",
+  "prices": [
+   [
+    50,
+    620
+   ],
+   [
+    100,
+    580
+   ],
+   [
+    250,
+    540
+   ],
+   [
+    500,
+    505
+   ],
+   [
+    1000,
+    475
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-frosted-glass-bowls"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Frost",
+    "#dfe6e4"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "laser engraving"
+  ],
+  "spec": {
+   "Pieces": "Six",
+   "Diameter": "11 cm",
+   "Material": "Pressed glass"
+  },
+  "tags": [
+   "glass",
+   "bowls",
+   "dessert",
+   "frosted",
+   "season:eid",
+   "season:diwali",
+   "season:onam"
+  ],
+  "active": true
+ },
+ {
+  "slug": "glass-water-jug",
+  "name": "Glass jug with gold handle",
+  "category": "glassware",
+  "range": "everyday",
+  "blurb": "A lidded glass jug with a gold tone handle.",
+  "body": "For water or iced tea on the table. Packed singly in a fitted box.",
+  "prices": [
+   [
+    50,
+    690
+   ],
+   [
+    100,
+    645
+   ],
+   [
+    250,
+    602
+   ],
+   [
+    500,
+    562
+   ],
+   [
+    1000,
+    530
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-glass-water-jug"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Clear and gold",
+    "#c9a44c"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Capacity": "1.5 litre",
+   "Lid": "Wood or steel",
+   "Material": "Borosilicate glass"
+  },
+  "tags": [
+   "glass",
+   "jug",
+   "pitcher",
+   "water",
+   "season:ugadi",
+   "season:newyear-april",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "carafe-tumbler-set",
+  "name": "Ribbed carafe and tumbler set",
+  "category": "glassware",
+  "range": "everyday",
+  "blurb": "A ribbed glass carafe with two matching tumblers.",
+  "body": "Fits a bedside or a meeting room. Ask for a sample to check the ribbing against your logo placement.",
+  "prices": [
+   [
+    25,
+    950
+   ],
+   [
+    50,
+    890
+   ],
+   [
+    100,
+    835
+   ],
+   [
+    250,
+    780
+   ],
+   [
+    500,
+    740
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-carafe-tumbler-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Clear",
+    "#e8eef0"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Carafe and two tumblers",
+   "Carafe": "900 ml",
+   "Material": "Ribbed glass"
+  },
+  "tags": [
+   "glass",
+   "carafe",
+   "tumbler",
+   "set",
+   "season:newyear",
+   "season:womensday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cut-glass-tumblers",
+  "name": "Cut glass tumbler set",
+  "category": "glassware",
+  "range": "everyday",
+  "blurb": "Heavy tumblers with a cut check pattern that catches the light.",
+  "body": "A boxed set for leadership and client gifts. Engraving goes on the base or a plain band.",
+  "prices": [
+   [
+    25,
+    1290
+   ],
+   [
+    50,
+    1210
+   ],
+   [
+    100,
+    1140
+   ],
+   [
+    250,
+    1075
+   ],
+   [
+    500,
+    1020
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-cut-glass-tumblers"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Clear",
+    "#e8eef0"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "foil"
+  ],
+  "spec": {
+   "Pieces": "Six",
+   "Capacity": "300 ml",
+   "Material": "Cut glass"
+  },
+  "tags": [
+   "glass",
+   "tumbler",
+   "cut",
+   "premium",
+   "season:diwali",
+   "season:newyear",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "stemmed-glass-set",
+  "name": "Stemmed glassware set",
+  "category": "glassware",
+  "range": "everyday",
+  "blurb": "Tall and round stemmed glasses for drinks at the table.",
+  "body": "Check your company gifting policy before choosing barware. The set ships in a divided box.",
+  "prices": [
+   [
+    25,
+    1750
+   ],
+   [
+    50,
+    1650
+   ],
+   [
+    100,
+    1560
+   ],
+   [
+    250,
+    1480
+   ],
+   [
+    500,
+    1420
+   ]
+  ],
+  "days": 21,
+  "images": [
+   "p-stemmed-glass-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Clear",
+    "#e8eef0"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "foil"
+  ],
+  "spec": {
+   "Pieces": "Six",
+   "Capacity": "90 to 450 ml",
+   "Material": "Glass"
+  },
+  "tags": [
+   "glass",
+   "stemware",
+   "barware",
+   "premium",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "plain-clay-diya-pack",
+  "name": "Clay diya pack",
+  "category": "decor",
+  "range": "everyday",
+  "blurb": "Unpainted terracotta diyas with a pressed pattern.",
+  "body": "A small pack for desks and doorsteps. Soak in water and dry before first use so they take in less oil.",
+  "prices": [
+   [
+    100,
+    48
+   ],
+   [
+    250,
+    42
+   ],
+   [
+    500,
+    38
+   ],
+   [
+    1000,
+    34
+   ],
+   [
+    2500,
+    30
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-plain-clay-diya-pack"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Terracotta",
+    "#c4795a"
+   ]
+  ],
+  "marks": [
+   "pressed in clay",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "12",
+   "Diameter": "6 cm",
+   "Material": "Terracotta"
+  },
+  "tags": [
+   "decor",
+   "diya",
+   "clay",
+   "lamp",
+   "season:diwali",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "painted-diya-set",
+  "name": "Painted diya set",
+  "category": "decor",
+  "range": "everyday",
+  "blurb": "Glazed colour diyas with a gold rim.",
+  "body": "Colours are hand applied and vary a little. Wicks can be added to the box.",
+  "prices": [
+   [
+    100,
+    140
+   ],
+   [
+    250,
+    126
+   ],
+   [
+    500,
+    115
+   ],
+   [
+    1000,
+    106
+   ],
+   [
+    2500,
+    98
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-painted-diya-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Assorted",
+    "#1f4f8a"
+   ],
+   [
+    "Red",
+    "#a8201f"
+   ],
+   [
+    "Green",
+    "#1f6b52"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Pieces": "Six",
+   "Diameter": "7 cm",
+   "Material": "Painted clay"
+  },
+  "tags": [
+   "decor",
+   "diya",
+   "painted",
+   "lamp",
+   "season:diwali",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "marigold-door-toran",
+  "name": "Marigold door toran",
+  "category": "decor",
+  "range": "everyday",
+  "blurb": "A garland of artificial marigolds to hang over a doorway.",
+  "body": "Fabric flowers keep their colour and can be used again next year. Bell hangings in the photo are quoted as an extra.",
+  "prices": [
+   [
+    100,
+    190
+   ],
+   [
+    250,
+    172
+   ],
+   [
+    500,
+    158
+   ],
+   [
+    1000,
+    146
+   ],
+   [
+    2500,
+    135
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-marigold-door-toran"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Orange and yellow",
+    "#f2a019"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "woven label"
+  ],
+  "spec": {
+   "Length": "90 cm",
+   "Material": "Fabric flowers",
+   "Use": "Indoor or covered door"
+  },
+  "tags": [
+   "decor",
+   "toran",
+   "marigold",
+   "garland",
+   "door",
+   "season:diwali",
+   "season:ugadi",
+   "season:onam"
+  ],
+  "active": true
+ },
+ {
+  "slug": "paper-star-lantern",
+  "name": "Paper star lantern",
+  "category": "decor",
+  "range": "everyday",
+  "blurb": "A cut paper star that glows when a bulb is fitted inside.",
+  "body": "Ships flat, so it is easy to courier. Bulb and cord are not included.",
+  "prices": [
+   [
+    100,
+    195
+   ],
+   [
+    250,
+    178
+   ],
+   [
+    500,
+    164
+   ],
+   [
+    1000,
+    152
+   ],
+   [
+    2500,
+    140
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-paper-star-lantern"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#b43a2a"
+   ],
+   [
+    "Teal",
+    "#2a8a8c"
+   ],
+   [
+    "Green",
+    "#5a8a3a"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "45 cm",
+   "Material": "Printed card paper",
+   "Bulb": "Not included"
+  },
+  "tags": [
+   "decor",
+   "lantern",
+   "star",
+   "paper",
+   "season:christmas",
+   "season:newyear",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "clay-bell-wind-chime",
+  "name": "Clay bell wind chime",
+  "category": "decor",
+  "range": "everyday",
+  "blurb": "Strings of small terracotta bells with beads.",
+  "body": "Handmade, with a soft clay sound. Packed with care, though clay can chip.",
+  "prices": [
+   [
+    50,
+    320
+   ],
+   [
+    100,
+    298
+   ],
+   [
+    250,
+    275
+   ],
+   [
+    500,
+    255
+   ],
+   [
+    1000,
+    238
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-clay-bell-wind-chime"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Terracotta",
+    "#b9623f"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "woven label"
+  ],
+  "spec": {
+   "Length": "60 cm",
+   "Material": "Terracotta and beads",
+   "Use": "Balcony or window"
+  },
+  "tags": [
+   "decor",
+   "windchime",
+   "clay",
+   "bell",
+   "season:pongal",
+   "season:ugadi",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "glass-bauble-gift-box",
+  "name": "Glass bauble box",
+  "category": "decor",
+  "range": "everyday",
+  "blurb": "Coloured glass tree ornaments in a divided box.",
+  "body": "For desk trees and homes in December. Handle gently.",
+  "prices": [
+   [
+    50,
+    540
+   ],
+   [
+    100,
+    505
+   ],
+   [
+    250,
+    470
+   ],
+   [
+    500,
+    440
+   ],
+   [
+    1000,
+    415
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-glass-bauble-gift-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Assorted",
+    "#1f7a5a"
+   ],
+   [
+    "Purple",
+    "#5b3a8c"
+   ],
+   [
+    "Gold",
+    "#c9a44c"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "15",
+   "Size": "5 cm",
+   "Material": "Glass"
+  },
+  "tags": [
+   "decor",
+   "christmas",
+   "bauble",
+   "ornament",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "metal-jali-lantern",
+  "name": "Metal jali lantern",
+  "category": "decor",
+  "range": "everyday",
+  "blurb": "A dark metal lantern with patterned coloured panels for a tealight.",
+  "body": "Looks good lit on a sideboard through Ramadan, Diwali and the winter.",
+  "prices": [
+   [
+    50,
+    590
+   ],
+   [
+    100,
+    550
+   ],
+   [
+    250,
+    515
+   ],
+   [
+    500,
+    482
+   ],
+   [
+    1000,
+    455
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-metal-jali-lantern"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Antique black",
+    "#2e241c"
+   ],
+   [
+    "Brass",
+    "#b8923f"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Height": "25 cm",
+   "Material": "Metal and glass",
+   "Light": "Tealight, not included"
+  },
+  "tags": [
+   "decor",
+   "lantern",
+   "metal",
+   "tealight",
+   "season:eid",
+   "season:diwali",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "macrame-wall-hanging",
+  "name": "Macrame wall hanging",
+  "category": "decor",
+  "range": "everyday",
+  "blurb": "A hand knotted cotton hanging on a wooden rod.",
+  "body": "Suits a home or a reception wall. Knot patterns differ slightly between pieces.",
+  "prices": [
+   [
+    50,
+    680
+   ],
+   [
+    100,
+    635
+   ],
+   [
+    250,
+    592
+   ],
+   [
+    500,
+    555
+   ],
+   [
+    1000,
+    525
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-macrame-wall-hanging"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Ivory",
+    "#e9e1d0"
+   ],
+   [
+    "Beige",
+    "#cdb99a"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "30 x 60 cm",
+   "Material": "Cotton cord",
+   "Rod": "Wood"
+  },
+  "tags": [
+   "decor",
+   "macrame",
+   "wall",
+   "handmade",
+   "season:womensday",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "floating-flower-urli",
+  "name": "Floating flower urli",
+  "category": "decor",
+  "range": "everyday",
+  "blurb": "A wide metal bowl for water, flowers and floating candles.",
+  "body": "A centrepiece for reception desks and homes. Flowers are not included.",
+  "prices": [
+   [
+    25,
+    1150
+   ],
+   [
+    50,
+    1080
+   ],
+   [
+    100,
+    1015
+   ],
+   [
+    250,
+    955
+   ],
+   [
+    500,
+    905
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-floating-flower-urli"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Silver",
+    "#b9bcc0"
+   ],
+   [
+    "Brass",
+    "#b8923f"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Diameter": "30 cm",
+   "Material": "Metal",
+   "Flowers": "Not included"
+  },
+  "tags": [
+   "decor",
+   "urli",
+   "bowl",
+   "festive",
+   "season:onam",
+   "season:diwali",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "terracotta-ganesha-figure",
+  "name": "Terracotta Ganesha figure",
+  "category": "decor",
+  "range": "everyday",
+  "blurb": "A small standing Ganesha modelled in terracotta.",
+  "body": "A respectful gift for Ganesh Chaturthi or a new office. Please confirm it suits the people receiving it.",
+  "prices": [
+   [
+    25,
+    720
+   ],
+   [
+    50,
+    680
+   ],
+   [
+    100,
+    640
+   ],
+   [
+    250,
+    600
+   ],
+   [
+    500,
+    570
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-terracotta-ganesha-figure"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Terracotta",
+    "#9c5a35"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Height": "18 cm",
+   "Material": "Terracotta",
+   "Box": "Padded"
+  },
+  "tags": [
+   "decor",
+   "ganesha",
+   "idol",
+   "terracotta",
+   "season:ganesha",
+   "season:diwali",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "linen-napkin-set",
+  "name": "Linen look napkin set",
+  "category": "textiles",
+  "range": "everyday",
+  "blurb": "Soft napkins in quiet natural shades.",
+  "body": "An easy table gift with a small logo at one corner.",
+  "prices": [
+   [
+    50,
+    320
+   ],
+   [
+    100,
+    295
+   ],
+   [
+    250,
+    272
+   ],
+   [
+    500,
+    252
+   ],
+   [
+    1000,
+    235
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-linen-napkin-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Beige",
+    "#d8c3a8"
+   ],
+   [
+    "Ivory",
+    "#ece6d6"
+   ],
+   [
+    "Grey",
+    "#b5b0a6"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Four",
+   "Size": "40 x 40 cm",
+   "Material": "Cotton linen blend"
+  },
+  "tags": [
+   "textile",
+   "napkin",
+   "table",
+   "linen",
+   "season:onam",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "striped-kitchen-apron",
+  "name": "Striped kitchen apron",
+  "category": "textiles",
+  "range": "everyday",
+  "blurb": "A striped cotton apron with neck and waist ties and a pocket.",
+  "body": "Good for cooking workshops and women's day or family day kits. Embroidery wears better than print.",
+  "prices": [
+   [
+    50,
+    340
+   ],
+   [
+    100,
+    315
+   ],
+   [
+    250,
+    292
+   ],
+   [
+    500,
+    270
+   ],
+   [
+    1000,
+    252
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-striped-kitchen-apron"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey stripe",
+    "#8d8d8a"
+   ],
+   [
+    "Natural",
+    "#d6c9ae"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "screen print",
+   "woven label"
+  ],
+  "spec": {
+   "Size": "70 x 85 cm",
+   "Material": "Cotton",
+   "Pockets": "One"
+  },
+  "tags": [
+   "textile",
+   "apron",
+   "kitchen",
+   "cotton",
+   "season:womensday",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "embroidered-cushion-cover",
+  "name": "Embroidered cushion cover",
+  "category": "textiles",
+  "range": "everyday",
+  "blurb": "A cotton cushion cover with a bird and tree motif.",
+  "body": "Price is for one cover without filler. Motifs can be changed for larger orders.",
+  "prices": [
+   [
+    50,
+    390
+   ],
+   [
+    100,
+    362
+   ],
+   [
+    250,
+    336
+   ],
+   [
+    500,
+    312
+   ],
+   [
+    1000,
+    292
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-embroidered-cushion-cover"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Cream",
+    "#e8dcb8"
+   ],
+   [
+    "Rust",
+    "#9c4a2a"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "40 x 40 cm",
+   "Material": "Cotton",
+   "Filler": "Not included"
+  },
+  "tags": [
+   "textile",
+   "cushion",
+   "embroidery",
+   "home",
+   "season:diwali",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "striped-table-runner",
+  "name": "Striped table runner",
+  "category": "textiles",
+  "range": "everyday",
+  "blurb": "A bright woven runner with a tasselled edge.",
+  "body": "Adds colour to a festive table. Stripe order varies with the loom.",
+  "prices": [
+   [
+    50,
+    450
+   ],
+   [
+    100,
+    420
+   ],
+   [
+    250,
+    390
+   ],
+   [
+    500,
+    362
+   ],
+   [
+    1000,
+    340
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-striped-table-runner"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#d9467a"
+   ],
+   [
+    "Green",
+    "#6f8f2f"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "33 x 180 cm",
+   "Material": "Cotton",
+   "Edge": "Tassels"
+  },
+  "tags": [
+   "textile",
+   "runner",
+   "table",
+   "woven",
+   "season:holi",
+   "season:pongal",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cotton-towel-set",
+  "name": "Cotton towel set",
+  "category": "textiles",
+  "range": "everyday",
+  "blurb": "Two soft cotton towels folded and banded.",
+  "body": "A dependable gift for all staff. Embroidery goes on the border.",
+  "prices": [
+   [
+    50,
+    520
+   ],
+   [
+    100,
+    485
+   ],
+   [
+    250,
+    450
+   ],
+   [
+    500,
+    420
+   ],
+   [
+    1000,
+    395
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-cotton-towel-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Stone",
+    "#cfc6b8"
+   ],
+   [
+    "White",
+    "#f5f4f0"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "One bath, one hand",
+   "Weight": "500 GSM",
+   "Material": "Cotton"
+  },
+  "tags": [
+   "textile",
+   "towel",
+   "cotton",
+   "bath",
+   "season:ugadi",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "woven-placemat-set",
+  "name": "Woven placemat set",
+  "category": "textiles",
+  "range": "everyday",
+  "blurb": "Round woven placemats for the dining table.",
+  "body": "Natural fibre, so wipe clean rather than wash. A woven label carries the brand quietly.",
+  "prices": [
+   [
+    50,
+    590
+   ],
+   [
+    100,
+    550
+   ],
+   [
+    250,
+    515
+   ],
+   [
+    500,
+    482
+   ],
+   [
+    1000,
+    455
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-woven-placemat-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#c39a62"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Six",
+   "Diameter": "35 cm",
+   "Material": "Natural fibre weave"
+  },
+  "tags": [
+   "textile",
+   "placemat",
+   "rattan",
+   "table",
+   "season:onam",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "fleece-throw-blanket",
+  "name": "Plush fleece throw",
+  "category": "textiles",
+  "range": "everyday",
+  "blurb": "A thick, soft fleece throw for cool evenings.",
+  "body": "Popular for winter and year end gifting. It folds into a band or box.",
+  "prices": [
+   [
+    25,
+    690
+   ],
+   [
+    50,
+    645
+   ],
+   [
+    100,
+    602
+   ],
+   [
+    250,
+    565
+   ],
+   [
+    500,
+    535
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-fleece-throw-blanket"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Cream",
+    "#efe8da"
+   ],
+   [
+    "Grey",
+    "#9b9b98"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "127 x 152 cm",
+   "Material": "Polyester fleece",
+   "Care": "Machine wash"
+  },
+  "tags": [
+   "textile",
+   "blanket",
+   "fleece",
+   "throw",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "textured-cushion-pair",
+  "name": "Textured cushion pair",
+  "category": "textiles",
+  "range": "everyday",
+  "blurb": "Two plain woven cushions with a flanged edge.",
+  "body": "Calm colours that fit most homes. Supplied with filler.",
+  "prices": [
+   [
+    25,
+    980
+   ],
+   [
+    50,
+    920
+   ],
+   [
+    100,
+    862
+   ],
+   [
+    250,
+    810
+   ],
+   [
+    500,
+    765
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-textured-cushion-pair"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Taupe",
+    "#8c7a6b"
+   ],
+   [
+    "Oatmeal",
+    "#cbbba6"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "embroidery"
+  ],
+  "spec": {
+   "Pieces": "Two with filler",
+   "Size": "45 x 45 cm",
+   "Material": "Cotton blend"
+  },
+  "tags": [
+   "textile",
+   "cushion",
+   "pair",
+   "home",
+   "season:newyear",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "white-bedsheet-set",
+  "name": "White cotton bedsheet set",
+  "category": "textiles",
+  "range": "everyday",
+  "blurb": "A double bedsheet with two pillow covers in plain white.",
+  "body": "A long service or wedding gift. The brand goes on the box or a small woven label.",
+  "prices": [
+   [
+    25,
+    1690
+   ],
+   [
+    50,
+    1590
+   ],
+   [
+    100,
+    1500
+   ],
+   [
+    250,
+    1420
+   ],
+   [
+    500,
+    1350
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-white-bedsheet-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f7f6f3"
+   ],
+   [
+    "Grey",
+    "#b9b9b6"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "embroidery",
+   "paper band"
+  ],
+  "spec": {
+   "Pieces": "Sheet and two pillow covers",
+   "Size": "Queen",
+   "Material": "Cotton, 300 thread count"
+  },
+  "tags": [
+   "textile",
+   "bedsheet",
+   "cotton",
+   "bedding",
+   "season:newyear",
+   "season:womensday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "patchwork-quilt",
+  "name": "Patchwork cotton quilt",
+  "category": "textiles",
+  "range": "everyday",
+  "blurb": "A light quilt pieced from printed cotton squares.",
+  "body": "Each quilt has its own mix of prints. Allow extra time for larger orders.",
+  "prices": [
+   [
+    25,
+    2400
+   ],
+   [
+    50,
+    2270
+   ],
+   [
+    100,
+    2150
+   ],
+   [
+    250,
+    2040
+   ],
+   [
+    500,
+    1950
+   ]
+  ],
+  "days": 25,
+  "images": [
+   "p-patchwork-quilt"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multicolour",
+    "#b56a6a"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "150 x 220 cm",
+   "Material": "Cotton with light fill",
+   "Care": "Gentle wash"
+  },
+  "tags": [
+   "textile",
+   "quilt",
+   "patchwork",
+   "handmade",
+   "season:diwali",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "ribbed-cotton-socks",
+  "name": "Ribbed cotton socks",
+  "category": "socks",
+  "range": "everyday",
+  "blurb": "A plain ribbed pair in cotton blend, free size.",
+  "body": "Easy to give to a whole office because one size fits most adults. Put the logo on a paper band or a small embroidery at the cuff.",
+  "prices": [
+   [
+    100,
+    95
+   ],
+   [
+    250,
+    82
+   ],
+   [
+    500,
+    72
+   ],
+   [
+    1000,
+    64
+   ],
+   [
+    2500,
+    56
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-ribbed-cotton-socks"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Mustard",
+    "#d39a2c"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ],
+   [
+    "Grey",
+    "#8d8f91"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Fabric": "Cotton blend",
+   "Size": "Free, adult",
+   "Length": "Crew"
+  },
+  "tags": [
+   "socks",
+   "apparel",
+   "onboarding",
+   "season:newyear",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "printed-novelty-socks",
+  "name": "Printed novelty socks",
+  "category": "socks",
+  "range": "everyday",
+  "blurb": "Socks knitted with your own repeat pattern or mascot.",
+  "body": "The design is knitted in, so it does not crack or peel. Allow time for a sample pair before the bulk run.",
+  "prices": [
+   [
+    100,
+    180
+   ],
+   [
+    250,
+    160
+   ],
+   [
+    500,
+    142
+   ],
+   [
+    1000,
+    128
+   ],
+   [
+    2500,
+    115
+   ]
+  ],
+  "days": 21,
+  "images": [
+   "p-printed-novelty-socks"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Pink",
+    "#e3a1b0"
+   ],
+   [
+    "Blue",
+    "#2f5d8a"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Fabric": "Cotton blend",
+   "Size": "Free, adult",
+   "Design": "Knitted to order"
+  },
+  "tags": [
+   "socks",
+   "fun",
+   "campaign",
+   "season:holi",
+   "season:womensday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cable-knit-winter-socks",
+  "name": "Cable knit winter socks",
+  "category": "socks",
+  "range": "everyday",
+  "blurb": "A thick knitted pair for cold offices and winter travel.",
+  "body": "Heavier than everyday socks, so better for northern offices and year-end kits. Branding sits on a band or label.",
+  "prices": [
+   [
+    50,
+    260
+   ],
+   [
+    100,
+    240
+   ],
+   [
+    250,
+    215
+   ],
+   [
+    500,
+    192
+   ],
+   [
+    1000,
+    175
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-cable-knit-winter-socks"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8d8f91"
+   ],
+   [
+    "Cream",
+    "#efe6d3"
+   ],
+   [
+    "Brown",
+    "#6b4a32"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "paper band"
+  ],
+  "spec": {
+   "Fabric": "Wool blend",
+   "Size": "Free, adult"
+  },
+  "tags": [
+   "socks",
+   "winter",
+   "knit",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ }
+]

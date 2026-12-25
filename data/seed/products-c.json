@@ -1,0 +1,3663 @@
+[
+ {
+  "slug": "sticky-note-pad-set",
+  "name": "Sticky note pad set",
+  "category": "stationery",
+  "range": "everyday",
+  "blurb": "Four coloured pads for workshops and desks.",
+  "body": "A low cost filler for training kits. The logo goes on the paper band or cover sleeve, not on each note.",
+  "prices": [
+   [
+    100,
+    48
+   ],
+   [
+    250,
+    42
+   ],
+   [
+    500,
+    36
+   ],
+   [
+    1000,
+    32
+   ],
+   [
+    2500,
+    28
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-sticky-note-pad-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multi",
+    "#d9822b"
+   ],
+   [
+    "Yellow",
+    "#e2b93b"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Set": "4 pads, 100 sheets each",
+   "Size": "76 x 76 mm"
+  },
+  "tags": [
+   "sticky notes",
+   "workshop",
+   "stationery",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "pastel-highlighter-set",
+  "name": "Pastel highlighter set",
+  "category": "stationery",
+  "range": "everyday",
+  "blurb": "Four soft colour highlighters in a printed sleeve.",
+  "body": "Useful for study kits and new joiner desks. The barrels are slim, so a one line logo works best.",
+  "prices": [
+   [
+    100,
+    89
+   ],
+   [
+    250,
+    79
+   ],
+   [
+    500,
+    70
+   ],
+   [
+    1000,
+    64
+   ],
+   [
+    2500,
+    58
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-pastel-highlighter-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Pastel",
+    "#f2cdd6"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Set": "4 highlighters",
+   "Tip": "Chisel"
+  },
+  "tags": [
+   "highlighter",
+   "study",
+   "stationery",
+   "season:newyear-april",
+   "season:womensday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "colour-pencil-set",
+  "name": "Natural wood colour pencil set",
+  "category": "stationery",
+  "range": "everyday",
+  "blurb": "Twelve colour pencils with plain wood barrels.",
+  "body": "Good for family days and children of staff. The logo sits on the box or on one side of each pencil.",
+  "prices": [
+   [
+    100,
+    75
+   ],
+   [
+    250,
+    68
+   ],
+   [
+    500,
+    60
+   ],
+   [
+    1000,
+    54
+   ],
+   [
+    2500,
+    49
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-colour-pencil-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#d8b98c"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Set": "12 pencils",
+   "Barrel": "Unpainted wood"
+  },
+  "tags": [
+   "colour pencils",
+   "kids",
+   "stationery",
+   "season:christmas",
+   "season:holi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "copper-paper-clip-tin",
+  "name": "Copper paper clips in a tin",
+  "category": "stationery",
+  "range": "everyday",
+  "blurb": "Copper coloured clips packed in a small metal tin.",
+  "body": "A tiny desk extra that fits inside any gift box. The mark goes on the tin lid.",
+  "prices": [
+   [
+    100,
+    65
+   ],
+   [
+    250,
+    58
+   ],
+   [
+    500,
+    50
+   ],
+   [
+    1000,
+    45
+   ],
+   [
+    2500,
+    40
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-copper-paper-clip-tin"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Copper",
+    "#b87352"
+   ],
+   [
+    "Silver",
+    "#c7c9cc"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Count": "50 clips",
+   "Pack": "Metal tin"
+  },
+  "tags": [
+   "paper clips",
+   "desk",
+   "stationery",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "mini-desk-stapler",
+  "name": "Mini desk stapler",
+  "category": "stationery",
+  "range": "everyday",
+  "blurb": "A palm sized stapler with a smoked clear body.",
+  "body": "Small and practical for welcome kits. The curved top takes only a small one colour logo.",
+  "prices": [
+   [
+    100,
+    95
+   ],
+   [
+    250,
+    86
+   ],
+   [
+    500,
+    78
+   ],
+   [
+    1000,
+    70
+   ],
+   [
+    2500,
+    64
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-mini-desk-stapler"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8b8d90"
+   ],
+   [
+    "Blue",
+    "#2457a6"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Staples": "No. 10",
+   "Size": "About 8 cm"
+  },
+  "tags": [
+   "stapler",
+   "desk",
+   "welcome kit",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wax-seal-letter-kit",
+  "name": "Wax seal letter kit",
+  "category": "stationery",
+  "range": "everyday",
+  "blurb": "A brass seal, wax and envelopes for signed notes from leadership.",
+  "body": "The seal can be cut with your mark, which makes the first batch slower. It suits small lists where each note is written by hand.",
+  "prices": [
+   [
+    25,
+    890
+   ],
+   [
+    50,
+    820
+   ],
+   [
+    100,
+    740
+   ],
+   [
+    250,
+    690
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-wax-seal-letter-kit"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#b3262b"
+   ],
+   [
+    "Copper",
+    "#b87352"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "foil"
+  ],
+  "spec": {
+   "Includes": "Brass seal, wax sticks, 10 envelopes",
+   "Seal": "Custom cut"
+  },
+  "tags": [
+   "wax seal",
+   "letter",
+   "leadership",
+   "season:newyear",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-bookmark",
+  "name": "Slim wooden bookmark",
+  "category": "stationery",
+  "range": "everyday",
+  "blurb": "A thin dark wood bookmark that sits inside any book or diary.",
+  "body": "Pair it with a book or planner. Wood grain differs from piece to piece.",
+  "prices": [
+   [
+    100,
+    85
+   ],
+   [
+    250,
+    72
+   ],
+   [
+    500,
+    62
+   ],
+   [
+    1000,
+    55
+   ],
+   [
+    2500,
+    48
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-wooden-bookmark"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Walnut",
+    "#5c3a24"
+   ],
+   [
+    "Oak",
+    "#c29a6b"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Material": "Wood",
+   "Length": "About 15 cm"
+  },
+  "tags": [
+   "bookmark",
+   "reading",
+   "wood",
+   "season:ugadi",
+   "season:onam"
+  ],
+  "active": true
+ },
+ {
+  "slug": "canvas-pencil-roll",
+  "name": "Fabric pencil roll with colours",
+  "category": "stationery",
+  "range": "everyday",
+  "blurb": "A tie up fabric roll with slots for pencils or pens.",
+  "body": "It packs flat for travel and off sites. The logo is stitched or printed on the outer flap.",
+  "prices": [
+   [
+    50,
+    390
+   ],
+   [
+    100,
+    350
+   ],
+   [
+    250,
+    310
+   ],
+   [
+    500,
+    285
+   ],
+   [
+    1000,
+    260
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-canvas-pencil-roll"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#b3262b"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ],
+   [
+    "Natural",
+    "#d8b98c"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "screen print",
+   "woven label"
+  ],
+  "spec": {
+   "Slots": "18",
+   "Material": "Woven fabric"
+  },
+  "tags": [
+   "pencil roll",
+   "pouch",
+   "artist",
+   "season:holi",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "printed-washi-tape-set",
+  "name": "Printed washi tape set",
+  "category": "stationery",
+  "range": "everyday",
+  "blurb": "Patterned paper tapes that can be printed in a festive or brand design.",
+  "body": "A cheerful add on for wrapping and journals. Custom patterns need a larger first order.",
+  "prices": [
+   [
+    100,
+    120
+   ],
+   [
+    250,
+    105
+   ],
+   [
+    500,
+    92
+   ],
+   [
+    1000,
+    82
+   ],
+   [
+    2500,
+    74
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-printed-washi-tape-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multi",
+    "#d9822b"
+   ],
+   [
+    "Copper",
+    "#b87352"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "foil",
+   "paper band"
+  ],
+  "spec": {
+   "Set": "4 rolls",
+   "Width": "15 mm"
+  },
+  "tags": [
+   "washi tape",
+   "wrapping",
+   "journal",
+   "season:womensday",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "spiral-sketchbook",
+  "name": "Spiral sketchbook",
+  "category": "stationery",
+  "range": "everyday",
+  "blurb": "A wire bound book of blank heavy pages that opens flat.",
+  "body": "Good for design teams and idea sessions. The blank cover takes print or a sleeve.",
+  "prices": [
+   [
+    100,
+    195
+   ],
+   [
+    250,
+    175
+   ],
+   [
+    500,
+    158
+   ],
+   [
+    1000,
+    142
+   ],
+   [
+    2500,
+    130
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-spiral-sketchbook"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Kraft",
+    "#c9a97c"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print",
+   "foil"
+  ],
+  "spec": {
+   "Size": "A4",
+   "Pages": "80, plain, 140 gsm"
+  },
+  "tags": [
+   "sketchbook",
+   "drawing",
+   "design",
+   "season:newyear",
+   "season:ganesha"
+  ],
+  "active": true
+ },
+ {
+  "slug": "printed-polyester-lanyard",
+  "name": "Printed polyester lanyard",
+  "category": "lanyards",
+  "range": "everyday",
+  "blurb": "A flat lanyard with a repeating pattern and a metal ring.",
+  "body": "The everyday choice for staff IDs and events. Colours can follow your brand, with the badge quoted separately.",
+  "prices": [
+   [
+    100,
+    42
+   ],
+   [
+    250,
+    34
+   ],
+   [
+    500,
+    28
+   ],
+   [
+    1000,
+    24
+   ],
+   [
+    2500,
+    21
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-printed-polyester-lanyard"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#b3262b"
+   ],
+   [
+    "Blue",
+    "#2457a6"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "sublimation",
+   "screen print"
+  ],
+  "spec": {
+   "Width": "20 mm",
+   "Fitting": "Metal ring"
+  },
+  "tags": [
+   "lanyard",
+   "event",
+   "staff id",
+   "season:independence",
+   "season:republicday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "conference-badge-lanyard-kit",
+  "name": "Conference badge and lanyard kit",
+  "category": "lanyards",
+  "range": "everyday",
+  "blurb": "A black lanyard, clear sleeve and printed name card for each delegate.",
+  "body": "We print names from your list and pack them in order. Send the final list a week before the event.",
+  "prices": [
+   [
+    50,
+    95
+   ],
+   [
+    100,
+    82
+   ],
+   [
+    250,
+    72
+   ],
+   [
+    500,
+    65
+   ],
+   [
+    1000,
+    58
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-conference-badge-lanyard-kit"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Blue",
+    "#2457a6"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Includes": "Lanyard, sleeve, name card",
+   "Names": "Printed from your list"
+  },
+  "tags": [
+   "conference",
+   "name badge",
+   "event",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "clear-badge-pouch",
+  "name": "Clear badge pouch with clip lanyard",
+  "category": "lanyards",
+  "range": "everyday",
+  "blurb": "A soft clear pouch on a plain lanyard with a swivel clip.",
+  "body": "Cheap and quick for large gatherings. Your logo goes on the insert card or the lanyard.",
+  "prices": [
+   [
+    100,
+    34
+   ],
+   [
+    250,
+    28
+   ],
+   [
+    500,
+    24
+   ],
+   [
+    1000,
+    22
+   ],
+   [
+    2500,
+    20
+   ]
+  ],
+  "days": 4,
+  "images": [
+   "p-clear-badge-pouch"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Blue",
+    "#2457a6"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Red",
+    "#b3262b"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Card size": "A6 insert",
+   "Lanyard": "12 mm"
+  },
+  "tags": [
+   "badge pouch",
+   "bulk",
+   "event",
+   "season:republicday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "hard-id-card-holder",
+  "name": "Hard ID card holder",
+  "category": "lanyards",
+  "range": "everyday",
+  "blurb": "A rigid white holder with a matching lanyard for office cards.",
+  "body": "It keeps access cards from bending. The back panel takes a small printed logo.",
+  "prices": [
+   [
+    100,
+    78
+   ],
+   [
+    250,
+    66
+   ],
+   [
+    500,
+    58
+   ],
+   [
+    1000,
+    52
+   ],
+   [
+    2500,
+    46
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-hard-id-card-holder"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Card": "CR80 portrait",
+   "Material": "ABS plastic"
+  },
+  "tags": [
+   "id holder",
+   "access card",
+   "office",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cord-lanyard-carabiner",
+  "name": "Rope lanyard with carabiner",
+  "category": "lanyards",
+  "range": "everyday",
+  "blurb": "A round rope lanyard with a metal screw lock carabiner.",
+  "body": "Sturdier than a flat lanyard and popular for offsites and field teams. It is not rated for climbing or load bearing.",
+  "prices": [
+   [
+    50,
+    220
+   ],
+   [
+    100,
+    190
+   ],
+   [
+    250,
+    165
+   ],
+   [
+    500,
+    148
+   ],
+   [
+    1000,
+    135
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-cord-lanyard-carabiner"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Yellow",
+    "#e2b93b"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Green",
+    "#3f5c4a"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "laser engraving"
+  ],
+  "spec": {
+   "Cord": "8 mm rope",
+   "Clip": "Aluminium carabiner"
+  },
+  "tags": [
+   "lanyard",
+   "carabiner",
+   "outdoor",
+   "season:pongal"
+  ],
+  "active": true
+ },
+ {
+  "slug": "stitched-id-badge-holder",
+  "name": "Stitched ID badge holder",
+  "category": "lanyards",
+  "range": "everyday",
+  "blurb": "A dark stitched card holder on a neck strap, smarter than a plastic sleeve.",
+  "body": "Meant for managers and client facing teams. Leather look finishes vary slightly between batches.",
+  "prices": [
+   [
+    50,
+    260
+   ],
+   [
+    100,
+    235
+   ],
+   [
+    250,
+    205
+   ],
+   [
+    500,
+    185
+   ],
+   [
+    1000,
+    168
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-stitched-id-badge-holder"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Brown",
+    "#6b4128"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "laser engraving",
+   "foil"
+  ],
+  "spec": {
+   "Card": "CR80 portrait",
+   "Material": "PU leather"
+  },
+  "tags": [
+   "id holder",
+   "leather",
+   "staff id",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "pin-button-badge",
+  "name": "Round pin button badge",
+  "category": "lanyards",
+  "range": "everyday",
+  "blurb": "A printed pin badge for campaigns, volunteer days and launches.",
+  "body": "The lowest cost way to get everyone wearing the same message. Full colour artwork is fine.",
+  "prices": [
+   [
+    100,
+    18
+   ],
+   [
+    250,
+    14
+   ],
+   [
+    500,
+    11
+   ],
+   [
+    1000,
+    9
+   ],
+   [
+    2500,
+    8
+   ]
+  ],
+  "days": 4,
+  "images": [
+   "p-pin-button-badge"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Diameter": "58 mm",
+   "Back": "Safety pin"
+  },
+  "tags": [
+   "pin badge",
+   "campaign",
+   "bulk",
+   "season:womensday",
+   "season:independence"
+  ],
+  "active": true
+ },
+ {
+  "slug": "enamel-lapel-pin",
+  "name": "Custom enamel lapel pin",
+  "category": "lanyards",
+  "range": "everyday",
+  "blurb": "A die struck metal pin with enamel colour, made to your shape.",
+  "body": "Suited to service milestones and founding day gifts. A mould is made first, so allow extra time.",
+  "prices": [
+   [
+    50,
+    165
+   ],
+   [
+    100,
+    135
+   ],
+   [
+    250,
+    110
+   ],
+   [
+    500,
+    92
+   ],
+   [
+    1000,
+    80
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-enamel-lapel-pin"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Copper",
+    "#b87352"
+   ],
+   [
+    "Silver",
+    "#c7c9cc"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Size": "About 30 mm",
+   "Back": "Butterfly clutch"
+  },
+  "tags": [
+   "enamel pin",
+   "milestone",
+   "award",
+   "season:independence",
+   "season:republicday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "walnut-wall-frame",
+  "name": "Dark wood wall frame",
+  "category": "frames",
+  "range": "everyday",
+  "blurb": "A deep brown moulded frame for team photos and citations.",
+  "body": "It looks formal enough for long service awards. A small plate or engraving goes on the lower edge.",
+  "prices": [
+   [
+    25,
+    780
+   ],
+   [
+    50,
+    720
+   ],
+   [
+    100,
+    650
+   ],
+   [
+    250,
+    590
+   ],
+   [
+    500,
+    540
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-walnut-wall-frame"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Walnut",
+    "#5c3a24"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "foil"
+  ],
+  "spec": {
+   "Photo size": "8 x 10 in",
+   "Material": "Wood"
+  },
+  "tags": [
+   "photo frame",
+   "wood",
+   "award",
+   "season:pongal"
+  ],
+  "active": true
+ },
+ {
+  "slug": "white-tabletop-frame",
+  "name": "White tabletop photo frame",
+  "category": "frames",
+  "range": "everyday",
+  "blurb": "A simple white frame that stands on a desk.",
+  "body": "A safe gift for a team picture. We can fit the printed photo before packing.",
+  "prices": [
+   [
+    25,
+    260
+   ],
+   [
+    50,
+    235
+   ],
+   [
+    100,
+    210
+   ],
+   [
+    250,
+    185
+   ],
+   [
+    500,
+    165
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-white-tabletop-frame"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Photo size": "5 x 7 in",
+   "Stand": "Easel back"
+  },
+  "tags": [
+   "photo frame",
+   "desk",
+   "team photo",
+   "season:womensday",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "oak-square-frame",
+  "name": "Square light wood frame",
+  "category": "frames",
+  "range": "everyday",
+  "blurb": "A thin square frame in a light wood finish.",
+  "body": "It suits prints, fabric pieces and pressed keepsakes. The narrow edge allows only a tiny mark.",
+  "prices": [
+   [
+    25,
+    520
+   ],
+   [
+    50,
+    470
+   ],
+   [
+    100,
+    420
+   ],
+   [
+    250,
+    375
+   ],
+   [
+    500,
+    340
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-oak-square-frame"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Oak",
+    "#c29a6b"
+   ],
+   [
+    "Walnut",
+    "#5c3a24"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "12 x 12 in",
+   "Material": "Wood with clear front"
+  },
+  "tags": [
+   "frame",
+   "square",
+   "wood",
+   "season:onam",
+   "season:ugadi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "rose-metal-frame",
+  "name": "Copper tone metal frame with mount",
+  "category": "frames",
+  "range": "everyday",
+  "blurb": "A slim metal frame with a wide white mount.",
+  "body": "The mount gives room for a printed message under the photo. It is a good choice for leadership gifts.",
+  "prices": [
+   [
+    25,
+    950
+   ],
+   [
+    50,
+    880
+   ],
+   [
+    100,
+    800
+   ],
+   [
+    250,
+    730
+   ],
+   [
+    500,
+    670
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-rose-metal-frame"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Copper",
+    "#b87352"
+   ],
+   [
+    "Silver",
+    "#c7c9cc"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "foil"
+  ],
+  "spec": {
+   "Frame size": "12 x 16 in",
+   "Material": "Aluminium profile"
+  },
+  "tags": [
+   "metal frame",
+   "leadership",
+   "premium",
+   "season:diwali",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "botanical-print-trio",
+  "name": "Botanical print set of three",
+  "category": "frames",
+  "range": "everyday",
+  "blurb": "Three framed leaf prints that hang together.",
+  "body": "A calm office or housewarming gift. The logo is kept to the back so the prints stay clean.",
+  "prices": [
+   [
+    10,
+    1850
+   ],
+   [
+    25,
+    1700
+   ],
+   [
+    50,
+    1550
+   ],
+   [
+    100,
+    1420
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-botanical-print-trio"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Oak",
+    "#c29a6b"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Set": "3 framed prints",
+   "Each": "A4"
+  },
+  "tags": [
+   "wall art",
+   "prints",
+   "plants",
+   "season:ugadi",
+   "season:ganesha"
+  ],
+  "active": true
+ },
+ {
+  "slug": "six-frame-photo-wall",
+  "name": "Six frame photo wall set",
+  "category": "frames",
+  "range": "everyday",
+  "blurb": "Six matching black frames for a wall of team moments.",
+  "body": "Send six photos per set and we print and fit them. It ships in one flat carton with a hanging guide.",
+  "prices": [
+   [
+    10,
+    3400
+   ],
+   [
+    25,
+    3100
+   ],
+   [
+    50,
+    2850
+   ],
+   [
+    100,
+    2600
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-six-frame-photo-wall"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Set": "6 frames with mounts",
+   "Each": "8 x 10 in"
+  },
+  "tags": [
+   "gallery wall",
+   "premium",
+   "team photo",
+   "season:diwali",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "landscape-canvas-print",
+  "name": "Stretched canvas print",
+  "category": "frames",
+  "range": "everyday",
+  "blurb": "A photograph or artwork printed on canvas over a wood frame.",
+  "body": "Use an office view, a city scene or a team picture. High resolution files give the best result.",
+  "prices": [
+   [
+    25,
+    1100
+   ],
+   [
+    50,
+    990
+   ],
+   [
+    100,
+    890
+   ],
+   [
+    250,
+    800
+   ],
+   [
+    500,
+    730
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-landscape-canvas-print"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#d8b98c"
+   ]
+  ],
+  "marks": [
+   "uv print"
+  ],
+  "spec": {
+   "Size": "16 x 20 in",
+   "Depth": "1.5 in"
+  },
+  "tags": [
+   "canvas",
+   "wall art",
+   "photo",
+   "season:pongal",
+   "season:eid"
+  ],
+  "active": true
+ },
+ {
+  "slug": "art-postcard-set",
+  "name": "Illustrated art card set",
+  "category": "frames",
+  "range": "everyday",
+  "blurb": "A set of printed cards with festive or regional artwork.",
+  "body": "Works as a mailer, a desk display or a thank you pack. Designs can change for each festival.",
+  "prices": [
+   [
+    50,
+    160
+   ],
+   [
+    100,
+    135
+   ],
+   [
+    250,
+    115
+   ],
+   [
+    500,
+    98
+   ],
+   [
+    1000,
+    85
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-art-postcard-set"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Multi",
+    "#d9822b"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Set": "8 cards with envelopes",
+   "Stock": "300 gsm"
+  },
+  "tags": [
+   "postcards",
+   "cards",
+   "art",
+   "season:diwali",
+   "season:eid",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "framed-art-poster",
+  "name": "Small framed art print",
+  "category": "frames",
+  "range": "everyday",
+  "blurb": "A small print in a fine frame with a wide white border.",
+  "body": "Choose one artwork for everyone or a few to mix. It fits easily in a gift box.",
+  "prices": [
+   [
+    25,
+    480
+   ],
+   [
+    50,
+    430
+   ],
+   [
+    100,
+    385
+   ],
+   [
+    250,
+    340
+   ],
+   [
+    500,
+    305
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-framed-art-poster"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Walnut",
+    "#5c3a24"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "foil"
+  ],
+  "spec": {
+   "Size": "A4 frame, A5 art"
+  },
+  "tags": [
+   "art print",
+   "frame",
+   "decor",
+   "season:holi",
+   "season:onam"
+  ],
+  "active": true
+ },
+ {
+  "slug": "fitness-band",
+  "name": "Fitness band",
+  "category": "smart",
+  "range": "everyday",
+  "blurb": "A slim band with a colour screen that counts steps.",
+  "body": "A common pick for wellness drives. Health readings are a guide only and are not medical.",
+  "prices": [
+   [
+    25,
+    1599
+   ],
+   [
+    50,
+    1499
+   ],
+   [
+    100,
+    1399
+   ],
+   [
+    250,
+    1299
+   ],
+   [
+    500,
+    1199
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-fitness-band"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Blue",
+    "#2457a6"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Screen": "About 1.1 in colour",
+   "Phone": "Android and iOS app"
+  },
+  "tags": [
+   "fitness band",
+   "wellness",
+   "smart",
+   "season:newyear",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "square-smartwatch",
+  "name": "Square dial smartwatch",
+  "category": "smart",
+  "range": "everyday",
+  "blurb": "An easy everyday smartwatch with a soft strap.",
+  "body": "It shows time, calls and activity. The logo usually goes on the box or the back of the case.",
+  "prices": [
+   [
+    25,
+    2199
+   ],
+   [
+    50,
+    2049
+   ],
+   [
+    100,
+    1899
+   ],
+   [
+    250,
+    1749
+   ],
+   [
+    500,
+    1599
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-square-smartwatch"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Screen": "Square, about 1.7 in",
+   "Charging": "Magnetic"
+  },
+  "tags": [
+   "smartwatch",
+   "wearable",
+   "smart",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "round-dial-smartwatch",
+  "name": "Round dial smartwatch",
+  "category": "smart",
+  "range": "everyday",
+  "blurb": "A premium round watch with a metal bezel.",
+  "body": "For senior staff and long service awards. Confirm the exact model and warranty at quote stage.",
+  "prices": [
+   [
+    10,
+    9500
+   ],
+   [
+    25,
+    8900
+   ],
+   [
+    50,
+    8300
+   ],
+   [
+    100,
+    7700
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-round-dial-smartwatch"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Silver",
+    "#c7c9cc"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Case": "Round, metal bezel",
+   "Extras": "Activity and sleep tracking"
+  },
+  "tags": [
+   "smartwatch",
+   "premium",
+   "long service",
+   "season:diwali",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "colour-smart-bulb",
+  "name": "Colour smart bulb",
+  "category": "smart",
+  "range": "everyday",
+  "blurb": "An app controlled LED bulb that changes colour.",
+  "body": "An affordable first smart home gift, good for festive lighting. The logo goes on the box.",
+  "prices": [
+   [
+    50,
+    449
+   ],
+   [
+    100,
+    399
+   ],
+   [
+    250,
+    359
+   ],
+   [
+    500,
+    320
+   ],
+   [
+    1000,
+    289
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-colour-smart-bulb"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Power": "9 W",
+   "Base": "B22 or E27"
+  },
+  "tags": [
+   "smart bulb",
+   "lighting",
+   "smart home",
+   "season:diwali",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "smart-ring",
+  "name": "Smart ring",
+  "category": "smart",
+  "range": "everyday",
+  "blurb": "A light ring that tracks sleep and activity without a screen.",
+  "body": "Sizes must be collected from each person before ordering. Battery life and app features vary by model.",
+  "prices": [
+   [
+    10,
+    11500
+   ],
+   [
+    25,
+    10800
+   ],
+   [
+    50,
+    10200
+   ],
+   [
+    100,
+    9600
+   ]
+  ],
+  "days": 18,
+  "images": [
+   "p-smart-ring"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Silver",
+    "#c7c9cc"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Sizes": "6 to 12",
+   "Charging": "Dock"
+  },
+  "tags": [
+   "smart ring",
+   "wellness",
+   "premium",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "indoor-security-camera",
+  "name": "Indoor security camera",
+  "category": "smart",
+  "range": "everyday",
+  "blurb": "A pan and tilt Wi-Fi camera for home.",
+  "body": "Parents and pet owners tend to use it daily. Recording storage may need a memory card or a paid plan.",
+  "prices": [
+   [
+    25,
+    1699
+   ],
+   [
+    50,
+    1599
+   ],
+   [
+    100,
+    1499
+   ],
+   [
+    250,
+    1399
+   ],
+   [
+    500,
+    1299
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-indoor-security-camera"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Video": "1080p",
+   "View": "Pan and tilt"
+  },
+  "tags": [
+   "security camera",
+   "smart home",
+   "family",
+   "season:pongal"
+  ],
+  "active": true
+ },
+ {
+  "slug": "digital-weighing-scale",
+  "name": "Digital body weight scale",
+  "category": "smart",
+  "range": "everyday",
+  "blurb": "A flat white scale for wellness programmes.",
+  "body": "Simple to use and needs no setup in the basic version. A logo can be printed on the top plate.",
+  "prices": [
+   [
+    25,
+    850
+   ],
+   [
+    50,
+    790
+   ],
+   [
+    100,
+    720
+   ],
+   [
+    250,
+    650
+   ],
+   [
+    500,
+    590
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-digital-weighing-scale"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Capacity": "Up to 150 kg",
+   "Power": "Batteries"
+  },
+  "tags": [
+   "weighing scale",
+   "wellness",
+   "health",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "tracker-tag-leather-loop",
+  "name": "Tracker tag in a leather loop",
+  "category": "smart",
+  "range": "everyday",
+  "blurb": "A small tag that helps find keys or bags, held in a leather loop.",
+  "body": "Say whether your staff mostly use iPhone or Android, as tags differ. The loop can carry initials.",
+  "prices": [
+   [
+    25,
+    1450
+   ],
+   [
+    50,
+    1350
+   ],
+   [
+    100,
+    1250
+   ],
+   [
+    250,
+    1150
+   ],
+   [
+    500,
+    1050
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-tracker-tag-leather-loop"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Tan",
+    "#b07a45"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "laser engraving",
+   "foil"
+  ],
+  "spec": {
+   "Battery": "Replaceable coin cell",
+   "Holder": "Leather loop with ring"
+  },
+  "tags": [
+   "tracker",
+   "keys",
+   "travel",
+   "season:eid",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "aluminium-laptop-stand",
+  "name": "Raised laptop stand",
+  "category": "gadgets",
+  "range": "everyday",
+  "blurb": "A one piece stand that lifts a laptop to a comfortable angle.",
+  "body": "Useful for hybrid teams. The front face has room for a small logo.",
+  "prices": [
+   [
+    50,
+    790
+   ],
+   [
+    100,
+    720
+   ],
+   [
+    250,
+    650
+   ],
+   [
+    500,
+    590
+   ],
+   [
+    1000,
+    540
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-aluminium-laptop-stand"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Silver",
+    "#c7c9cc"
+   ],
+   [
+    "Grey",
+    "#8b8d90"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Fits": "11 to 16 in",
+   "Material": "Aluminium or acrylic"
+  },
+  "tags": [
+   "laptop stand",
+   "desk",
+   "hybrid work",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "clip-on-webcam",
+  "name": "Clip on webcam",
+  "category": "gadgets",
+  "range": "everyday",
+  "blurb": "A webcam that clips to the top of a monitor.",
+  "body": "For remote staff who spend the day on calls. It plugs in by USB.",
+  "prices": [
+   [
+    50,
+    1650
+   ],
+   [
+    100,
+    1550
+   ],
+   [
+    250,
+    1420
+   ],
+   [
+    500,
+    1300
+   ],
+   [
+    1000,
+    1200
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-clip-on-webcam"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8b8d90"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Video": "1080p with mic",
+   "Connection": "USB"
+  },
+  "tags": [
+   "webcam",
+   "remote work",
+   "calls",
+   "season:newyear-april"
+  ],
+  "active": true
+ },
+ {
+  "slug": "desk-ring-light",
+  "name": "Ring light on a stand",
+  "category": "gadgets",
+  "range": "everyday",
+  "blurb": "A round LED light with a stand for calls and recording.",
+  "body": "Helps faces show clearly on video. The logo goes on the carton.",
+  "prices": [
+   [
+    50,
+    690
+   ],
+   [
+    100,
+    630
+   ],
+   [
+    250,
+    570
+   ],
+   [
+    500,
+    520
+   ],
+   [
+    1000,
+    470
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-desk-ring-light"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Diameter": "10 in",
+   "Power": "USB"
+  },
+  "tags": [
+   "ring light",
+   "video",
+   "creator",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "handheld-mini-fan",
+  "name": "Handheld mini fan",
+  "category": "gadgets",
+  "range": "everyday",
+  "blurb": "A small rechargeable fan for hot commutes.",
+  "body": "A well timed summer gift. Printing fits on the handle.",
+  "prices": [
+   [
+    100,
+    260
+   ],
+   [
+    250,
+    235
+   ],
+   [
+    500,
+    210
+   ],
+   [
+    1000,
+    190
+   ],
+   [
+    2500,
+    170
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-handheld-mini-fan"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Pink",
+    "#e59a9c"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Blue",
+    "#2457a6"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Charging": "USB",
+   "Speeds": "3"
+  },
+  "tags": [
+   "mini fan",
+   "summer",
+   "travel",
+   "season:ugadi",
+   "season:eid",
+   "season:holi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "gooseneck-desk-lamp",
+  "name": "Gooseneck desk lamp",
+  "category": "gadgets",
+  "range": "everyday",
+  "blurb": "A cream lamp with a bendable neck.",
+  "body": "A classic study and desk lamp. The base takes a small logo.",
+  "prices": [
+   [
+    50,
+    620
+   ],
+   [
+    100,
+    560
+   ],
+   [
+    250,
+    505
+   ],
+   [
+    500,
+    460
+   ],
+   [
+    1000,
+    420
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-gooseneck-desk-lamp"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Cream",
+    "#efe6cf"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Pink",
+    "#e59a9c"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Bulb": "LED, up to 7 W",
+   "Neck": "Flexible metal"
+  },
+  "tags": [
+   "desk lamp",
+   "study",
+   "desk",
+   "season:ganesha",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "folding-lantern-lamp",
+  "name": "Folding lantern lamp",
+  "category": "gadgets",
+  "range": "everyday",
+  "blurb": "A cordless lamp that folds flat and opens into a reading light or lantern.",
+  "body": "Handy during power cuts and for travel. The side arm can be printed.",
+  "prices": [
+   [
+    50,
+    780
+   ],
+   [
+    100,
+    710
+   ],
+   [
+    250,
+    640
+   ],
+   [
+    500,
+    580
+   ],
+   [
+    1000,
+    530
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-folding-lantern-lamp"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8b8d90"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Charging": "USB",
+   "Light": "Dimmable LED"
+  },
+  "tags": [
+   "lamp",
+   "portable",
+   "reading",
+   "season:diwali",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "moon-night-lamp",
+  "name": "Moon night lamp",
+  "category": "gadgets",
+  "range": "everyday",
+  "blurb": "A textured globe lamp on a small wooden stand.",
+  "body": "Popular with families at festival time. A name or logo can be engraved on the stand.",
+  "prices": [
+   [
+    50,
+    520
+   ],
+   [
+    100,
+    470
+   ],
+   [
+    250,
+    420
+   ],
+   [
+    500,
+    380
+   ],
+   [
+    1000,
+    345
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-moon-night-lamp"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Yellow",
+    "#e2b93b"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Diameter": "15 cm",
+   "Charging": "USB"
+  },
+  "tags": [
+   "night lamp",
+   "decor",
+   "family",
+   "season:eid",
+   "season:christmas",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "phone-tripod",
+  "name": "Phone tripod with bendable arm",
+  "category": "gadgets",
+  "range": "everyday",
+  "blurb": "A tall tripod with a flexible phone holder.",
+  "body": "For trainers, sales demos and creators. It folds down for carrying.",
+  "prices": [
+   [
+    50,
+    890
+   ],
+   [
+    100,
+    820
+   ],
+   [
+    250,
+    740
+   ],
+   [
+    500,
+    680
+   ],
+   [
+    1000,
+    620
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-phone-tripod"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Height": "Up to 1.6 m",
+   "Holder": "Fits most phones"
+  },
+  "tags": [
+   "tripod",
+   "video",
+   "training",
+   "season:independence"
+  ],
+  "active": true
+ },
+ {
+  "slug": "usb-desk-humidifier",
+  "name": "USB desk humidifier",
+  "category": "gadgets",
+  "range": "everyday",
+  "blurb": "A slim humidifier that sends a fine mist at the desk.",
+  "body": "Comfortable in air conditioned offices. It needs clean water and regular rinsing.",
+  "prices": [
+   [
+    50,
+    540
+   ],
+   [
+    100,
+    490
+   ],
+   [
+    250,
+    440
+   ],
+   [
+    500,
+    400
+   ],
+   [
+    1000,
+    365
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-usb-desk-humidifier"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Tank": "About 400 ml",
+   "Power": "USB"
+  },
+  "tags": [
+   "humidifier",
+   "wellness",
+   "desk",
+   "season:pongal",
+   "season:womensday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-digital-clock",
+  "name": "Wood finish digital clock",
+  "category": "gadgets",
+  "range": "everyday",
+  "blurb": "A block shaped desk clock with glowing numbers.",
+  "body": "Shows the time clearly without taking much space. The top or side can be engraved.",
+  "prices": [
+   [
+    50,
+    480
+   ],
+   [
+    100,
+    430
+   ],
+   [
+    250,
+    390
+   ],
+   [
+    500,
+    350
+   ],
+   [
+    1000,
+    315
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-wooden-digital-clock"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Walnut",
+    "#5c3a24"
+   ],
+   [
+    "Oak",
+    "#c29a6b"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Display": "LED with alarm",
+   "Power": "USB or batteries"
+  },
+  "tags": [
+   "clock",
+   "desk",
+   "wood",
+   "season:ugadi",
+   "season:newyear",
+   "season:republicday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "tan-bifold-wallet",
+  "name": "Brown leather bifold wallet",
+  "category": "wallets",
+  "range": "everyday",
+  "blurb": "A classic folding wallet with card slots and a note pocket.",
+  "body": "A dependable gift for any team. Leather marks and shade vary a little.",
+  "prices": [
+   [
+    50,
+    540
+   ],
+   [
+    100,
+    495
+   ],
+   [
+    250,
+    450
+   ],
+   [
+    500,
+    410
+   ],
+   [
+    1000,
+    375
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-tan-bifold-wallet"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Brown",
+    "#6b4128"
+   ],
+   [
+    "Tan",
+    "#b07a45"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil",
+   "laser engraving"
+  ],
+  "spec": {
+   "Material": "Leather",
+   "Slots": "6 cards"
+  },
+  "tags": [
+   "wallet",
+   "leather",
+   "bifold",
+   "season:diwali",
+   "season:pongal"
+  ],
+  "active": true
+ },
+ {
+  "slug": "black-card-sleeve",
+  "name": "Slim card sleeve",
+  "category": "wallets",
+  "range": "everyday",
+  "blurb": "A flat card holder with slots on both sides.",
+  "body": "Fits a front pocket and takes initials well. It holds only a few cards.",
+  "prices": [
+   [
+    100,
+    190
+   ],
+   [
+    250,
+    170
+   ],
+   [
+    500,
+    150
+   ],
+   [
+    1000,
+    132
+   ],
+   [
+    2500,
+    118
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-black-card-sleeve"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Tan",
+    "#b07a45"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil",
+   "laser engraving"
+  ],
+  "spec": {
+   "Material": "PU or leather",
+   "Slots": "4 plus centre"
+  },
+  "tags": [
+   "card holder",
+   "slim",
+   "wallet",
+   "season:newyear-april",
+   "season:independence"
+  ],
+  "active": true
+ },
+ {
+  "slug": "crazy-horse-leather-wallet",
+  "name": "Vintage finish leather wallet",
+  "category": "wallets",
+  "range": "everyday",
+  "blurb": "A matte brown wallet in pull up leather that shows wear with character.",
+  "body": "Scratches are part of the look, so say if recipients expect a flawless finish. It suits senior gifting.",
+  "prices": [
+   [
+    25,
+    890
+   ],
+   [
+    50,
+    820
+   ],
+   [
+    100,
+    750
+   ],
+   [
+    250,
+    690
+   ],
+   [
+    500,
+    640
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-crazy-horse-leather-wallet"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Brown",
+    "#6b4128"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "laser engraving"
+  ],
+  "spec": {
+   "Material": "Pull up leather",
+   "Fold": "Bifold, upright"
+  },
+  "tags": [
+   "wallet",
+   "leather",
+   "premium",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "snap-coin-pouch",
+  "name": "Snap button leather pouch",
+  "category": "wallets",
+  "range": "everyday",
+  "blurb": "A small pouch for coins, earphones or cards.",
+  "body": "Simple stitching and one brass snap. A good size for women and men alike.",
+  "prices": [
+   [
+    100,
+    240
+   ],
+   [
+    250,
+    215
+   ],
+   [
+    500,
+    190
+   ],
+   [
+    1000,
+    170
+   ],
+   [
+    2500,
+    152
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-snap-coin-pouch"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Tan",
+    "#b07a45"
+   ],
+   [
+    "Brown",
+    "#6b4128"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "laser engraving"
+  ],
+  "spec": {
+   "Material": "Leather",
+   "Width": "About 11 cm"
+  },
+  "tags": [
+   "pouch",
+   "coin purse",
+   "leather",
+   "season:onam",
+   "season:ganesha"
+  ],
+  "active": true
+ },
+ {
+  "slug": "ladies-zip-wallet",
+  "name": "Compact flap wallet",
+  "category": "wallets",
+  "range": "everyday",
+  "blurb": "A structured small wallet with a front flap, in a bright colour.",
+  "body": "Works well for Womens Day and festive lists. The logo is kept small and blind pressed.",
+  "prices": [
+   [
+    50,
+    620
+   ],
+   [
+    100,
+    570
+   ],
+   [
+    250,
+    515
+   ],
+   [
+    500,
+    470
+   ],
+   [
+    1000,
+    430
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-ladies-zip-wallet"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Red",
+    "#b3262b"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Cream",
+    "#efe6cf"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Material": "PU leather",
+   "Closure": "Flap"
+  },
+  "tags": [
+   "wallet",
+   "women",
+   "compact",
+   "season:womensday",
+   "season:navratri"
+  ],
+  "active": true
+ },
+ {
+  "slug": "zip-wallet-key-strap",
+  "name": "Zip wallet and key strap set",
+  "category": "wallets",
+  "range": "everyday",
+  "blurb": "A black zip wallet with a matching key strap.",
+  "body": "Two useful pieces in one box. Both can carry the same initials.",
+  "prices": [
+   [
+    50,
+    760
+   ],
+   [
+    100,
+    700
+   ],
+   [
+    250,
+    640
+   ],
+   [
+    500,
+    590
+   ],
+   [
+    1000,
+    540
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-zip-wallet-key-strap"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Brown",
+    "#6b4128"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "laser engraving",
+   "foil"
+  ],
+  "spec": {
+   "Includes": "Zip wallet, key strap",
+   "Material": "Leather"
+  },
+  "tags": [
+   "wallet",
+   "keys",
+   "gift set",
+   "season:eid",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "leather-passport-cover",
+  "name": "Leather passport cover",
+  "category": "wallets",
+  "range": "everyday",
+  "blurb": "A stitched cover that protects a passport and holds a boarding pass.",
+  "body": "A natural choice for offsites and overseas teams. Names can be added one by one.",
+  "prices": [
+   [
+    50,
+    420
+   ],
+   [
+    100,
+    380
+   ],
+   [
+    250,
+    340
+   ],
+   [
+    500,
+    310
+   ],
+   [
+    1000,
+    280
+   ]
+  ],
+  "days": 11,
+  "images": [
+   "p-leather-passport-cover"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Green",
+    "#3f5c4a"
+   ],
+   [
+    "Brown",
+    "#6b4128"
+   ],
+   [
+    "Tan",
+    "#b07a45"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil",
+   "laser engraving"
+  ],
+  "spec": {
+   "Material": "Leather",
+   "Fits": "Indian passport"
+  },
+  "tags": [
+   "passport cover",
+   "travel",
+   "leather",
+   "season:newyear",
+   "season:eid"
+  ],
+  "active": true
+ },
+ {
+  "slug": "travel-document-folio",
+  "name": "Open travel document folio",
+  "category": "wallets",
+  "range": "everyday",
+  "blurb": "A leather folio with angled pockets for passport, cards and tickets.",
+  "body": "Larger than a passport cover and meant for frequent travellers. The outside face takes the logo.",
+  "prices": [
+   [
+    25,
+    980
+   ],
+   [
+    50,
+    900
+   ],
+   [
+    100,
+    820
+   ],
+   [
+    250,
+    750
+   ],
+   [
+    500,
+    690
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-travel-document-folio"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Brown",
+    "#6b4128"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Material": "Grain leather",
+   "Pockets": "Passport, cards, slips"
+  },
+  "tags": [
+   "travel",
+   "document holder",
+   "premium",
+   "season:newyear",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "metal-card-wallet",
+  "name": "Metal card wallet",
+  "category": "wallets",
+  "range": "everyday",
+  "blurb": "A rigid metal card case with an elastic band for notes.",
+  "body": "Holds cards tightly and lasts well. The flat plate engraves crisply.",
+  "prices": [
+   [
+    50,
+    850
+   ],
+   [
+    100,
+    780
+   ],
+   [
+    250,
+    710
+   ],
+   [
+    500,
+    650
+   ],
+   [
+    1000,
+    590
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-metal-card-wallet"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Copper",
+    "#b87352"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Silver",
+    "#c7c9cc"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Material": "Aluminium or copper finish",
+   "Cards": "Up to 12"
+  },
+  "tags": [
+   "card wallet",
+   "metal",
+   "rfid",
+   "season:independence",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "fold-over-clutch-wallet",
+  "name": "Long leather clutch wallet",
+  "category": "wallets",
+  "range": "everyday",
+  "blurb": "A long wallet with deep compartments, a snap flap and a wrist strap.",
+  "body": "Room for a phone, cash and cards. Natural leather darkens with use.",
+  "prices": [
+   [
+    25,
+    1650
+   ],
+   [
+    50,
+    1520
+   ],
+   [
+    100,
+    1400
+   ],
+   [
+    250,
+    1290
+   ],
+   [
+    500,
+    1190
+   ]
+  ],
+  "days": 16,
+  "images": [
+   "p-fold-over-clutch-wallet"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#d8b98c"
+   ],
+   [
+    "Tan",
+    "#b07a45"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "laser engraving"
+  ],
+  "spec": {
+   "Material": "Vegetable tanned leather",
+   "Length": "About 19 cm"
+  },
+  "tags": [
+   "clutch",
+   "long wallet",
+   "premium",
+   "season:womensday",
+   "season:diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "event-wristband",
+  "name": "Event wristband",
+  "category": "lanyards",
+  "range": "everyday",
+  "blurb": "A light printed band that shows who has entry.",
+  "body": "For annual days, sports meets and conclaves. Pick a colour for each zone or team.",
+  "prices": [
+   [
+    100,
+    22
+   ],
+   [
+    250,
+    18
+   ],
+   [
+    500,
+    14
+   ],
+   [
+    1000,
+    11
+   ],
+   [
+    2500,
+    8
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-event-wristband"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Yellow",
+    "#e2b93b"
+   ],
+   [
+    "Blue",
+    "#2457a6"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Material": "Vinyl or fabric",
+   "Closure": "Snap or slide lock"
+  },
+  "tags": [
+   "wristband",
+   "event",
+   "bulk",
+   "season:holi",
+   "season:christmas"
+  ],
+  "active": true
+ },
+ {
+  "slug": "lettered-name-badge-cards",
+  "name": "Coloured name badge cards",
+  "category": "lanyards",
+  "range": "everyday",
+  "blurb": "Printed or hand lettered name cards on coloured stock.",
+  "body": "They fit badge sleeves or sit on a table as place cards. Send the name list as a spreadsheet.",
+  "prices": [
+   [
+    100,
+    26
+   ],
+   [
+    250,
+    21
+   ],
+   [
+    500,
+    17
+   ],
+   [
+    1000,
+    15
+   ],
+   [
+    2500,
+    13
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-lettered-name-badge-cards"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Pastel",
+    "#f2cdd6"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "foil"
+  ],
+  "spec": {
+   "Size": "90 x 55 mm",
+   "Stock": "300 gsm"
+  },
+  "tags": [
+   "name card",
+   "badge",
+   "place card",
+   "season:newyear",
+   "season:womensday"
+  ],
+  "active": true
+ },
+ {
+  "slug": "organza-favour-pouch",
+  "name": "Organza favour pouch",
+  "category": "hampers",
+  "range": "everyday",
+  "blurb": "A small sheer drawstring pouch to hold sweets, nuts or seeds.",
+  "body": "Price is for the empty pouch. Add a printed card or paper band, since the fabric is too open to print well.",
+  "prices": [
+   [
+    100,
+    22
+   ],
+   [
+    250,
+    19
+   ],
+   [
+    500,
+    17
+   ],
+   [
+    1000,
+    15
+   ],
+   [
+    2500,
+    13
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-organza-favour-pouch"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Ivory",
+    "#f1ece0"
+   ],
+   [
+    "Sage",
+    "#c5d5b5"
+   ],
+   [
+    "Gold",
+    "#cfae62"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "woven label"
+  ],
+  "spec": {
+   "Size": "10 x 14 cm",
+   "Material": "Organza",
+   "Contents": "Not included"
+  },
+  "tags": [
+   "hamper",
+   "pouch",
+   "favour",
+   "event",
+   "season:diwali",
+   "season:navratri",
+   "season:newyear"
+  ],
+  "active": true
+ },
+ {
+  "slug": "onam-banana-chips-jar",
+  "name": "Banana chips gift jar",
+  "category": "hampers",
+  "range": "everyday",
+  "blurb": "Kerala style banana chips packed in a clear jar with a lid.",
+  "body": "A low cost festive treat for large teams. Best eaten within six weeks of packing.",
+  "prices": [
+   [
+    100,
+    165
+   ],
+   [
+    250,
+    152
+   ],
+   [
+    500,
+    142
+   ],
+   [
+    1000,
+    134
+   ],
+   [
+    2500,
+    126
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-onam-banana-chips-jar"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Clear",
+    "#e9e4d4"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "uv print",
+   "foil"
+  ],
+  "spec": {
+   "Weight": "250 g",
+   "Pack": "Lidded jar",
+   "Shelf life": "45 days"
+  },
+  "tags": [
+   "hamper",
+   "snack",
+   "kerala",
+   "banana",
+   "season:onam",
+   "season:ugadi"
+  ],
+  "active": true
+ },
+ {
+  "slug": "butter-cookie-tin",
+  "name": "Butter cookie tin",
+  "category": "hampers",
+  "range": "everyday",
+  "blurb": "A round tin of assorted butter cookies in paper cups.",
+  "body": "The lid takes your logo well and the tin gets reused at home. Check the best before date against your delivery date.",
+  "prices": [
+   [
+    50,
+    320
+   ],
+   [
+    100,
+    295
+   ],
+   [
+    250,
+    272
+   ],
+   [
+    500,
+    255
+   ],
+   [
+    1000,
+    238
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-butter-cookie-tin"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Silver",
+    "#c9ccce"
+   ],
+   [
+    "Red",
+    "#9e2b25"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Weight": "400 g",
+   "Pack": "Metal tin",
+   "Shelf life": "6 months"
+  },
+  "tags": [
+   "hamper",
+   "cookies",
+   "tin",
+   "biscuits",
+   "season:christmas",
+   "season:newyear"
+  ],
+  "active": true
+ }
+]

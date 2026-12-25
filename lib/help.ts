@@ -1,0 +1,26 @@
+// Questions and policies. The policies are drafts for a lawyer to read before launch.
+type QA = [string, string];
+export const FAQ: [string, QA[]][] = [
+  ['Ordering', [
+    ['What is the smallest order?', 'It depends on the thing. Our boxes and originals start at 10. Mugs and notebooks can be as low as 10 or 25, and very small items such as printed pens start higher because the machine takes the same time to set up. Every product page shows its own number.'],
+    ['Can we see a sample first?', 'Yes, always. We make one finished piece with your mark on it in about seven working days. You approve it before anything else is made. The sample cost comes off your order.'],
+    ['Are the prices on the site final?', 'They are guide prices per piece before GST and they move with quantity. Your quote will confirm them. They change only if you change something, such as the colour or the number.'],
+    ['How do we pay?', 'Half to start and half before dispatch. For repeat clients we can agree on terms.'] ]],
+  ['Making it yours', [
+    ['Can every piece have a different name?', 'Yes on our originals and on anything we engrave, press or foil. Send a sheet with the names and we check them against your list twice. Screen printing needs the same design on every piece.'],
+    ['What file do you need for a logo?', 'An SVG or a PDF is best. A large PNG on a clear background also works. You can try it in the 3D studio straight away and the file stays on your computer until you send it to us.'],
+    ['Can we bring our own object?', 'Yes. Open the 3D studio, choose "Your own model" and drop in a GLB, STL or OBJ file. If it can be made by hand we will tell you how, how long it takes and what it costs.'] ]],
+  ['Delivery', [
+    ['Do you deliver across India?', 'Yes. Orders are packed in Bengaluru and go to offices and homes across India. Plan six working days in transit so the farthest pin codes are covered.'],
+    ['How do we share 300 home addresses?', 'You do not have to collect them. We give you a link, each person types their own address and you can see who is pending.'],
+    ['What if something breaks?', 'Send a photo within seven days and we replace the piece. You do not need to return the broken one.'] ]],
+  ['Care and choice', [
+    ['Is everything vegetarian?', 'All the food is. The real leather pieces are not and neither is silk. The gift finder has an option to leave out leather.'],
+    ['Do you use rosewood or ivory?', 'No. We use mango wood and other plantation timber. "Ivory" on this site is only the name of a colour.'],
+    ['Who makes the pieces?', 'Our originals come from independent workshops, mostly in South India, and a card in the box says which one. Everyday goods come from regular manufacturers and we add your mark.'] ]],
+];
+export const POLICY: Record<string, { name: string; html: string }> = {
+  'delivery-and-returns': { name: 'Delivery and returns', html: `<h2>Delivery</h2><p>Orders are packed in Bengaluru and sent by courier to addresses in India. The date on your quote allows six working days in transit. You get one tracking sheet for the whole order.</p><h2>If something arrives broken</h2><p>Write to us within seven days with a photo. We replace the piece at no cost. You do not have to send the broken one back.</p><h2>Returns</h2><p>Pieces with a name or a logo cannot be returned unless we made a mistake. Unopened boxes with no personal names can be returned within 14 days, up to 5 percent of the order.</p><h2>Cancelling</h2><p>You can cancel without charge until you approve the sample. After that we have started buying material, so the advance covers the work already done and we return the rest.</p>` },
+  privacy: { name: 'Privacy', html: `<h2>What we collect</h2><p>Your name, company, email, phone and what you want to order, when you send them to us. For deliveries we also hold the names, addresses and phone numbers of the people receiving gifts.</p><h2>What we do with it</h2><p>We use it to make and deliver your order and to answer you. We do not sell it and we do not write to your employees about anything except their delivery.</p><h2>How long we keep it</h2><p>Recipient addresses are deleted 90 days after delivery unless you ask us to keep them for a repeat programme. Invoices are kept for as long as the law asks.</p><h2>The 3D studio</h2><p>Logos and models that you open in the studio stay in your browser. They reach us only when you send them.</p><h2>Your rights</h2><p>You can ask what we hold, correct it or have it deleted. Write to {{EMAIL}}.</p>` },
+  terms: { name: 'Terms', html: `<h2>Quotes</h2><p>Prices on this site are guide prices before GST. An order is confirmed when you accept a written quote and pay the advance.</p><h2>Samples</h2><p>We make one sample for approval. The finished pieces will match it within the small differences that come with handwork.</p><h2>Handmade means variation</h2><p>Glaze, grain, weave and colour vary from piece to piece. This is not a defect. If you need every piece to be identical please tell us first, because we may not be the right people.</p><h2>Your logo</h2><p>By sending us a logo you confirm that you have the right to use it. We use it only for your order.</p><h2>Law</h2><p>These terms follow Indian law and the courts in Bengaluru.</p>` },
+};

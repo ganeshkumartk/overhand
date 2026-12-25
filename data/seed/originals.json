@@ -1,0 +1,2788 @@
+[
+ {
+  "slug": "incense",
+  "name": "Mysuru incense",
+  "category": "candles",
+  "range": "original",
+  "blurb": "Forty hand-rolled sticks in a paper sleeve.",
+  "body": "Mysuru has rolled incense for well over a century and its agarbathi carries a geographical indication. We ask for sandal, vetiver and jasmine, and we leave out anything that smells like a car freshener.",
+  "prices": [
+   [
+    10,
+    380
+   ],
+   [
+    25,
+    340
+   ],
+   [
+    50,
+    330
+   ],
+   [
+    100,
+    320
+   ],
+   [
+    250,
+    310
+   ],
+   [
+    500,
+    290
+   ],
+   [
+    1000,
+    280
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-incense",
+   "incense"
+  ],
+  "model": "/models/incense.glb",
+  "colours": [],
+  "marks": [
+   "paper band"
+  ],
+  "spec": {
+   "Size": "40 sticks, 23 cm",
+   "Pack": "Cotton-paper sleeve",
+   "Keeps": "2 years, dry"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "finish",
+  "craft": "mysuru",
+  "life": "About a month",
+  "lifeDays": 30,
+  "fit": {
+   "team": 2,
+   "diwali": 3,
+   "leaving": 2
+  }
+ },
+ {
+  "slug": "dark-chocolate",
+  "name": "South Indian dark chocolate",
+  "category": "chocolates",
+  "range": "original",
+  "blurb": "A 70 percent bar from cacao grown in South India.",
+  "body": "The paper wrap is the part people keep looking at, so that is where the name goes. We ship chocolate by air from March to June because a truck through Nagpur in May is no place for it.",
+  "prices": [
+   [
+    10,
+    430
+   ],
+   [
+    25,
+    380
+   ],
+   [
+    50,
+    370
+   ],
+   [
+    100,
+    360
+   ],
+   [
+    250,
+    340
+   ],
+   [
+    500,
+    330
+   ],
+   [
+    1000,
+    310
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-dark-chocolate",
+   "dark-chocolate"
+  ],
+  "model": "/models/dark-chocolate.glb",
+  "colours": [
+   [
+    "Indigo paper",
+    "#2a365c"
+   ],
+   [
+    "Madder paper",
+    "#8c1f18"
+   ],
+   [
+    "Leaf paper",
+    "#3f5a30"
+   ],
+   [
+    "Ivory paper",
+    "#d8cbb0"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Size": "80 g, 17 x 9 cm",
+   "Pack": "Handmade paper and a belly band",
+   "Keeps": "9 months"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "finish",
+  "craft": "cacao",
+  "life": "One good evening",
+  "lifeDays": 1,
+  "fit": {
+   "joiners": 3,
+   "team": 3,
+   "clients": 2,
+   "event": 3,
+   "diwali": 2
+  }
+ },
+ {
+  "slug": "sandal-soap",
+  "name": "Sandal and olive soap",
+  "category": "candles",
+  "range": "original",
+  "blurb": "A cold-process bar, cured for six weeks before it is wrapped.",
+  "body": "It is a plain bar with a paper band. It looks like something from a good guest bathroom and that is exactly where most of them end up.",
+  "prices": [
+   [
+    10,
+    470
+   ],
+   [
+    25,
+    420
+   ],
+   [
+    50,
+    410
+   ],
+   [
+    100,
+    390
+   ],
+   [
+    250,
+    380
+   ],
+   [
+    500,
+    360
+   ],
+   [
+    1000,
+    340
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-sandal-soap",
+   "soap-bar"
+  ],
+  "model": "/models/sandal-soap.glb",
+  "colours": [],
+  "marks": [
+   "paper band"
+  ],
+  "spec": {
+   "Size": "110 g",
+   "Pack": "Paper band",
+   "Keeps": "18 months"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "finish",
+  "craft": "mysuru",
+  "life": "Six weeks",
+  "lifeDays": 42,
+  "fit": {
+   "team": 2,
+   "event": 2,
+   "leaving": 1,
+   "diwali": 2
+  }
+ },
+ {
+  "slug": "wild-honey",
+  "name": "Western Ghats honey",
+  "category": "snacks",
+  "range": "original",
+  "blurb": "Raw forest honey in a glass jar with a brass-coloured lid.",
+  "body": "The colour changes with the season, so two boxes sent six months apart will not match. We tell people that on the card because it is the most interesting thing about it.",
+  "prices": [
+   [
+    10,
+    500
+   ],
+   [
+    25,
+    450
+   ],
+   [
+    50,
+    440
+   ],
+   [
+    100,
+    420
+   ],
+   [
+    250,
+    410
+   ],
+   [
+    500,
+    390
+   ],
+   [
+    1000,
+    370
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-wild-honey",
+   "honey-jar"
+  ],
+  "model": "/models/wild-honey.glb",
+  "colours": [],
+  "marks": [
+   "paper band"
+  ],
+  "spec": {
+   "Size": "250 g",
+   "Pack": "Glass jar, cotton-paper label",
+   "Keeps": "2 years"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "finish",
+  "craft": "ghats",
+  "life": "Two months of breakfasts",
+  "lifeDays": 60,
+  "fit": {
+   "clients": 3,
+   "team": 2,
+   "diwali": 3,
+   "leaving": 2
+  }
+ },
+ {
+  "slug": "nilgiri-tea",
+  "name": "Nilgiri winter tea",
+  "category": "coffee-tea",
+  "range": "original",
+  "blurb": "Loose leaf from the cold-weather flush, in a tin that gets reused.",
+  "body": "Winter leaf is light and floral and it forgives people who forget about it for ten minutes. The tin goes on to hold pins, buttons or more tea.",
+  "prices": [
+   [
+    10,
+    600
+   ],
+   [
+    25,
+    540
+   ],
+   [
+    50,
+    520
+   ],
+   [
+    100,
+    510
+   ],
+   [
+    250,
+    490
+   ],
+   [
+    500,
+    460
+   ],
+   [
+    1000,
+    440
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-nilgiri-tea",
+   "tea-leaves-tin"
+  ],
+  "model": "/models/nilgiri-tea.glb",
+  "colours": [
+   [
+    "Green tin",
+    "#3f6b45"
+   ],
+   [
+    "Ink tin",
+    "#1f1c22"
+   ],
+   [
+    "Brass tin",
+    "#cfae74"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "100 g tin, 10 cm tall",
+   "Pack": "Lidded tin, cotton-paper label",
+   "Keeps": "18 months"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "finish",
+  "craft": "nilgiri",
+  "life": "Forty cups",
+  "lifeDays": 40,
+  "fit": {
+   "clients": 3,
+   "team": 2,
+   "leaving": 3,
+   "board": 2
+  }
+ },
+ {
+  "slug": "coorg-coffee",
+  "name": "Coorg arabica",
+  "category": "coffee-tea",
+  "range": "original",
+  "blurb": "Shade-grown coffee, roasted the week your box is packed.",
+  "body": "Coorg arabica is a registered geographical indication. We send whole beans or a South Indian filter grind. Tell us which offices have a grinder and which have a filter and we split the order.",
+  "prices": [
+   [
+    10,
+    690
+   ],
+   [
+    25,
+    620
+   ],
+   [
+    50,
+    600
+   ],
+   [
+    100,
+    580
+   ],
+   [
+    250,
+    560
+   ],
+   [
+    500,
+    530
+   ],
+   [
+    1000,
+    510
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-coorg-coffee",
+   "coffee-beans-bag"
+  ],
+  "model": "/models/coorg-coffee.glb",
+  "colours": [
+   [
+    "Oxblood tin",
+    "#5a2226"
+   ],
+   [
+    "Ink tin",
+    "#1f1c22"
+   ],
+   [
+    "Brass tin",
+    "#cfae74"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "200 g",
+   "Pack": "Lidded tin with roast date",
+   "Keeps": "8 weeks at its best"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "finish",
+  "craft": "coorg",
+  "life": "Three weeks",
+  "lifeDays": 21,
+  "fit": {
+   "joiners": 3,
+   "team": 3,
+   "clients": 3,
+   "board": 3,
+   "event": 1
+  }
+ },
+ {
+  "slug": "spice-box",
+  "name": "Five Malabar spices",
+  "category": "snacks",
+  "range": "original",
+  "blurb": "Whole pepper, cardamom, clove, cinnamon and nutmeg.",
+  "body": "Whole spices keep their oil, which is why we do not send powders. A small card has three things to cook with them.",
+  "prices": [
+   [
+    10,
+    850
+   ],
+   [
+    25,
+    760
+   ],
+   [
+    50,
+    740
+   ],
+   [
+    100,
+    710
+   ],
+   [
+    250,
+    680
+   ],
+   [
+    500,
+    650
+   ],
+   [
+    1000,
+    620
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-spice-box",
+   "spices"
+  ],
+  "model": "/models/spice-box.glb",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "5 x 25 g",
+   "Pack": "Stacked round tin",
+   "Keeps": "1 year"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "finish",
+  "craft": "malabar",
+  "life": "Half a year",
+  "lifeDays": 180,
+  "fit": {
+   "clients": 2,
+   "diwali": 3,
+   "leaving": 2,
+   "team": 1
+  }
+ },
+ {
+  "slug": "dry-fruit",
+  "name": "Dry fruit, lightly salted",
+  "category": "snacks",
+  "range": "original",
+  "blurb": "Almonds, cashews and raisins, roasted without oil.",
+  "body": "Yes, everyone sends dry fruit at Diwali. We keep it because people do eat it, and we put it beside two things that stay after it is gone.",
+  "prices": [
+   [
+    10,
+    1000
+   ],
+   [
+    25,
+    890
+   ],
+   [
+    50,
+    860
+   ],
+   [
+    100,
+    840
+   ],
+   [
+    250,
+    800
+   ],
+   [
+    500,
+    770
+   ],
+   [
+    1000,
+    730
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-dry-fruit",
+   "dry-fruits-nuts"
+  ],
+  "model": "/models/dry-fruit.glb",
+  "colours": [],
+  "marks": [
+   "paper band"
+  ],
+  "spec": {
+   "Size": "300 g",
+   "Pack": "Glass jar",
+   "Keeps": "3 months"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "finish",
+  "craft": "kitchen",
+  "life": "Two weeks on a desk",
+  "lifeDays": 14,
+  "fit": {
+   "diwali": 4,
+   "clients": 2,
+   "team": 2
+  }
+ },
+ {
+  "slug": "candle",
+  "name": "Beeswax blend candle in brass",
+  "category": "candles",
+  "range": "original",
+  "blurb": "A soft vetiver candle. The brass cup stays after the wax has gone.",
+  "body": "Freeze the empty cup for an hour and the last of the wax drops out. After that it holds pens. The mark is engraved under the base so the person finds it later.",
+  "prices": [
+   [
+    10,
+    1100
+   ],
+   [
+    25,
+    980
+   ],
+   [
+    50,
+    950
+   ],
+   [
+    100,
+    920
+   ],
+   [
+    250,
+    880
+   ],
+   [
+    500,
+    840
+   ],
+   [
+    1000,
+    800
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-candle",
+   "candle"
+  ],
+  "model": "/models/candle.glb",
+  "colours": [
+   [
+    "Satin brass",
+    "#cfae74"
+   ],
+   [
+    "Aged brass",
+    "#8f7348"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "8.5 cm across, 7 cm tall",
+   "Pack": "Cotton pouch",
+   "Burns": "About 40 hours"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "finish",
+  "craft": "brass",
+  "life": "40 hours, then a pen cup",
+  "lifeDays": 90,
+  "fit": {
+   "team": 2,
+   "clients": 2,
+   "leaving": 3,
+   "diwali": 4,
+   "board": 1
+  }
+ },
+ {
+  "slug": "cotton-notebook",
+  "name": "Cotton-paper notebook",
+  "category": "notebooks",
+  "range": "original",
+  "blurb": "Paper made from cotton offcuts, stitched so it opens flat.",
+  "body": "The rag comes from garment factories. The pages have a tooth to them that a pencil likes. It opens flat, which is the one thing most branded notebooks get wrong.",
+  "prices": [
+   [
+    10,
+    540
+   ],
+   [
+    25,
+    480
+   ],
+   [
+    50,
+    470
+   ],
+   [
+    100,
+    450
+   ],
+   [
+    250,
+    430
+   ],
+   [
+    500,
+    410
+   ],
+   [
+    1000,
+    390
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-cotton-notebook",
+   "notebook-stack"
+  ],
+  "model": "/models/cotton-notebook.glb",
+  "colours": [
+   [
+    "Indigo",
+    "#2a365c"
+   ],
+   [
+    "Tan",
+    "#8a5230"
+   ],
+   [
+    "Black",
+    "#1f1c22"
+   ],
+   [
+    "Moss",
+    "#3d4430"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Size": "A5, 160 pages",
+   "Pack": "Paper band",
+   "Paper": "Cotton rag, 120 gsm"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "paper",
+  "life": "One project",
+  "lifeDays": 120,
+  "fit": {
+   "joiners": 4,
+   "team": 3,
+   "event": 4
+  }
+ },
+ {
+  "slug": "market-tote",
+  "name": "Handloom market tote",
+  "category": "bags",
+  "range": "original",
+  "blurb": "Thick handloom cotton with straps long enough for a shoulder.",
+  "body": "There is no logo across the front. Your mark goes on a woven label inside the seam. That is why it gets carried on a Saturday.",
+  "prices": [
+   [
+    10,
+    630
+   ],
+   [
+    25,
+    560
+   ],
+   [
+    50,
+    540
+   ],
+   [
+    100,
+    530
+   ],
+   [
+    250,
+    500
+   ],
+   [
+    500,
+    480
+   ],
+   [
+    1000,
+    460
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-market-tote",
+   "linen-tote"
+  ],
+  "model": "/models/market-tote.glb",
+  "colours": [
+   [
+    "Ivory",
+    "#d8cbb0"
+   ],
+   [
+    "Indigo",
+    "#2a365c"
+   ],
+   [
+    "Madder",
+    "#8c1f18"
+   ],
+   [
+    "Plum",
+    "#4a2d50"
+   ],
+   [
+    "Leaf",
+    "#3f5a30"
+   ]
+  ],
+  "marks": [
+   "woven label"
+  ],
+  "spec": {
+   "Size": "40 x 38 cm",
+   "Pack": "Folded",
+   "Care": "Cold wash"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "loom",
+  "life": "Four or five years",
+  "lifeDays": 1600,
+  "fit": {
+   "joiners": 3,
+   "event": 4,
+   "team": 2
+  }
+ },
+ {
+  "slug": "ceramic-mug",
+  "name": "Hand-thrown mug",
+  "category": "mugs",
+  "range": "original",
+  "blurb": "Stoneware, thrown on a wheel, so no two sit exactly alike.",
+  "body": "It holds 300 ml and it survives a dishwasher. The potter presses your mark into the foot while the clay is still soft. You feel it when you wash up.",
+  "prices": [
+   [
+    10,
+    770
+   ],
+   [
+    25,
+    690
+   ],
+   [
+    50,
+    670
+   ],
+   [
+    100,
+    650
+   ],
+   [
+    250,
+    620
+   ],
+   [
+    500,
+    590
+   ],
+   [
+    1000,
+    570
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-ceramic-mug",
+   "ceramic-mug"
+  ],
+  "model": "/models/ceramic-mug.glb",
+  "colours": [
+   [
+    "Indigo",
+    "#2a365c"
+   ],
+   [
+    "Celadon",
+    "#8ea392"
+   ],
+   [
+    "Chalk",
+    "#d9d4ca"
+   ],
+   [
+    "Iron brown",
+    "#44322b"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "pressed in clay"
+  ],
+  "spec": {
+   "Size": "300 ml",
+   "Pack": "Moulded paper pulp",
+   "Care": "Dishwasher and microwave safe"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "clay",
+  "life": "Every morning for years",
+  "lifeDays": 1500,
+  "fit": {
+   "joiners": 4,
+   "team": 4,
+   "event": 1,
+   "clients": 1
+  }
+ },
+ {
+  "slug": "channapatna-pen-stand",
+  "name": "Channapatna pen stand",
+  "category": "desk",
+  "range": "original",
+  "blurb": "Turned on a lathe and coloured with lac while it is still spinning.",
+  "body": "In Channapatna the colour is not painted on. A stick of lac is held against the turning wood and friction melts it into the surface. A dry palm leaf then brings up the shine.",
+  "prices": [
+   [
+    10,
+    870
+   ],
+   [
+    25,
+    780
+   ],
+   [
+    50,
+    760
+   ],
+   [
+    100,
+    730
+   ],
+   [
+    250,
+    700
+   ],
+   [
+    500,
+    670
+   ],
+   [
+    1000,
+    640
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-channapatna-pen-stand",
+   "wooden-turned-toys-or-lacquer-wood"
+  ],
+  "model": "/models/channapatna-pen-stand.glb",
+  "colours": [
+   [
+    "Madder red",
+    "#8c1f18"
+   ],
+   [
+    "Turmeric",
+    "#c98414"
+   ],
+   [
+    "Leaf green",
+    "#3f5a30"
+   ],
+   [
+    "Indigo",
+    "#2a365c"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "9 cm across, 10 cm tall",
+   "Pack": "Cotton pouch",
+   "Care": "Wipe dry"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "channapatna",
+  "life": "Twenty years or so",
+  "lifeDays": 7000,
+  "fit": {
+   "joiners": 3,
+   "team": 3,
+   "clients": 2,
+   "event": 1,
+   "diwali": 1
+  }
+ },
+ {
+  "slug": "card-holder",
+  "name": "Leather card holder",
+  "category": "travel",
+  "range": "original",
+  "blurb": "Two pockets, saddle-stitched, thin enough to forget about.",
+  "body": "Vegetable-tanned leather gets darker where a thumb rests on it. After a year it looks like it belongs to one person.",
+  "prices": [
+   [
+    10,
+    1290
+   ],
+   [
+    25,
+    1150
+   ],
+   [
+    50,
+    1120
+   ],
+   [
+    100,
+    1080
+   ],
+   [
+    250,
+    1040
+   ],
+   [
+    500,
+    990
+   ],
+   [
+    1000,
+    940
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-card-holder",
+   "leather-card-holder"
+  ],
+  "model": "/models/card-holder.glb",
+  "colours": [
+   [
+    "Tan",
+    "#8a5230"
+   ],
+   [
+    "Oxblood",
+    "#4c1a1c"
+   ],
+   [
+    "Black",
+    "#1f1c22"
+   ],
+   [
+    "Moss",
+    "#3d4430"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Size": "10.5 x 7.5 cm",
+   "Pack": "Cotton pouch",
+   "Leather": "Vegetable-tanned"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "leather",
+  "life": "Ten years",
+  "lifeDays": 3650,
+  "fit": {
+   "clients": 3,
+   "board": 2,
+   "leaving": 2,
+   "joiners": 1
+  }
+ },
+ {
+  "slug": "copper-tumblers",
+  "name": "Pair of copper tumblers",
+  "category": "bottles",
+  "range": "original",
+  "blurb": "Beaten copper, for water kept overnight.",
+  "body": "Copper turns brown with use. A slice of lime and some salt brings it back in a minute. That is on the card because nobody tells people this.",
+  "prices": [
+   [
+    10,
+    1290
+   ],
+   [
+    25,
+    1150
+   ],
+   [
+    50,
+    1120
+   ],
+   [
+    100,
+    1080
+   ],
+   [
+    250,
+    1040
+   ],
+   [
+    500,
+    990
+   ],
+   [
+    1000,
+    940
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-copper-tumblers",
+   "copper-bottle-or-vessel"
+  ],
+  "model": "/models/copper-tumblers.glb",
+  "colours": [
+   [
+    "Hammered copper",
+    "#cf8a68"
+   ],
+   [
+    "Satin copper",
+    "#d79a7b"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "250 ml each",
+   "Pack": "Cotton pouch",
+   "Care": "Lime and salt, no dishwasher"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "copper",
+  "life": "Thirty years",
+  "lifeDays": 11000,
+  "fit": {
+   "diwali": 4,
+   "clients": 3,
+   "team": 1,
+   "leaving": 2
+  }
+ },
+ {
+  "slug": "tea-cups",
+  "name": "Three small tea cups",
+  "category": "mugs",
+  "range": "original",
+  "blurb": "Cups without handles, sized for the second round.",
+  "body": "We send three because it is the number for a proper conversation. We hold spares for a year so a broken cup can be replaced.",
+  "prices": [
+   [
+    10,
+    1400
+   ],
+   [
+    25,
+    1250
+   ],
+   [
+    50,
+    1210
+   ],
+   [
+    100,
+    1180
+   ],
+   [
+    250,
+    1130
+   ],
+   [
+    500,
+    1080
+   ],
+   [
+    1000,
+    1030
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-tea-cups",
+   "ceramic-cups-set"
+  ],
+  "model": "/models/tea-cups.glb",
+  "colours": [
+   [
+    "Celadon",
+    "#8ea392"
+   ],
+   [
+    "Chalk",
+    "#d9d4ca"
+   ],
+   [
+    "Indigo",
+    "#2a365c"
+   ],
+   [
+    "Iron brown",
+    "#44322b"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "120 ml each",
+   "Pack": "Moulded paper pulp",
+   "Care": "Dishwasher safe"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "clay",
+  "life": "Until one breaks",
+  "lifeDays": 2500,
+  "fit": {
+   "clients": 3,
+   "leaving": 3,
+   "diwali": 2,
+   "board": 1
+  }
+ },
+ {
+  "slug": "brass-pen",
+  "name": "Turned brass pen",
+  "category": "pens",
+  "range": "original",
+  "blurb": "Solid brass with some weight to it. Takes a standard refill.",
+  "body": "It takes the refill that every stationery shop in India sells. We engrave a name on the barrel, never a company logo, and the pen stops getting borrowed.",
+  "prices": [
+   [
+    10,
+    1510
+   ],
+   [
+    25,
+    1350
+   ],
+   [
+    50,
+    1310
+   ],
+   [
+    100,
+    1270
+   ],
+   [
+    250,
+    1220
+   ],
+   [
+    500,
+    1160
+   ],
+   [
+    1000,
+    1110
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-brass-pen",
+   "brass-pen-or-desk-object"
+  ],
+  "model": "/models/brass-pen.glb",
+  "colours": [
+   [
+    "Satin brass",
+    "#cfae74"
+   ],
+   [
+    "Aged brass",
+    "#8f7348"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "14 cm, 38 g",
+   "Pack": "Cotton pouch",
+   "Refill": "Standard ballpoint"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "brass",
+  "life": "As long as they can find refills",
+  "lifeDays": 9000,
+  "fit": {
+   "clients": 4,
+   "board": 3,
+   "leaving": 3,
+   "joiners": 1
+  }
+ },
+ {
+  "slug": "mango-wood-tray",
+  "name": "Mango wood desk tray",
+  "category": "desk",
+  "range": "original",
+  "blurb": "A low tray for keys, a phone and whatever is in your pockets.",
+  "body": "Mango trees are cut for timber once they stop fruiting, so this wood was coming down anyway. A small brass pin on the rim is the only decoration.",
+  "prices": [
+   [
+    10,
+    1620
+   ],
+   [
+    25,
+    1450
+   ],
+   [
+    50,
+    1410
+   ],
+   [
+    100,
+    1360
+   ],
+   [
+    250,
+    1310
+   ],
+   [
+    500,
+    1250
+   ],
+   [
+    1000,
+    1190
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-mango-wood-tray",
+   "wood-tray"
+  ],
+  "model": "/models/mango-wood-tray.glb",
+  "colours": [
+   [
+    "Light mango wood",
+    "#ab7d4e"
+   ],
+   [
+    "Honey mango wood",
+    "#8c5c34"
+   ],
+   [
+    "Dark mango wood",
+    "#3b2117"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "25 x 15 cm",
+   "Pack": "Paper wrap",
+   "Finish": "Food-safe oil"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "wood",
+  "life": "Fifteen years",
+  "lifeDays": 5500,
+  "fit": {
+   "team": 2,
+   "clients": 3,
+   "joiners": 1,
+   "diwali": 2
+  }
+ },
+ {
+  "slug": "copper-bottle",
+  "name": "Hammered copper bottle",
+  "category": "bottles",
+  "range": "original",
+  "blurb": "Beaten from one sheet, with a brass cap that does not leak.",
+  "body": "We test the cap by leaving a full bottle on its side overnight. The hammer marks are how the copper gets its strength. They are not a pattern.",
+  "prices": [
+   [
+    10,
+    1660
+   ],
+   [
+    25,
+    1480
+   ],
+   [
+    50,
+    1440
+   ],
+   [
+    100,
+    1390
+   ],
+   [
+    250,
+    1330
+   ],
+   [
+    500,
+    1270
+   ],
+   [
+    1000,
+    1210
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-copper-bottle",
+   "copper-bottle-or-vessel"
+  ],
+  "model": "/models/copper-bottle.glb",
+  "colours": [
+   [
+    "Hammered copper",
+    "#cf8a68"
+   ],
+   [
+    "Satin copper",
+    "#d79a7b"
+   ],
+   [
+    "Brushed steel",
+    "#c3c2c0"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "900 ml, 25 cm tall",
+   "Pack": "Cotton pouch",
+   "Care": "Lime and salt, water only"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "copper",
+  "life": "Twenty years",
+  "lifeDays": 7300,
+  "fit": {
+   "joiners": 2,
+   "team": 3,
+   "clients": 1,
+   "board": 1
+  }
+ },
+ {
+  "slug": "leather-notebook",
+  "name": "Refillable leather notebook",
+  "category": "notebooks",
+  "range": "original",
+  "blurb": "One cover for years. The paper inside is replaced.",
+  "body": "A notebook usually ends when the pages do. This one takes a new cotton-paper block, which we can post to people once a year if you want the gift to come back.",
+  "prices": [
+   [
+    10,
+    1850
+   ],
+   [
+    25,
+    1650
+   ],
+   [
+    50,
+    1600
+   ],
+   [
+    100,
+    1550
+   ],
+   [
+    250,
+    1490
+   ],
+   [
+    500,
+    1420
+   ],
+   [
+    1000,
+    1350
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-leather-notebook",
+   "leather-journal"
+  ],
+  "model": "/models/leather-notebook.glb",
+  "colours": [
+   [
+    "Tan",
+    "#8a5230"
+   ],
+   [
+    "Oxblood",
+    "#4c1a1c"
+   ],
+   [
+    "Black",
+    "#1f1c22"
+   ],
+   [
+    "Moss",
+    "#3d4430"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Size": "A5",
+   "Pack": "Cotton pouch",
+   "Leather": "Vegetable-tanned"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "leather",
+  "life": "Ten years, many refills",
+  "lifeDays": 3650,
+  "fit": {
+   "clients": 3,
+   "joiners": 2,
+   "board": 3,
+   "leaving": 3
+  }
+ },
+ {
+  "slug": "pour-over-set",
+  "name": "Pour-over coffee set",
+  "category": "coffee-tea",
+  "range": "original",
+  "blurb": "A stoneware dripper and the cup it sits on.",
+  "body": "It suits someone who already likes coffee and it teaches someone who does not. Pair it with the Coorg tin and nothing else is needed.",
+  "prices": [
+   [
+    10,
+    2070
+   ],
+   [
+    25,
+    1850
+   ],
+   [
+    50,
+    1790
+   ],
+   [
+    100,
+    1740
+   ],
+   [
+    250,
+    1670
+   ],
+   [
+    500,
+    1590
+   ],
+   [
+    1000,
+    1520
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-pour-over-set",
+   "coffee-pour-over"
+  ],
+  "model": "/models/pour-over-set.glb",
+  "colours": [
+   [
+    "Chalk",
+    "#d9d4ca"
+   ],
+   [
+    "Indigo",
+    "#2a365c"
+   ],
+   [
+    "Celadon",
+    "#8ea392"
+   ],
+   [
+    "Iron brown",
+    "#44322b"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "300 ml cup, one dripper",
+   "Pack": "Moulded paper pulp",
+   "Care": "Dishwasher safe"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "clay",
+  "life": "Eight years",
+  "lifeDays": 2900,
+  "fit": {
+   "team": 2,
+   "clients": 3,
+   "board": 2,
+   "joiners": 1
+  }
+ },
+ {
+  "slug": "teapot",
+  "name": "Stoneware teapot",
+  "category": "coffee-tea",
+  "range": "original",
+  "blurb": "A pot for two or three people that pours without dribbling.",
+  "body": "The spout is the hard part of a teapot. Each one is filled and poured before it is packed.",
+  "prices": [
+   [
+    10,
+    2460
+   ],
+   [
+    25,
+    2200
+   ],
+   [
+    50,
+    2130
+   ],
+   [
+    100,
+    2070
+   ],
+   [
+    250,
+    1980
+   ],
+   [
+    500,
+    1890
+   ],
+   [
+    1000,
+    1800
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-teapot",
+   "teapot-set"
+  ],
+  "model": "/models/teapot.glb",
+  "colours": [
+   [
+    "Iron brown",
+    "#44322b"
+   ],
+   [
+    "Celadon",
+    "#8ea392"
+   ],
+   [
+    "Chalk",
+    "#d9d4ca"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "600 ml",
+   "Pack": "Moulded paper pulp",
+   "Care": "Hand wash"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "clay",
+  "life": "Fifteen years",
+  "lifeDays": 5500,
+  "fit": {
+   "clients": 3,
+   "leaving": 4,
+   "board": 2
+  }
+ },
+ {
+  "slug": "desk-mat",
+  "name": "Leather desk mat",
+  "category": "desk",
+  "range": "original",
+  "blurb": "One hide, one line of stitching, the whole width of a laptop and mouse.",
+  "body": "It changes how a desk sounds. That is the thing people mention. It marks with use and the marks are the point.",
+  "prices": [
+   [
+    10,
+    3250
+   ],
+   [
+    25,
+    2900
+   ],
+   [
+    50,
+    2810
+   ],
+   [
+    100,
+    2730
+   ],
+   [
+    250,
+    2610
+   ],
+   [
+    500,
+    2490
+   ],
+   [
+    1000,
+    2380
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-desk-mat",
+   "leather-desk-mat"
+  ],
+  "model": "/models/desk-mat.glb",
+  "colours": [
+   [
+    "Tan",
+    "#8a5230"
+   ],
+   [
+    "Oxblood",
+    "#4c1a1c"
+   ],
+   [
+    "Black",
+    "#1f1c22"
+   ],
+   [
+    "Moss",
+    "#3d4430"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Size": "72 x 36 cm",
+   "Pack": "Rolled in a tube or flat in the large box",
+   "Leather": "Vegetable-tanned"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "leather",
+  "life": "Fifteen years",
+  "lifeDays": 5500,
+  "fit": {
+   "board": 4,
+   "clients": 2,
+   "team": 1
+  }
+ },
+ {
+  "slug": "laptop-sleeve",
+  "name": "Leather laptop sleeve",
+  "category": "bags",
+  "range": "original",
+  "blurb": "Wool felt inside, leather outside, no zip to scratch anything.",
+  "body": "Tell us the laptops you issue. We cut two sizes and get it right the first time.",
+  "prices": [
+   [
+    10,
+    3810
+   ],
+   [
+    25,
+    3400
+   ],
+   [
+    50,
+    3300
+   ],
+   [
+    100,
+    3200
+   ],
+   [
+    250,
+    3060
+   ],
+   [
+    500,
+    2920
+   ],
+   [
+    1000,
+    2790
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-laptop-sleeve",
+   "leather-laptop-sleeve-or-bag"
+  ],
+  "model": "/models/laptop-sleeve.glb",
+  "colours": [
+   [
+    "Moss",
+    "#3d4430"
+   ],
+   [
+    "Tan",
+    "#8a5230"
+   ],
+   [
+    "Oxblood",
+    "#4c1a1c"
+   ],
+   [
+    "Black",
+    "#1f1c22"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Size": "13 or 14 inch",
+   "Pack": "Cotton pouch",
+   "Lining": "Wool felt"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "use",
+  "craft": "leather",
+  "life": "Ten years",
+  "lifeDays": 3650,
+  "fit": {
+   "board": 3,
+   "clients": 2,
+   "leaving": 1,
+   "joiners": 1
+  }
+ },
+ {
+  "slug": "spinning-tops",
+  "name": "Three Channapatna tops",
+  "category": "desk",
+  "range": "original",
+  "blurb": "Lac-turned spinning tops for the slow part of a long call.",
+  "body": "These are the cheapest things we make and the ones that get people out of their chairs. Three on a meeting table and somebody always starts a contest.",
+  "prices": [
+   [
+    10,
+    600
+   ],
+   [
+    25,
+    540
+   ],
+   [
+    50,
+    520
+   ],
+   [
+    100,
+    510
+   ],
+   [
+    250,
+    490
+   ],
+   [
+    500,
+    460
+   ],
+   [
+    1000,
+    440
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-spinning-tops",
+   "wooden-turned-toys-or-lacquer-wood"
+  ],
+  "model": "/models/spinning-tops.glb",
+  "colours": [
+   [
+    "Madder red",
+    "#8c1f18"
+   ],
+   [
+    "Turmeric",
+    "#c98414"
+   ],
+   [
+    "Leaf green",
+    "#3f5a30"
+   ],
+   [
+    "Indigo",
+    "#2a365c"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "4 to 7 cm",
+   "Pack": "Cotton pouch",
+   "Colour": "Lac, no paint"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "channapatna",
+  "life": "Until a grandchild has them",
+  "lifeDays": 15000,
+  "fit": {
+   "joiners": 4,
+   "team": 3,
+   "event": 3,
+   "diwali": 2
+  }
+ },
+ {
+  "slug": "desk-planter",
+  "name": "Glazed planter with a plant",
+  "category": "plants",
+  "range": "original",
+  "blurb": "A snake plant, which is very hard to kill.",
+  "body": "We send these within Bengaluru and by road to nearby cities. For other places the pot goes with a packet of seeds because a plant does not enjoy five days in a van.",
+  "prices": [
+   [
+    10,
+    1100
+   ],
+   [
+    25,
+    980
+   ],
+   [
+    50,
+    950
+   ],
+   [
+    100,
+    920
+   ],
+   [
+    250,
+    880
+   ],
+   [
+    500,
+    840
+   ],
+   [
+    1000,
+    800
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-desk-planter",
+   "plant-desk-pot"
+  ],
+  "model": "/models/desk-planter.glb",
+  "colours": [
+   [
+    "Indigo",
+    "#2a365c"
+   ],
+   [
+    "Celadon",
+    "#8ea392"
+   ],
+   [
+    "Chalk",
+    "#d9d4ca"
+   ],
+   [
+    "Iron brown",
+    "#44322b"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "10 cm across",
+   "Pack": "Ventilated box",
+   "Plant": "Snake plant, or seeds"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "clay",
+  "life": "Years, with some water",
+  "lifeDays": 2500,
+  "fit": {
+   "joiners": 3,
+   "team": 2,
+   "event": 1
+  }
+ },
+ {
+  "slug": "wood-box",
+  "name": "Dovetailed wooden box",
+  "category": "desk",
+  "range": "original",
+  "blurb": "Cut joints, no nails, and a lid that shuts with a sigh.",
+  "body": "Corners are cut so the wood locks to itself. The lid is fitted by hand until the air pushes back a little when it closes.",
+  "prices": [
+   [
+    10,
+    1230
+   ],
+   [
+    25,
+    1100
+   ],
+   [
+    50,
+    1070
+   ],
+   [
+    100,
+    1030
+   ],
+   [
+    250,
+    990
+   ],
+   [
+    500,
+    950
+   ],
+   [
+    1000,
+    900
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-wood-box",
+   "wood-box"
+  ],
+  "model": "/models/wood-box.glb",
+  "colours": [
+   [
+    "Dark",
+    "#8a7a6a"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "18 x 12 x 7 cm",
+   "Pack": "Paper wrap",
+   "Finish": "Oil"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "wood",
+  "life": "Forty years",
+  "lifeDays": 14600,
+  "fit": {
+   "clients": 2,
+   "leaving": 3,
+   "team": 1,
+   "diwali": 1
+  }
+ },
+ {
+  "slug": "handloom-stole",
+  "name": "Handloom cotton stole",
+  "category": "travel",
+  "range": "original",
+  "blurb": "Woven on a frame loom with a border that is part of the cloth.",
+  "body": "It works for anyone. It is good for cold meeting rooms and good for flights. Your mark is a woven label the size of a thumbnail.",
+  "prices": [
+   [
+    10,
+    1400
+   ],
+   [
+    25,
+    1250
+   ],
+   [
+    50,
+    1210
+   ],
+   [
+    100,
+    1180
+   ],
+   [
+    250,
+    1130
+   ],
+   [
+    500,
+    1080
+   ],
+   [
+    1000,
+    1030
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-handloom-stole",
+   "handloom-stole"
+  ],
+  "model": "/models/handloom-stole.glb",
+  "colours": [
+   [
+    "Indigo",
+    "#2a365c"
+   ],
+   [
+    "Madder",
+    "#8c1f18"
+   ],
+   [
+    "Plum",
+    "#4a2d50"
+   ],
+   [
+    "Leaf",
+    "#3f5a30"
+   ],
+   [
+    "Ivory",
+    "#d8cbb0"
+   ]
+  ],
+  "marks": [
+   "woven label"
+  ],
+  "spec": {
+   "Size": "200 x 70 cm",
+   "Pack": "Folded",
+   "Care": "Cold wash"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "loom",
+  "life": "Ten winters",
+  "lifeDays": 3650,
+  "fit": {
+   "team": 2,
+   "clients": 2,
+   "diwali": 3,
+   "leaving": 2,
+   "event": 2
+  }
+ },
+ {
+  "slug": "ceramic-vase",
+  "name": "Single-stem vase",
+  "category": "desk",
+  "range": "original",
+  "blurb": "Made for one flower or none.",
+  "body": "It is a small shape that looks finished when it is empty. That matters, because most vases spend most of their lives empty.",
+  "prices": [
+   [
+    10,
+    1510
+   ],
+   [
+    25,
+    1350
+   ],
+   [
+    50,
+    1310
+   ],
+   [
+    100,
+    1270
+   ],
+   [
+    250,
+    1220
+   ],
+   [
+    500,
+    1160
+   ],
+   [
+    1000,
+    1110
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-ceramic-vase",
+   "ceramic-vase"
+  ],
+  "model": "/models/ceramic-vase.glb",
+  "colours": [
+   [
+    "Chalk",
+    "#d9d4ca"
+   ],
+   [
+    "Indigo",
+    "#2a365c"
+   ],
+   [
+    "Celadon",
+    "#8ea392"
+   ],
+   [
+    "Iron brown",
+    "#44322b"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "18 cm tall",
+   "Pack": "Moulded paper pulp",
+   "Care": "Hand wash"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "clay",
+  "life": "Until it is knocked over",
+  "lifeDays": 5000,
+  "fit": {
+   "clients": 2,
+   "leaving": 2,
+   "diwali": 1
+  }
+ },
+ {
+  "slug": "brass-lamp",
+  "name": "Brass oil lamp",
+  "category": "candles",
+  "range": "original",
+  "blurb": "Turned and polished, in the shape used across South Indian homes.",
+  "body": "It is a lamp and not a decoration of a lamp. It takes a cotton wick and any oil. We send wicks with it. Please tell us if anyone would prefer a different piece and we swap it at no cost.",
+  "prices": [
+   [
+    10,
+    1880
+   ],
+   [
+    25,
+    1680
+   ],
+   [
+    50,
+    1630
+   ],
+   [
+    100,
+    1580
+   ],
+   [
+    250,
+    1510
+   ],
+   [
+    500,
+    1440
+   ],
+   [
+    1000,
+    1380
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-brass-lamp",
+   "brass-lamp-diya"
+  ],
+  "model": "/models/brass-lamp.glb",
+  "colours": [
+   [
+    "Satin brass",
+    "#cfae74"
+   ],
+   [
+    "Aged brass",
+    "#8f7348"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "16 cm tall, 10 cm bowl",
+   "Pack": "Cotton pouch, wicks included",
+   "Care": "Tamarind or lime"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "brass",
+  "life": "Generations",
+  "lifeDays": 30000,
+  "fit": {
+   "diwali": 6,
+   "clients": 2,
+   "leaving": 2,
+   "team": 1
+  }
+ },
+ {
+  "slug": "brass-bowl",
+  "name": "Hammered brass bowl",
+  "category": "desk",
+  "range": "original",
+  "blurb": "Beaten from a single disc until it rings.",
+  "body": "Tap the rim and it holds a note for a few seconds. It ends up by the front door with keys in it or on a desk with nothing in it. Both are fine.",
+  "prices": [
+   [
+    10,
+    2180
+   ],
+   [
+    25,
+    1950
+   ],
+   [
+    50,
+    1890
+   ],
+   [
+    100,
+    1830
+   ],
+   [
+    250,
+    1760
+   ],
+   [
+    500,
+    1680
+   ],
+   [
+    1000,
+    1600
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-brass-bowl",
+   "brass-bowl"
+  ],
+  "model": "/models/brass-bowl.glb",
+  "colours": [
+   [
+    "Hammered brass",
+    "#cda869"
+   ],
+   [
+    "Aged brass",
+    "#8f7348"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "18 cm across",
+   "Pack": "Cotton pouch",
+   "Care": "Tamarind or lime"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "brass",
+  "life": "Generations",
+  "lifeDays": 30000,
+  "fit": {
+   "clients": 5,
+   "board": 2,
+   "team": 2,
+   "leaving": 3,
+   "diwali": 3
+  }
+ },
+ {
+  "slug": "cotton-throw",
+  "name": "Handwoven throw",
+  "category": "travel",
+  "range": "original",
+  "blurb": "Heavy cotton, two people wide.",
+  "body": "It is the right weight for an air-conditioned living room. We suggest it for remote teams because it is the only gift here that gets used in every room of a house.",
+  "prices": [
+   [
+    10,
+    2690
+   ],
+   [
+    25,
+    2400
+   ],
+   [
+    50,
+    2330
+   ],
+   [
+    100,
+    2260
+   ],
+   [
+    250,
+    2160
+   ],
+   [
+    500,
+    2060
+   ],
+   [
+    1000,
+    1970
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-cotton-throw",
+   "cotton-throw"
+  ],
+  "model": "/models/cotton-throw.glb",
+  "colours": [
+   [
+    "Natural grey",
+    "#a89c8e"
+   ],
+   [
+    "Indigo",
+    "#2a365c"
+   ],
+   [
+    "Madder",
+    "#8c1f18"
+   ],
+   [
+    "Plum",
+    "#4a2d50"
+   ],
+   [
+    "Leaf",
+    "#3f5a30"
+   ],
+   [
+    "Ivory",
+    "#d8cbb0"
+   ]
+  ],
+  "marks": [
+   "woven label"
+  ],
+  "spec": {
+   "Size": "180 x 130 cm",
+   "Pack": "Folded",
+   "Care": "Cold wash"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "loom",
+  "life": "Fifteen years",
+  "lifeDays": 5500,
+  "fit": {
+   "leaving": 4,
+   "clients": 2,
+   "team": 1,
+   "board": 1,
+   "diwali": 2
+  }
+ },
+ {
+  "slug": "silk-stole",
+  "name": "Mulberry silk stole",
+  "category": "travel",
+  "range": "original",
+  "blurb": "Karnataka mulberry silk with a woven border.",
+  "body": "Karnataka grows more silk than any other state in India, so the yarn does not travel far. The border is woven in at the same time as the body. You can check by turning it over.",
+  "prices": [
+   [
+    10,
+    4030
+   ],
+   [
+    25,
+    3600
+   ],
+   [
+    50,
+    3490
+   ],
+   [
+    100,
+    3380
+   ],
+   [
+    250,
+    3240
+   ],
+   [
+    500,
+    3100
+   ],
+   [
+    1000,
+    2950
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-silk-stole",
+   "silk-fabric"
+  ],
+  "model": "/models/silk-stole.glb",
+  "colours": [
+   [
+    "Leaf",
+    "#3f5a30"
+   ],
+   [
+    "Indigo",
+    "#2a365c"
+   ],
+   [
+    "Madder",
+    "#8c1f18"
+   ],
+   [
+    "Plum",
+    "#4a2d50"
+   ],
+   [
+    "Ivory",
+    "#d8cbb0"
+   ]
+  ],
+  "marks": [
+   "woven label"
+  ],
+  "spec": {
+   "Size": "200 x 70 cm",
+   "Pack": "Folded in cotton paper",
+   "Care": "Dry clean"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "silk",
+  "life": "Twenty years",
+  "lifeDays": 7300,
+  "fit": {
+   "clients": 4,
+   "board": 4,
+   "leaving": 4,
+   "diwali": 3
+  }
+ },
+ {
+  "slug": "chess-set",
+  "name": "Travel chess set in wood",
+  "category": "awards",
+  "range": "original",
+  "blurb": "Turned pieces in a box that opens into the board.",
+  "body": "Give it to the person who never takes a break. There is a blank card inside for the first opponent to sign.",
+  "prices": [
+   [
+    10,
+    4700
+   ],
+   [
+    25,
+    4200
+   ],
+   [
+    50,
+    4070
+   ],
+   [
+    100,
+    3950
+   ],
+   [
+    250,
+    3780
+   ],
+   [
+    500,
+    3610
+   ],
+   [
+    1000,
+    3440
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-chess-set",
+   "playing-or-chess-set-wood"
+  ],
+  "model": "/models/chess-set.glb",
+  "colours": [
+   [
+    "Dark",
+    "#8a7a6a"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "25 cm board",
+   "Pack": "Cotton pouch",
+   "Finish": "Lac and oil"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "wood",
+  "life": "Longer than the job",
+  "lifeDays": 12000,
+  "fit": {
+   "board": 3,
+   "leaving": 4,
+   "clients": 1
+  }
+ },
+ {
+  "slug": "bidri-box",
+  "name": "Bidri keepsake box",
+  "category": "awards",
+  "range": "original",
+  "blurb": "Silver hammered into blackened metal, a craft that belongs to Bidar.",
+  "body": "The metal is a zinc and copper alloy. The pattern is cut by hand and silver is pressed into the cuts. Then soil from Bidar turns everything black except the silver. One box takes days, so we need more notice for these than for anything else.",
+  "prices": [
+   [
+    10,
+    5380
+   ],
+   [
+    25,
+    4800
+   ],
+   [
+    50,
+    4660
+   ],
+   [
+    100,
+    4510
+   ],
+   [
+    250,
+    4320
+   ],
+   [
+    500,
+    4130
+   ],
+   [
+    1000,
+    3940
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-bidri-box",
+   "bidri-or-dark-metal-vessel"
+  ],
+  "model": "/models/bidri-box.glb",
+  "colours": [
+   [
+    "Black with silver",
+    "#8a7a6a"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "13 x 13 x 6 cm",
+   "Pack": "Velvet-lined inner",
+   "Care": "A drop of coconut oil"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "bidri",
+  "life": "Generations",
+  "lifeDays": 30000,
+  "fit": {
+   "board": 6,
+   "clients": 4,
+   "leaving": 4,
+   "diwali": 2
+  }
+ },
+ {
+  "slug": "bidri-vase",
+  "name": "Bidri vase",
+  "category": "awards",
+  "range": "original",
+  "blurb": "A black vessel with a silver vine that runs all the way round.",
+  "body": "We keep this for boards, founders and people who have given a company twenty years. We make few in a month and we would rather say no than rush one.",
+  "prices": [
+   [
+    10,
+    6270
+   ],
+   [
+    25,
+    5600
+   ],
+   [
+    50,
+    5430
+   ],
+   [
+    100,
+    5260
+   ],
+   [
+    250,
+    5040
+   ],
+   [
+    500,
+    4820
+   ],
+   [
+    1000,
+    4590
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "obj-bidri-vase",
+   "bidri-or-dark-metal-vessel"
+  ],
+  "model": "/models/bidri-vase.glb",
+  "colours": [
+   [
+    "Black with silver",
+    "#8a7a6a"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "20 cm tall",
+   "Pack": "Velvet-lined inner",
+   "Care": "A drop of coconut oil"
+  },
+  "tags": [],
+  "active": true,
+  "shelf": "keep",
+  "craft": "bidri",
+  "life": "Generations",
+  "lifeDays": 30000,
+  "fit": {
+   "board": 5,
+   "clients": 2,
+   "leaving": 3
+  }
+ }
+]

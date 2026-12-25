@@ -1,0 +1,11 @@
+node_modules
+.next
+.next-preview
+preview
+*.tsbuildinfo
+.env*
+!.env.example
+__pycache__
+data/overhand.db*
+data/uploads/
+.next-*

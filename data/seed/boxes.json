@@ -1,0 +1,152 @@
+[
+ {
+  "slug": "first-monday",
+  "name": "First Monday",
+  "items": [
+   "dark-chocolate",
+   "ceramic-mug",
+   "spinning-tops"
+  ],
+  "line": "For someone who does not know where the coffee is yet.",
+  "why": "A new joiner has a desk with nothing on it. The mug claims the desk, the chocolate gets shared with whoever sits nearby and the tops give them something to do with their hands in the first week of meetings.",
+  "occasion": "employee-welcome-kits",
+  "cloth": "cocoa",
+  "lining": "shell",
+  "active": true
+ },
+ {
+  "slug": "the-notebook-box",
+  "name": "The Notebook Box",
+  "items": [
+   "incense",
+   "cotton-notebook",
+   "spinning-tops"
+  ],
+  "line": "Our smallest box, and still three real things.",
+  "why": "We built this one for teams of ten with a small budget. Nothing in it is a cheaper version of something else we sell. The pieces are simply smaller.",
+  "occasion": "event-and-conference-gifts",
+  "cloth": "forest",
+  "lining": "chalk",
+  "active": true
+ },
+ {
+  "slug": "long-desk",
+  "name": "Long Desk",
+  "items": [
+   "coorg-coffee",
+   "leather-notebook",
+   "brass-bowl"
+  ],
+  "line": "For people who work at one desk for years.",
+  "why": "Coffee for this month, a notebook for the year and a bowl that will still be holding keys when they have forgotten who sent it. We hope they do not forget.",
+  "occasion": "work-anniversary-gifts",
+  "cloth": "ink",
+  "lining": "marigold",
+  "active": true
+ },
+ {
+  "slug": "lamp-month",
+  "name": "Lamp Month",
+  "items": [
+   "dry-fruit",
+   "copper-tumblers",
+   "brass-lamp"
+  ],
+  "line": "For Diwali, without the plastic tray.",
+  "why": "The dry fruit is what people expect and it should be there. The lamp and the tumblers are what they will take out again next year.",
+  "occasion": "diwali-corporate-gifts",
+  "cloth": "marigold",
+  "lining": "marigold",
+  "active": true
+ },
+ {
+  "slug": "quiet-thank-you",
+  "name": "Quiet Thank You",
+  "items": [
+   "wild-honey",
+   "card-holder",
+   "brass-bowl"
+  ],
+  "line": "For a client who has had enough hampers.",
+  "why": "A client receives a lot of boxes in a year and most have a logo on every surface. Here your name is on the card and their name is on the leather.",
+  "occasion": "client-gifts",
+  "cloth": "chalk",
+  "lining": "forest",
+  "active": true
+ },
+ {
+  "slug": "signed",
+  "name": "Signed",
+  "items": [
+   "dark-chocolate",
+   "brass-pen",
+   "bidri-box"
+  ],
+  "line": "For the day a deal closes.",
+  "why": "The pen can sign the papers if you send it early enough. The box is for whatever they want to keep from that day.",
+  "occasion": "client-gifts",
+  "cloth": "ink",
+  "lining": "cocoa",
+  "active": true
+ },
+ {
+  "slug": "years-end",
+  "name": "Year's End",
+  "items": [
+   "spice-box",
+   "tea-cups",
+   "cotton-throw"
+  ],
+  "line": "For the slow week between Christmas and the New Year.",
+  "why": "Everything in it is for being at home. That is the point of sending it in the last week of December.",
+  "occasion": "new-year-gifts",
+  "cloth": "sky",
+  "lining": "chalk",
+  "active": true
+ },
+ {
+  "slug": "five-years",
+  "name": "Five Years",
+  "items": [
+   "candle",
+   "copper-bottle",
+   "silk-stole"
+  ],
+  "line": "For someone who stayed.",
+  "why": "Five years is about 1,200 working days. A certificate does not cover it. The stole is woven to order, so the border can carry the colour of the team they joined.",
+  "occasion": "work-anniversary-gifts",
+  "cloth": "cocoa",
+  "lining": "cocoa",
+  "active": true
+ },
+ {
+  "slug": "last-day",
+  "name": "Last Day",
+  "items": [
+   "nilgiri-tea",
+   "leather-notebook",
+   "chess-set"
+  ],
+  "line": "For a person who is leaving well.",
+  "why": "It goes home with them, so nothing in it mentions the company except a line on the card. Ask the team to sign the inside of the lid. We send it to you first for that.",
+  "occasion": "farewell-and-retirement-gifts",
+  "cloth": "forest",
+  "lining": "marigold",
+  "active": true
+ },
+ {
+  "slug": "board-table",
+  "name": "Board Table",
+  "items": [
+   "coorg-coffee",
+   "desk-mat",
+   "bidri-box"
+  ],
+  "line": "For founders, boards and first investors.",
+  "why": "People at this level can buy whatever they want. What they cannot buy is something made for them with their name inside, by someone whose name is on the card.",
+  "occasion": "leadership-and-board-gifts",
+  "cloth": "ink",
+  "lining": "shell",
+  "active": true
+ }
+]

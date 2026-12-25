@@ -1,0 +1,380 @@
+[
+ {
+  "slug": "notebooks",
+  "name": "Notebooks and diaries",
+  "line": "Paper people reach for in a meeting.",
+  "order": 1,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "pens",
+  "name": "Pens and pencils",
+  "line": "The smallest thing with your name on it.",
+  "order": 2,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "mugs",
+  "name": "Mugs",
+  "line": "On the desk every morning.",
+  "order": 3,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "bottles",
+  "name": "Bottles and flasks",
+  "line": "Hot for the commute, cold by the desk.",
+  "order": 4,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "keychains",
+  "name": "Keychains",
+  "line": "Light, cheap to post and hard to lose.",
+  "order": 5,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "desk",
+  "name": "Desk organisers",
+  "line": "A place for everything on the table.",
+  "order": 6,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "mice",
+  "name": "Mice and mouse pads",
+  "line": "For anyone still using a trackpad.",
+  "order": 7,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "keyboards",
+  "name": "Keyboards",
+  "line": "Small, quiet and easy to pair.",
+  "order": 8,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "chargers",
+  "name": "Power banks and chargers",
+  "line": "The thing everyone borrows.",
+  "order": 9,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "audio",
+  "name": "Speakers and earphones",
+  "line": "For calls and for after calls.",
+  "order": 10,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "cables",
+  "name": "USB drives and cables",
+  "line": "Small parts that always go missing.",
+  "order": 11,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "bags",
+  "name": "Bags and backpacks",
+  "line": "Your name on the metro.",
+  "order": 12,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "tshirts",
+  "name": "T-shirts and hoodies",
+  "line": "Good cotton in the right sizes.",
+  "order": 13,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "caps",
+  "name": "Caps",
+  "line": "For offsites and sunny sites.",
+  "order": 14,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "umbrellas",
+  "name": "Umbrellas",
+  "line": "Remembered every monsoon.",
+  "order": 15,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "chocolates",
+  "name": "Chocolates and sweets",
+  "line": "Gone by the afternoon, in a good way.",
+  "order": 16,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "coffee-tea",
+  "name": "Coffee and tea",
+  "line": "Something to brew and share.",
+  "order": 17,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "snacks",
+  "name": "Dry fruit and snacks",
+  "line": "What people really eat at their desk.",
+  "order": 18,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "candles",
+  "name": "Candles and fragrance",
+  "line": "For home, after work.",
+  "order": 19,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "plants",
+  "name": "Desk plants",
+  "line": "Green, small and forgiving.",
+  "order": 20,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "lunch",
+  "name": "Lunch boxes",
+  "line": "Used every single day.",
+  "order": 21,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "calendars",
+  "name": "Calendars and planners",
+  "line": "Twelve months on the wall or the desk.",
+  "order": 22,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "travel",
+  "name": "Travel",
+  "line": "For people who live in airports.",
+  "order": 23,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "awards",
+  "name": "Awards and trophies",
+  "line": "For the shelf behind them.",
+  "order": 24,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "stationery",
+  "name": "Stationery and tools",
+  "line": "Small things that run out and get missed.",
+  "order": 25,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "gadgets",
+  "name": "Desk gadgets",
+  "line": "Stands, lamps and cameras for the desk.",
+  "order": 26,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "lanyards",
+  "name": "Lanyards and badges",
+  "line": "What people wear on day one.",
+  "order": 27,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "sweets",
+  "name": "Mithai and sweets",
+  "line": "The box that is opened first.",
+  "order": 28,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "hampers",
+  "name": "Festive hampers",
+  "line": "Packed for the season.",
+  "order": 29,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "wallets",
+  "name": "Wallets and card holders",
+  "line": "Carried every day for years.",
+  "order": 30,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "smart",
+  "name": "Watches and smart things",
+  "line": "For the wrist, the key ring and the shelf.",
+  "order": 31,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "socks",
+  "name": "Socks and small wear",
+  "line": "Colour that shows when they sit down.",
+  "order": 32,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "fitness",
+  "name": "Fitness",
+  "line": "For the gym, the park and the office floor.",
+  "order": 33,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "wellness",
+  "name": "Self care",
+  "line": "Something for the end of the day.",
+  "order": 34,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "decor",
+  "name": "Home decor and lamps",
+  "line": "Lamps, torans and things for the shelf.",
+  "order": 35,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "textiles",
+  "name": "Cushions and linen",
+  "line": "Soft things for home.",
+  "order": 36,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "kitchen",
+  "name": "Kitchen and serveware",
+  "line": "Used at every meal.",
+  "order": 37,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "glassware",
+  "name": "Glassware",
+  "line": "For chai, coffee and guests.",
+  "order": 38,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "frames",
+  "name": "Frames and prints",
+  "line": "For a photograph worth keeping.",
+  "order": 39,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "games",
+  "name": "Games and puzzles",
+  "line": "For the break room and Sunday.",
+  "order": 40,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "kids",
+  "name": "For their children",
+  "line": "The gift the family talks about.",
+  "order": 41,
+  "image": "",
+  "drawer": "",
+  "active": true
+ },
+ {
+  "slug": "eco",
+  "name": "Seed, bamboo and recycled",
+  "line": "Less waste, still handsome.",
+  "order": 42,
+  "image": "",
+  "drawer": "",
+  "active": true
+ }
+]
