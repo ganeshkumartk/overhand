@@ -1,0 +1,4244 @@
+[
+ {
+  "slug": "event-tshirt",
+  "name": "Event T-shirt",
+  "category": "tshirts",
+  "range": "everyday",
+  "blurb": "140 GSM polyester that dries fast. Made for one busy day.",
+  "body": "Good for runs, stalls and volunteer teams. It feels light so pick the cotton one if people will wear it to work.",
+  "prices": [
+   [
+    50,
+    149
+   ],
+   [
+    100,
+    129
+   ],
+   [
+    250,
+    115
+   ],
+   [
+    500,
+    105
+   ],
+   [
+    1000,
+    95
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-event-tshirt"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ],
+   [
+    "Red",
+    "#b3262e"
+   ],
+   [
+    "Yellow",
+    "#f2b21b"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "sublimation"
+  ],
+  "spec": {
+   "Fabric": "Polyester, 140 GSM",
+   "Sizes": "S to 3XL",
+   "Neck": "Round"
+  },
+  "tags": [
+   "tshirt",
+   "event",
+   "marathon"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cotton-tshirt",
+  "name": "Cotton T-shirt",
+  "category": "tshirts",
+  "range": "everyday",
+  "blurb": "180 GSM combed cotton in a regular fit.",
+  "body": "The usual choice for joining kits and offsites. Send us the size list early because odd sizes take the longest.",
+  "prices": [
+   [
+    50,
+    219
+   ],
+   [
+    100,
+    199
+   ],
+   [
+    250,
+    185
+   ],
+   [
+    500,
+    172
+   ],
+   [
+    1000,
+    159
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-cotton-tshirt"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Sage",
+    "#cfe0cd"
+   ],
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ],
+   [
+    "Maroon",
+    "#6b1f2a"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "embroidery"
+  ],
+  "spec": {
+   "Fabric": "Combed cotton, 180 GSM",
+   "Sizes": "XS to 3XL",
+   "Neck": "Round"
+  },
+  "tags": [
+   "tshirt",
+   "cotton",
+   "joining kit"
+  ],
+  "active": true
+ },
+ {
+  "slug": "heavy-tshirt",
+  "name": "Heavy cotton T-shirt",
+  "category": "tshirts",
+  "range": "everyday",
+  "blurb": "240 GSM cotton with a relaxed fit and a firm collar.",
+  "body": "People keep wearing this one after the event. It is warm for a Chennai summer.",
+  "prices": [
+   [
+    50,
+    329
+   ],
+   [
+    100,
+    299
+   ],
+   [
+    250,
+    279
+   ],
+   [
+    500,
+    259
+   ],
+   [
+    1000,
+    245
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-heavy-tshirt"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ],
+   [
+    "Natural",
+    "#d9cbb0"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "embroidery"
+  ],
+  "spec": {
+   "Fabric": "Cotton, 240 GSM",
+   "Sizes": "S to 3XL",
+   "Fit": "Relaxed, dropped shoulder"
+  },
+  "tags": [
+   "tshirt",
+   "oversized",
+   "heavy cotton"
+  ],
+  "active": true
+ },
+ {
+  "slug": "polo-tshirt",
+  "name": "Collar T-shirt",
+  "category": "tshirts",
+  "range": "everyday",
+  "blurb": "220 GSM pique with a knitted collar.",
+  "body": "Works for client visits and front desk teams. A small embroidered logo on the chest looks better than a large print.",
+  "prices": [
+   [
+    50,
+    299
+   ],
+   [
+    100,
+    275
+   ],
+   [
+    250,
+    255
+   ],
+   [
+    500,
+    239
+   ],
+   [
+    1000,
+    225
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-polo-tshirt"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ],
+   [
+    "Maroon",
+    "#6b1f2a"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "screen print"
+  ],
+  "spec": {
+   "Fabric": "Cotton blend pique, 220 GSM",
+   "Sizes": "S to 3XL",
+   "Buttons": "Two"
+  },
+  "tags": [
+   "polo",
+   "collar",
+   "uniform"
+  ],
+  "active": true
+ },
+ {
+  "slug": "sweatshirt",
+  "name": "Sweatshirt",
+  "category": "tshirts",
+  "range": "everyday",
+  "blurb": "300 GSM brushed fleece with ribbed cuffs.",
+  "body": "Good for cold offices and north India teams. White shows marks so darker colours last longer.",
+  "prices": [
+   [
+    25,
+    549
+   ],
+   [
+    50,
+    499
+   ],
+   [
+    100,
+    459
+   ],
+   [
+    500,
+    425
+   ],
+   [
+    1000,
+    399
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-sweatshirt"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "screen print"
+  ],
+  "spec": {
+   "Fabric": "Cotton blend fleece, 300 GSM",
+   "Sizes": "S to 3XL",
+   "Neck": "Round"
+  },
+  "tags": [
+   "sweatshirt",
+   "winter",
+   "office"
+  ],
+  "active": true
+ },
+ {
+  "slug": "hoodie",
+  "name": "Hoodie",
+  "category": "tshirts",
+  "range": "everyday",
+  "blurb": "330 GSM fleece with a lined hood and front pocket.",
+  "body": "The gift new joiners ask about most. Order a few spare large sizes as people like them loose.",
+  "prices": [
+   [
+    25,
+    749
+   ],
+   [
+    50,
+    649
+   ],
+   [
+    100,
+    599
+   ],
+   [
+    500,
+    565
+   ],
+   [
+    1000,
+    535
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-hoodie"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "screen print"
+  ],
+  "spec": {
+   "Fabric": "Cotton blend fleece, 330 GSM",
+   "Sizes": "S to 3XL",
+   "Pocket": "Front pouch"
+  },
+  "tags": [
+   "hoodie",
+   "winter",
+   "joining kit"
+  ],
+  "active": true
+ },
+ {
+  "slug": "mesh-cap",
+  "name": "Mesh event cap",
+  "category": "caps",
+  "range": "everyday",
+  "blurb": "Light polyester cap with a mesh back.",
+  "body": "Fine for rallies, site days and stalls. The foam front takes a full colour print well.",
+  "prices": [
+   [
+    100,
+    65
+   ],
+   [
+    250,
+    55
+   ],
+   [
+    500,
+    48
+   ],
+   [
+    1000,
+    42
+   ],
+   [
+    2500,
+    37
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-mesh-cap"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Red",
+    "#b3262e"
+   ],
+   [
+    "Blue",
+    "#1d6fb8"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "sublimation"
+  ],
+  "spec": {
+   "Material": "Polyester front, mesh back",
+   "Closure": "Plastic snap",
+   "Size": "Free size"
+  },
+  "tags": [
+   "cap",
+   "event",
+   "giveaway"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cotton-cap",
+  "name": "Cotton cap",
+  "category": "caps",
+  "range": "everyday",
+  "blurb": "Six panel cotton twill with a curved peak.",
+  "body": "The everyday cap for offsites and field teams. Hook and loop closures fit most heads.",
+  "prices": [
+   [
+    100,
+    99
+   ],
+   [
+    250,
+    85
+   ],
+   [
+    500,
+    75
+   ],
+   [
+    1000,
+    68
+   ],
+   [
+    2500,
+    62
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-cotton-cap"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Yellow",
+    "#f2b21b"
+   ],
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ],
+   [
+    "Red",
+    "#b3262e"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "screen print"
+  ],
+  "spec": {
+   "Material": "Cotton twill",
+   "Panels": "Six",
+   "Closure": "Hook and loop"
+  },
+  "tags": [
+   "cap",
+   "cotton",
+   "offsite"
+  ],
+  "active": true
+ },
+ {
+  "slug": "two-tone-cap",
+  "name": "Two colour cap",
+  "category": "caps",
+  "range": "everyday",
+  "blurb": "White front panel with a dark mesh back and peak.",
+  "body": "The plain front gives a logo a lot of room. Fine lines are safer printed than stitched.",
+  "prices": [
+   [
+    100,
+    119
+   ],
+   [
+    250,
+    105
+   ],
+   [
+    500,
+    95
+   ],
+   [
+    1000,
+    88
+   ],
+   [
+    2500,
+    82
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-two-tone-cap"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White and black",
+    "#2a2a2d"
+   ],
+   [
+    "White and navy",
+    "#1f2b4d"
+   ],
+   [
+    "White and red",
+    "#b3262e"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "embroidery"
+  ],
+  "spec": {
+   "Material": "Polyester front, mesh back",
+   "Closure": "Plastic snap",
+   "Size": "Free size"
+  },
+  "tags": [
+   "cap",
+   "trucker cap",
+   "event"
+  ],
+  "active": true
+ },
+ {
+  "slug": "flat-peak-cap",
+  "name": "Flat peak cap",
+  "category": "caps",
+  "range": "everyday",
+  "blurb": "Structured cotton cap that holds its shape.",
+  "body": "Good for product launches and younger teams. Raised embroidery sits well on the stiff front.",
+  "prices": [
+   [
+    50,
+    189
+   ],
+   [
+    100,
+    169
+   ],
+   [
+    250,
+    155
+   ],
+   [
+    500,
+    145
+   ],
+   [
+    1000,
+    135
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-flat-peak-cap"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label"
+  ],
+  "spec": {
+   "Material": "Cotton twill",
+   "Panels": "Six, structured",
+   "Closure": "Plastic snap"
+  },
+  "tags": [
+   "cap",
+   "snapback",
+   "team"
+  ],
+  "active": true
+ },
+ {
+  "slug": "linen-look-cap",
+  "name": "Linen look cap",
+  "category": "caps",
+  "range": "everyday",
+  "blurb": "Cotton linen blend cap with a curved peak.",
+  "body": "A better gift than a giveaway. Pale cloth marks easily so keep it for walks and weekends.",
+  "prices": [
+   [
+    50,
+    229
+   ],
+   [
+    100,
+    205
+   ],
+   [
+    250,
+    189
+   ],
+   [
+    500,
+    175
+   ],
+   [
+    1000,
+    165
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-linen-look-cap"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Oatmeal",
+    "#d5cbbd"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label"
+  ],
+  "spec": {
+   "Material": "Cotton linen blend",
+   "Panels": "Six, soft",
+   "Closure": "Metal buckle"
+  },
+  "tags": [
+   "cap",
+   "linen",
+   "gift"
+  ],
+  "active": true
+ },
+ {
+  "slug": "beanie",
+  "name": "Knitted beanie",
+  "category": "caps",
+  "range": "everyday",
+  "blurb": "Ribbed acrylic knit with a patch on the fold.",
+  "body": "For winter teams in the north and for hill offsites. Not much use in Bengaluru for most of the year.",
+  "prices": [
+   [
+    50,
+    215
+   ],
+   [
+    100,
+    195
+   ],
+   [
+    250,
+    179
+   ],
+   [
+    500,
+    165
+   ],
+   [
+    1000,
+    155
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-beanie"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Orange",
+    "#c9752c"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "embroidery"
+  ],
+  "spec": {
+   "Material": "Acrylic knit",
+   "Size": "Free size",
+   "Label": "Patch on the fold"
+  },
+  "tags": [
+   "beanie",
+   "winter",
+   "cap"
+  ],
+  "active": true
+ },
+ {
+  "slug": "basic-umbrella",
+  "name": "Straight umbrella",
+  "category": "umbrellas",
+  "range": "everyday",
+  "blurb": "Eight panel polyester umbrella that opens by hand.",
+  "body": "The cheapest one we would still carry ourselves. Order by April to have it before the rain.",
+  "prices": [
+   [
+    50,
+    189
+   ],
+   [
+    100,
+    169
+   ],
+   [
+    250,
+    155
+   ],
+   [
+    500,
+    145
+   ],
+   [
+    1000,
+    135
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-basic-umbrella"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Blue",
+    "#1d6fb8"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ],
+   [
+    "Red",
+    "#b3262e"
+   ]
+  ],
+  "marks": [
+   "screen print"
+  ],
+  "spec": {
+   "Canopy": "58 cm rib, 8 panels",
+   "Opening": "By hand",
+   "Handle": "Wood finish hook"
+  },
+  "tags": [
+   "umbrella",
+   "monsoon",
+   "giveaway"
+  ],
+  "active": true
+ },
+ {
+  "slug": "auto-umbrella",
+  "name": "Auto open umbrella",
+  "category": "umbrellas",
+  "range": "everyday",
+  "blurb": "Push button umbrella with a straight handle.",
+  "body": "Easy to open with a bag in the other hand. It closes by hand like most in this price.",
+  "prices": [
+   [
+    50,
+    239
+   ],
+   [
+    100,
+    215
+   ],
+   [
+    250,
+    199
+   ],
+   [
+    500,
+    185
+   ],
+   [
+    1000,
+    175
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-auto-umbrella"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Pink",
+    "#e2467f"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Blue",
+    "#1d6fb8"
+   ],
+   [
+    "Red",
+    "#b3262e"
+   ]
+  ],
+  "marks": [
+   "screen print"
+  ],
+  "spec": {
+   "Canopy": "58 cm rib, 8 panels",
+   "Opening": "Push button",
+   "Handle": "Straight, wood finish"
+  },
+  "tags": [
+   "umbrella",
+   "monsoon",
+   "automatic"
+  ],
+  "active": true
+ },
+ {
+  "slug": "sun-umbrella",
+  "name": "Pale canopy umbrella",
+  "category": "umbrellas",
+  "range": "everyday",
+  "blurb": "Light coloured canopy that makes a one colour logo stand out.",
+  "body": "Good for summer walks as well as rain. Pale cloth needs a wipe after muddy days.",
+  "prices": [
+   [
+    50,
+    269
+   ],
+   [
+    100,
+    245
+   ],
+   [
+    250,
+    225
+   ],
+   [
+    500,
+    209
+   ],
+   [
+    1000,
+    198
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-sun-umbrella"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Yellow",
+    "#f2b21b"
+   ],
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Sky",
+    "#a9cbe4"
+   ]
+  ],
+  "marks": [
+   "screen print"
+  ],
+  "spec": {
+   "Canopy": "60 cm rib, 8 panels",
+   "Opening": "Push button",
+   "Handle": "Curved"
+  },
+  "tags": [
+   "umbrella",
+   "summer",
+   "pastel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "hook-umbrella",
+  "name": "Wood handle umbrella",
+  "category": "umbrellas",
+  "range": "everyday",
+  "blurb": "Curved wood handle with room for a small engraving.",
+  "body": "Suits clients and senior teams. Engrave the handle and leave the canopy plain for a quieter gift.",
+  "prices": [
+   [
+    25,
+    375
+   ],
+   [
+    50,
+    345
+   ],
+   [
+    100,
+    315
+   ],
+   [
+    500,
+    289
+   ],
+   [
+    1000,
+    275
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-hook-umbrella"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Orange",
+    "#c9752c"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ],
+   [
+    "Green",
+    "#2f5d46"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Canopy": "60 cm rib, 8 panels",
+   "Opening": "Push button",
+   "Handle": "Curved wood"
+  },
+  "tags": [
+   "umbrella",
+   "wooden handle",
+   "client gift"
+  ],
+  "active": true
+ },
+ {
+  "slug": "office-umbrella",
+  "name": "Black office umbrella",
+  "category": "umbrellas",
+  "range": "everyday",
+  "blurb": "Long black umbrella with a curved wood handle.",
+  "body": "Also works as a shared office set by the front door. Buy one stand for every twenty.",
+  "prices": [
+   [
+    25,
+    425
+   ],
+   [
+    50,
+    389
+   ],
+   [
+    100,
+    355
+   ],
+   [
+    500,
+    329
+   ],
+   [
+    1000,
+    315
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-office-umbrella"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Canopy": "62 cm rib, black",
+   "Opening": "Push button",
+   "Handle": "Curved wood"
+  },
+  "tags": [
+   "umbrella",
+   "black",
+   "office"
+  ],
+  "active": true
+ },
+ {
+  "slug": "sixteen-rib-umbrella",
+  "name": "Sixteen rib umbrella",
+  "category": "umbrellas",
+  "range": "everyday",
+  "blurb": "Sixteen ribs so it stands up to wind better than eight.",
+  "body": "Wide enough for two people. It is heavy at about 600 g so it is for the car more than the bag.",
+  "prices": [
+   [
+    25,
+    599
+   ],
+   [
+    50,
+    549
+   ],
+   [
+    100,
+    509
+   ],
+   [
+    500,
+    475
+   ],
+   [
+    1000,
+    455
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-sixteen-rib-umbrella"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Canopy": "70 cm rib, 16 panels",
+   "Opening": "By hand",
+   "Tip": "Wood"
+  },
+  "tags": [
+   "umbrella",
+   "windproof",
+   "client gift"
+  ],
+  "active": true
+ },
+ {
+  "slug": "mint-jar",
+  "name": "Jar of striped sweets",
+  "category": "chocolates",
+  "range": "everyday",
+  "blurb": "100 g of striped mints in a small glass jar.",
+  "body": "Good for reception desks and stalls. Glass needs careful packing if you are posting it.",
+  "prices": [
+   [
+    50,
+    99
+   ],
+   [
+    100,
+    89
+   ],
+   [
+    250,
+    82
+   ],
+   [
+    500,
+    76
+   ],
+   [
+    1000,
+    69
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-mint-jar"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Contents": "About 25 sweets, 100 g",
+   "Jar": "Glass",
+   "Keeps": "9 months"
+  },
+  "tags": [
+   "sweets",
+   "mint",
+   "desk"
+  ],
+  "active": true
+ },
+ {
+  "slug": "chocolate-bar",
+  "name": "Chocolate bar",
+  "category": "chocolates",
+  "range": "everyday",
+  "blurb": "50 g bar with your printed paper sleeve.",
+  "body": "The cheapest edible gift with a full design on it. Ship before March or after the summer as it melts.",
+  "prices": [
+   [
+    100,
+    69
+   ],
+   [
+    250,
+    59
+   ],
+   [
+    500,
+    52
+   ],
+   [
+    1000,
+    47
+   ],
+   [
+    2500,
+    43
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-chocolate-bar"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band"
+  ],
+  "spec": {
+   "Weight": "50 g",
+   "Type": "Milk or 55 percent dark",
+   "Keeps": "6 months"
+  },
+  "tags": [
+   "chocolate",
+   "wrapper",
+   "giveaway"
+  ],
+  "active": true
+ },
+ {
+  "slug": "six-chocolate-box",
+  "name": "Box of six chocolates",
+  "category": "chocolates",
+  "range": "everyday",
+  "blurb": "Six filled chocolates in a sleeve with your design.",
+  "body": "A safe thank you for a large team. Contains milk and nuts.",
+  "prices": [
+   [
+    50,
+    189
+   ],
+   [
+    100,
+    172
+   ],
+   [
+    250,
+    159
+   ],
+   [
+    500,
+    148
+   ],
+   [
+    1000,
+    139
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-six-chocolate-box"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Contents": "6 pieces, about 75 g",
+   "Box": "Printed card sleeve",
+   "Keeps": "2 months"
+  },
+  "tags": [
+   "chocolate",
+   "box",
+   "festive"
+  ],
+  "active": true
+ },
+ {
+  "slug": "truffle-box",
+  "name": "Chocolate truffles",
+  "category": "chocolates",
+  "range": "everyday",
+  "blurb": "200 g of soft truffles in three coatings.",
+  "body": "Made fresh so give us a fixed date. They must be kept cool and eaten within three weeks.",
+  "prices": [
+   [
+    50,
+    329
+   ],
+   [
+    100,
+    299
+   ],
+   [
+    250,
+    279
+   ],
+   [
+    500,
+    262
+   ],
+   [
+    1000,
+    249
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-truffle-box"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Weight": "200 g, about 14 pieces",
+   "Coatings": "Cocoa, sugar and sprinkles",
+   "Keeps": "3 weeks, cool"
+  },
+  "tags": [
+   "truffles",
+   "chocolate",
+   "client gift"
+  ],
+  "active": true
+ },
+ {
+  "slug": "kaju-katli-box",
+  "name": "Kaju katli box",
+  "category": "chocolates",
+  "range": "everyday",
+  "blurb": "250 g of cashew sweets with silver leaf.",
+  "body": "The sweet most offices agree on at Diwali. Book by early October as kitchens fill up.",
+  "prices": [
+   [
+    50,
+    345
+   ],
+   [
+    100,
+    319
+   ],
+   [
+    250,
+    299
+   ],
+   [
+    500,
+    285
+   ],
+   [
+    1000,
+    272
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-kaju-katli-box"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "foil"
+  ],
+  "spec": {
+   "Weight": "250 g",
+   "Contents": "Cashew, sugar and silver leaf",
+   "Keeps": "10 days"
+  },
+  "tags": [
+   "kaju katli",
+   "mithai",
+   "diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "chocolate-box-36",
+  "name": "Box of thirty six chocolates",
+  "category": "chocolates",
+  "range": "everyday",
+  "blurb": "Thirty six chocolates in a rigid box for a whole team.",
+  "body": "One box is enough for a meeting room. Your logo goes on the lid in foil.",
+  "prices": [
+   [
+    10,
+    1190
+   ],
+   [
+    50,
+    1090
+   ],
+   [
+    100,
+    1020
+   ],
+   [
+    500,
+    949
+   ],
+   [
+    1000,
+    899
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-chocolate-box-36"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "foil",
+   "paper band"
+  ],
+  "spec": {
+   "Contents": "36 pieces, about 380 g",
+   "Box": "Rigid with lid",
+   "Keeps": "2 months"
+  },
+  "tags": [
+   "chocolate",
+   "large box",
+   "client gift"
+  ],
+  "active": true
+ },
+ {
+  "slug": "tea-bag-pack",
+  "name": "Tea bag sampler",
+  "category": "coffee-tea",
+  "range": "everyday",
+  "blurb": "Ten tea bags in three flavours with a printed sleeve.",
+  "body": "Light and flat so it posts well. A good add-on inside a larger box.",
+  "prices": [
+   [
+    100,
+    85
+   ],
+   [
+    250,
+    75
+   ],
+   [
+    500,
+    68
+   ],
+   [
+    1000,
+    62
+   ],
+   [
+    2500,
+    57
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-tea-bag-pack"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band"
+  ],
+  "spec": {
+   "Contents": "10 tea bags",
+   "Teas": "Black, green, hibiscus",
+   "Keeps": "12 months"
+  },
+  "tags": [
+   "tea",
+   "tea bags",
+   "sampler"
+  ],
+  "active": true
+ },
+ {
+  "slug": "loose-black-tea",
+  "name": "Loose black tea",
+  "category": "coffee-tea",
+  "range": "everyday",
+  "blurb": "100 g of whole leaf black tea in a printed tin.",
+  "body": "Makes about forty cups. People without a strainer will need one so ask us to add it.",
+  "prices": [
+   [
+    50,
+    149
+   ],
+   [
+    100,
+    135
+   ],
+   [
+    250,
+    125
+   ],
+   [
+    500,
+    116
+   ],
+   [
+    1000,
+    109
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-loose-black-tea"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "100 g",
+   "Type": "Whole leaf black",
+   "Keeps": "12 months"
+  },
+  "tags": [
+   "tea",
+   "assam",
+   "loose leaf"
+  ],
+  "active": true
+ },
+ {
+  "slug": "ground-coffee",
+  "name": "Ground coffee pouch",
+  "category": "coffee-tea",
+  "range": "everyday",
+  "blurb": "100 g of medium ground coffee in a kraft pouch.",
+  "body": "Works in a filter or a press. Tell us if your team drinks it with chicory.",
+  "prices": [
+   [
+    50,
+    195
+   ],
+   [
+    100,
+    179
+   ],
+   [
+    250,
+    168
+   ],
+   [
+    500,
+    159
+   ],
+   [
+    1000,
+    149
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-ground-coffee"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "100 g",
+   "Grind": "Medium",
+   "Pack": "Kraft pouch"
+  },
+  "tags": [
+   "coffee",
+   "filter coffee",
+   "pouch"
+  ],
+  "active": true
+ },
+ {
+  "slug": "coffee-beans",
+  "name": "Coffee beans",
+  "category": "coffee-tea",
+  "range": "everyday",
+  "blurb": "250 g of medium roast beans in a white bag.",
+  "body": "Only for people who own a grinder. We can grind it at no extra cost.",
+  "prices": [
+   [
+    25,
+    395
+   ],
+   [
+    50,
+    365
+   ],
+   [
+    100,
+    339
+   ],
+   [
+    500,
+    315
+   ],
+   [
+    1000,
+    299
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-coffee-beans"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "250 g",
+   "Roast": "Medium",
+   "Keeps": "3 months"
+  },
+  "tags": [
+   "coffee",
+   "beans",
+   "office"
+  ],
+  "active": true
+ },
+ {
+  "slug": "french-press",
+  "name": "French press",
+  "category": "coffee-tea",
+  "range": "everyday",
+  "blurb": "350 ml glass press with a steel frame.",
+  "body": "Makes two cups with no paper filters. Pair it with the ground coffee pouch.",
+  "prices": [
+   [
+    25,
+    525
+   ],
+   [
+    50,
+    485
+   ],
+   [
+    100,
+    455
+   ],
+   [
+    500,
+    425
+   ],
+   [
+    1000,
+    399
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-french-press"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Capacity": "350 ml",
+   "Material": "Glass and steel",
+   "Makes": "2 cups"
+  },
+  "tags": [
+   "coffee maker",
+   "french press",
+   "home"
+  ],
+  "active": true
+ },
+ {
+  "slug": "six-tea-jars",
+  "name": "Set of six tea jars",
+  "category": "coffee-tea",
+  "range": "everyday",
+  "blurb": "Six different teas in glass jars with clip lids.",
+  "body": "The jars stay in the kitchen long after the tea is gone. Heavy so courier costs more.",
+  "prices": [
+   [
+    25,
+    799
+   ],
+   [
+    50,
+    739
+   ],
+   [
+    100,
+    689
+   ],
+   [
+    500,
+    645
+   ],
+   [
+    1000,
+    615
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-six-tea-jars"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Contents": "6 jars, 40 g each",
+   "Jars": "Glass with clip lid",
+   "Teas": "Black, green, chamomile and blends"
+  },
+  "tags": [
+   "tea",
+   "gift set",
+   "glass jars"
+  ],
+  "active": true
+ },
+ {
+  "slug": "oat-bar",
+  "name": "Oat and nut bar",
+  "category": "snacks",
+  "range": "everyday",
+  "blurb": "35 g bar of oats, almonds and cranberries.",
+  "body": "Good for delegate bags and long meetings. Contains nuts.",
+  "prices": [
+   [
+    100,
+    45
+   ],
+   [
+    250,
+    39
+   ],
+   [
+    500,
+    36
+   ],
+   [
+    1000,
+    33
+   ],
+   [
+    2500,
+    30
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-oat-bar"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band"
+  ],
+  "spec": {
+   "Weight": "35 g",
+   "Contents": "Oats, almonds and cranberries",
+   "Keeps": "6 months"
+  },
+  "tags": [
+   "snack bar",
+   "healthy",
+   "event"
+  ],
+  "active": true
+ },
+ {
+  "slug": "trail-mix",
+  "name": "Nut and berry mix",
+  "category": "snacks",
+  "range": "everyday",
+  "blurb": "100 g of mixed nuts and dried berries in a zip pouch.",
+  "body": "One pouch is about three snacks. A healthier swap for biscuits in a joining kit.",
+  "prices": [
+   [
+    50,
+    139
+   ],
+   [
+    100,
+    126
+   ],
+   [
+    250,
+    118
+   ],
+   [
+    500,
+    110
+   ],
+   [
+    1000,
+    104
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-trail-mix"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "100 g",
+   "Contents": "Nuts, raisins and cranberries",
+   "Pack": "Zip pouch"
+  },
+  "tags": [
+   "trail mix",
+   "dry fruit",
+   "snack"
+  ],
+  "active": true
+ },
+ {
+  "slug": "almond-jar",
+  "name": "Jar of almonds",
+  "category": "snacks",
+  "range": "everyday",
+  "blurb": "200 g of whole almonds in a clear jar.",
+  "body": "Nut prices move with the season so we confirm the rate with each quote.",
+  "prices": [
+   [
+    50,
+    275
+   ],
+   [
+    100,
+    255
+   ],
+   [
+    250,
+    239
+   ],
+   [
+    500,
+    226
+   ],
+   [
+    1000,
+    216
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-almond-jar"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "200 g",
+   "Type": "Whole, unsalted",
+   "Keeps": "6 months"
+  },
+  "tags": [
+   "almonds",
+   "dry fruit",
+   "diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cashew-jar",
+  "name": "Jar of cashews",
+  "category": "snacks",
+  "range": "everyday",
+  "blurb": "200 g of whole cashews in a clear jar.",
+  "body": "Choose plain for families and salted for desks. The jar is worth keeping.",
+  "prices": [
+   [
+    50,
+    295
+   ],
+   [
+    100,
+    275
+   ],
+   [
+    250,
+    258
+   ],
+   [
+    500,
+    245
+   ],
+   [
+    1000,
+    235
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-cashew-jar"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Weight": "200 g",
+   "Type": "Whole, plain or salted",
+   "Keeps": "4 months"
+  },
+  "tags": [
+   "cashew",
+   "dry fruit",
+   "diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cookie-jar",
+  "name": "Jar of cookies",
+  "category": "snacks",
+  "range": "everyday",
+  "blurb": "Twelve chocolate chip cookies in a white ceramic jar.",
+  "body": "The jar goes on being used for tea or sugar. Eggless on request.",
+  "prices": [
+   [
+    50,
+    349
+   ],
+   [
+    100,
+    322
+   ],
+   [
+    250,
+    299
+   ],
+   [
+    500,
+    279
+   ],
+   [
+    1000,
+    265
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-cookie-jar"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Contents": "12 chocolate chip cookies",
+   "Jar": "White ceramic with lid",
+   "Keeps": "3 weeks"
+  },
+  "tags": [
+   "cookies",
+   "biscuits",
+   "jar"
+  ],
+  "active": true
+ },
+ {
+  "slug": "six-nut-box",
+  "name": "Box of six dry fruits",
+  "category": "snacks",
+  "range": "everyday",
+  "blurb": "600 g of six different nuts in separate cups.",
+  "body": "A dependable Diwali box for clients. Put the festival date on the order so we can plan the packing.",
+  "prices": [
+   [
+    25,
+    849
+   ],
+   [
+    50,
+    795
+   ],
+   [
+    100,
+    749
+   ],
+   [
+    500,
+    709
+   ],
+   [
+    1000,
+    679
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-six-nut-box"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "foil",
+   "paper band"
+  ],
+  "spec": {
+   "Weight": "600 g, 100 g of each",
+   "Contents": "Pistachios, peanuts, cashews, hazelnuts, almonds, walnuts",
+   "Box": "Rigid with six cups"
+  },
+  "tags": [
+   "dry fruit box",
+   "diwali",
+   "client gift"
+  ],
+  "active": true
+ },
+ {
+  "slug": "tealight-pack",
+  "name": "Pack of nine tealights",
+  "category": "candles",
+  "range": "everyday",
+  "blurb": "Nine small candles in metal cups with a printed band.",
+  "body": "Easy to add to a Diwali box. Always place them on something that will not burn.",
+  "prices": [
+   [
+    100,
+    89
+   ],
+   [
+    250,
+    79
+   ],
+   [
+    500,
+    72
+   ],
+   [
+    1000,
+    66
+   ],
+   [
+    2500,
+    61
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-tealight-pack"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band"
+  ],
+  "spec": {
+   "Contents": "9 candles in metal cups",
+   "Burns": "About 3 hours each",
+   "Scent": "Plain or vanilla"
+  },
+  "tags": [
+   "candle",
+   "diwali",
+   "tealight"
+  ],
+  "active": true
+ },
+ {
+  "slug": "incense-cones",
+  "name": "Incense cones and dish",
+  "category": "candles",
+  "range": "everyday",
+  "blurb": "Twenty cones with a leaf shaped metal dish.",
+  "body": "Cones make less ash than sticks. Not for shared offices with smoke alarms.",
+  "prices": [
+   [
+    50,
+    159
+   ],
+   [
+    100,
+    145
+   ],
+   [
+    250,
+    135
+   ],
+   [
+    500,
+    126
+   ],
+   [
+    1000,
+    119
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-incense-cones"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band"
+  ],
+  "spec": {
+   "Contents": "20 cones and a metal dish",
+   "Burns": "About 20 minutes each",
+   "Scent": "Sandal or jasmine"
+  },
+  "tags": [
+   "incense",
+   "fragrance",
+   "dhoop"
+  ],
+  "active": true
+ },
+ {
+  "slug": "fragrance-oil",
+  "name": "Fragrance oil",
+  "category": "candles",
+  "range": "everyday",
+  "blurb": "30 ml of home fragrance oil in amber glass.",
+  "body": "A few drops in a diffuser fill a room. It is for the room and not for skin.",
+  "prices": [
+   [
+    50,
+    175
+   ],
+   [
+    100,
+    159
+   ],
+   [
+    250,
+    148
+   ],
+   [
+    500,
+    139
+   ],
+   [
+    1000,
+    132
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-fragrance-oil"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Volume": "30 ml",
+   "Bottle": "Amber glass",
+   "Scent": "Lemongrass, lavender or sandal"
+  },
+  "tags": [
+   "fragrance oil",
+   "aroma",
+   "home"
+  ],
+  "active": true
+ },
+ {
+  "slug": "amber-jar-candle",
+  "name": "Amber jar candle",
+  "category": "candles",
+  "range": "everyday",
+  "blurb": "150 g scented candle in amber glass with a metal lid.",
+  "body": "The label is the whole design area so send artwork at full size. The lid keeps the scent in.",
+  "prices": [
+   [
+    50,
+    199
+   ],
+   [
+    100,
+    182
+   ],
+   [
+    250,
+    169
+   ],
+   [
+    500,
+    158
+   ],
+   [
+    1000,
+    149
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-amber-jar-candle"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Wax": "150 g soy blend",
+   "Burns": "About 25 hours",
+   "Jar": "Amber glass with metal lid"
+  },
+  "tags": [
+   "candle",
+   "scented candle",
+   "diwali"
+  ],
+  "active": true
+ },
+ {
+  "slug": "reed-diffuser",
+  "name": "Reed diffuser",
+  "category": "candles",
+  "range": "everyday",
+  "blurb": "100 ml glass diffuser with a wood collar and six reeds.",
+  "body": "No flame so it is fine for offices and rented homes. Turn the reeds once a week.",
+  "prices": [
+   [
+    25,
+    449
+   ],
+   [
+    50,
+    415
+   ],
+   [
+    100,
+    385
+   ],
+   [
+    500,
+    359
+   ],
+   [
+    1000,
+    339
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-reed-diffuser"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Volume": "100 ml",
+   "Lasts": "About 6 weeks",
+   "Bottle": "Glass with wood collar"
+  },
+  "tags": [
+   "diffuser",
+   "fragrance",
+   "home"
+  ],
+  "active": true
+ },
+ {
+  "slug": "ceramic-candle",
+  "name": "Ceramic cup candle",
+  "category": "candles",
+  "range": "everyday",
+  "blurb": "180 g candle with a wood wick in a glazed cup.",
+  "body": "The cup works as a pen stand when the wax is finished. Glaze shades vary from piece to piece.",
+  "prices": [
+   [
+    25,
+    489
+   ],
+   [
+    50,
+    449
+   ],
+   [
+    100,
+    419
+   ],
+   [
+    500,
+    389
+   ],
+   [
+    1000,
+    369
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-ceramic-candle"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Navy glaze",
+    "#232a38"
+   ],
+   [
+    "Honey glaze",
+    "#d9b57c"
+   ],
+   [
+    "Speckled",
+    "#c9cbd6"
+   ],
+   [
+    "Teal glaze",
+    "#40606a"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Wax": "180 g soy blend",
+   "Wick": "Wood",
+   "Cup": "Glazed ceramic"
+  },
+  "tags": [
+   "candle",
+   "ceramic",
+   "client gift"
+  ],
+  "active": true
+ },
+ {
+  "slug": "clay-pot-succulent",
+  "name": "Succulent in a clay pot",
+  "category": "plants",
+  "range": "everyday",
+  "blurb": "Small succulent in an 8 cm terracotta pot.",
+  "body": "Needs a window and very little water. Send it by hand within the city rather than by courier.",
+  "prices": [
+   [
+    50,
+    159
+   ],
+   [
+    100,
+    145
+   ],
+   [
+    250,
+    135
+   ],
+   [
+    500,
+    127
+   ],
+   [
+    1000,
+    119
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-clay-pot-succulent"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "paper band",
+   "uv print"
+  ],
+  "spec": {
+   "Height": "About 12 cm",
+   "Pot": "Terracotta, 8 cm",
+   "Water": "Once in 10 days"
+  },
+  "tags": [
+   "plant",
+   "succulent",
+   "desk"
+  ],
+  "active": true
+ },
+ {
+  "slug": "mint-pot-haworthia",
+  "name": "Haworthia in a colour pot",
+  "category": "plants",
+  "range": "everyday",
+  "blurb": "Striped haworthia in a light plastic pot.",
+  "body": "It copes with office light better than most succulents. The smooth pot takes a clear logo.",
+  "prices": [
+   [
+    50,
+    189
+   ],
+   [
+    100,
+    172
+   ],
+   [
+    250,
+    159
+   ],
+   [
+    500,
+    149
+   ],
+   [
+    1000,
+    142
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-mint-pot-haworthia"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Mint",
+    "#a9e2d3"
+   ],
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ],
+   [
+    "Yellow",
+    "#f2b21b"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Height": "About 14 cm",
+   "Pot": "Plastic, 9 cm",
+   "Water": "Once a week"
+  },
+  "tags": [
+   "plant",
+   "succulent",
+   "logo pot"
+  ],
+  "active": true
+ },
+ {
+  "slug": "jade-plant",
+  "name": "Jade plant",
+  "category": "plants",
+  "range": "everyday",
+  "blurb": "Jade plant in a matte 11 cm pot.",
+  "body": "Many people treat it as a good luck plant so it suits joining days and new offices.",
+  "prices": [
+   [
+    25,
+    285
+   ],
+   [
+    50,
+    262
+   ],
+   [
+    100,
+    245
+   ],
+   [
+    500,
+    229
+   ],
+   [
+    1000,
+    219
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-jade-plant"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Green",
+    "#2f5d46"
+   ],
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Height": "About 20 cm",
+   "Pot": "Matte plastic, 11 cm",
+   "Water": "Once a week"
+  },
+  "tags": [
+   "plant",
+   "jade",
+   "good luck"
+  ],
+  "active": true
+ },
+ {
+  "slug": "concrete-pot-aloe",
+  "name": "Aloe in a concrete pot",
+  "category": "plants",
+  "range": "everyday",
+  "blurb": "Aloe in a heavy 10 cm concrete pot.",
+  "body": "The weight keeps it steady on a busy desk. It also makes delivery cost more.",
+  "prices": [
+   [
+    25,
+    325
+   ],
+   [
+    50,
+    299
+   ],
+   [
+    100,
+    279
+   ],
+   [
+    500,
+    262
+   ],
+   [
+    1000,
+    249
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-concrete-pot-aloe"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Height": "About 22 cm",
+   "Pot": "Concrete, 10 cm",
+   "Water": "Once in 10 days"
+  },
+  "tags": [
+   "plant",
+   "aloe",
+   "concrete"
+  ],
+  "active": true
+ },
+ {
+  "slug": "snake-plant",
+  "name": "Snake plant",
+  "category": "plants",
+  "range": "everyday",
+  "blurb": "Snake plant in a white 12 cm pot.",
+  "body": "The hardest one here to kill. Keep it away from pets as the leaves upset their stomachs.",
+  "prices": [
+   [
+    25,
+    365
+   ],
+   [
+    50,
+    335
+   ],
+   [
+    100,
+    309
+   ],
+   [
+    500,
+    289
+   ],
+   [
+    1000,
+    275
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-snake-plant"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Height": "About 35 cm",
+   "Pot": "White, 12 cm",
+   "Water": "Once in 2 weeks"
+  },
+  "tags": [
+   "plant",
+   "snake plant",
+   "low light"
+  ],
+  "active": true
+ },
+ {
+  "slug": "hanging-money-plant",
+  "name": "Money plant on a hanging shelf",
+  "category": "plants",
+  "range": "everyday",
+  "blurb": "Money plant in a white pot with a rope hung shelf.",
+  "body": "For work from home teams with a hook to spare. The shelf can be engraved on the front edge.",
+  "prices": [
+   [
+    25,
+    549
+   ],
+   [
+    50,
+    505
+   ],
+   [
+    100,
+    469
+   ],
+   [
+    500,
+    439
+   ],
+   [
+    1000,
+    419
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-hanging-money-plant"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "laser engraving",
+   "paper band"
+  ],
+  "spec": {
+   "Plant": "About 25 cm across",
+   "Shelf": "Wood with cotton rope",
+   "Water": "Twice a week"
+  },
+  "tags": [
+   "money plant",
+   "hanging",
+   "home"
+  ],
+  "active": true
+ },
+ {
+  "slug": "slim-food-box",
+  "name": "Slim food box",
+  "category": "lunch",
+  "range": "everyday",
+  "blurb": "750 ml plastic box that slides into a laptop bag.",
+  "body": "The low cost pick for a large team. The lid is press fit so carry dry food in it.",
+  "prices": [
+   [
+    100,
+    109
+   ],
+   [
+    250,
+    97
+   ],
+   [
+    500,
+    88
+   ],
+   [
+    1000,
+    81
+   ],
+   [
+    2500,
+    75
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-slim-food-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Pink",
+    "#e2467f"
+   ],
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Capacity": "750 ml",
+   "Material": "Food grade plastic",
+   "Lid": "Press fit"
+  },
+  "tags": [
+   "lunch box",
+   "plastic",
+   "giveaway"
+  ],
+  "active": true
+ },
+ {
+  "slug": "clip-lunch-box",
+  "name": "Clip lid lunch box",
+  "category": "lunch",
+  "range": "everyday",
+  "blurb": "900 ml plastic box with a sealed clip lid.",
+  "body": "Light enough for the commute. Remove the lid before you microwave it.",
+  "prices": [
+   [
+    100,
+    139
+   ],
+   [
+    250,
+    125
+   ],
+   [
+    500,
+    115
+   ],
+   [
+    1000,
+    106
+   ],
+   [
+    2500,
+    99
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-clip-lunch-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Blue",
+    "#1d6fb8"
+   ],
+   [
+    "White",
+    "#f5f5f3"
+   ],
+   [
+    "Green",
+    "#2f5d46"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Capacity": "900 ml",
+   "Material": "Food grade plastic",
+   "Lid": "Silicone seal, one clip"
+  },
+  "tags": [
+   "lunch box",
+   "plastic",
+   "office"
+  ],
+  "active": true
+ },
+ {
+  "slug": "steel-lunch-box",
+  "name": "Steel lunch box",
+  "category": "lunch",
+  "range": "everyday",
+  "blurb": "650 ml stainless steel box with two side clips.",
+  "body": "Lasts for years and the logo is engraved so it stays. The lid is not sealed so keep curries out of it.",
+  "prices": [
+   [
+    50,
+    245
+   ],
+   [
+    100,
+    225
+   ],
+   [
+    250,
+    209
+   ],
+   [
+    500,
+    196
+   ],
+   [
+    1000,
+    185
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-steel-lunch-box"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Capacity": "650 ml",
+   "Material": "Stainless steel",
+   "Lid": "Two side clips"
+  },
+  "tags": [
+   "steel dabba",
+   "lunch box",
+   "tiffin"
+  ],
+  "active": true
+ },
+ {
+  "slug": "four-part-lunch-box",
+  "name": "Four part lunch box",
+  "category": "lunch",
+  "range": "everyday",
+  "blurb": "Steel tray with four sections and a sealed lid.",
+  "body": "Rice, dal and sabzi stay apart. The tray lifts out for washing.",
+  "prices": [
+   [
+    50,
+    375
+   ],
+   [
+    100,
+    345
+   ],
+   [
+    250,
+    319
+   ],
+   [
+    500,
+    299
+   ],
+   [
+    1000,
+    285
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-four-part-lunch-box"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Blue",
+    "#1d6fb8"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Green",
+    "#2f5d46"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Capacity": "1.1 litre",
+   "Material": "Steel tray in a plastic shell",
+   "Lid": "Four clips with seal"
+  },
+  "tags": [
+   "lunch box",
+   "compartments",
+   "steel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cooler-lunch-bag",
+  "name": "Insulated lunch bag",
+  "category": "lunch",
+  "range": "everyday",
+  "blurb": "Woven bag with a foil lining and a front pocket.",
+  "body": "Holds lunch for three or cold drinks for a site visit. Keeps food cool for about four hours.",
+  "prices": [
+   [
+    25,
+    469
+   ],
+   [
+    50,
+    429
+   ],
+   [
+    100,
+    399
+   ],
+   [
+    500,
+    369
+   ],
+   [
+    1000,
+    349
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-cooler-lunch-bag"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#d9cbb0"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ]
+  ],
+  "marks": [
+   "woven label",
+   "screen print"
+  ],
+  "spec": {
+   "Size": "About 34 x 22 x 26 cm",
+   "Lining": "Foil insulated",
+   "Carry": "Handles and shoulder strap"
+  },
+  "tags": [
+   "lunch bag",
+   "insulated",
+   "picnic"
+  ],
+  "active": true
+ },
+ {
+  "slug": "glass-lunch-set",
+  "name": "Set of three glass boxes",
+  "category": "lunch",
+  "range": "everyday",
+  "blurb": "Three glass boxes with sealed clip lids.",
+  "body": "Goes from fridge to microwave without the lid. The set weighs over 2 kg so plan the courier cost.",
+  "prices": [
+   [
+    25,
+    699
+   ],
+   [
+    50,
+    645
+   ],
+   [
+    100,
+    599
+   ],
+   [
+    500,
+    559
+   ],
+   [
+    1000,
+    535
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-glass-lunch-set"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Capacity": "3 boxes, 800 ml each",
+   "Material": "Heat safe glass",
+   "Lid": "Clip lids with seal"
+  },
+  "tags": [
+   "glass",
+   "meal prep",
+   "lunch box"
+  ],
+  "active": true
+ },
+ {
+  "slug": "mini-desk-calendar",
+  "name": "Small tent calendar",
+  "category": "calendars",
+  "range": "everyday",
+  "blurb": "12 x 8 cm wire bound calendar that stands on its own.",
+  "body": "Cheap to post in a flat envelope. Send dates and photos by mid November for the new year.",
+  "prices": [
+   [
+    100,
+    55
+   ],
+   [
+    250,
+    45
+   ],
+   [
+    500,
+    39
+   ],
+   [
+    1000,
+    34
+   ],
+   [
+    2500,
+    30
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-mini-desk-calendar"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "uv print",
+   "foil"
+  ],
+  "spec": {
+   "Size": "12 x 8 cm",
+   "Pages": "13, printed both sides",
+   "Binding": "Wire"
+  },
+  "tags": [
+   "calendar",
+   "desk",
+   "new year"
+  ],
+  "active": true
+ },
+ {
+  "slug": "desk-calendar",
+  "name": "Desk calendar",
+  "category": "calendars",
+  "range": "everyday",
+  "blurb": "A5 month pages on a stiff kraft board stand.",
+  "body": "The boxes are large enough to write in. Put your logo on the board so it shows all year.",
+  "prices": [
+   [
+    100,
+    95
+   ],
+   [
+    250,
+    79
+   ],
+   [
+    500,
+    68
+   ],
+   [
+    1000,
+    59
+   ],
+   [
+    2500,
+    54
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-desk-calendar"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "uv print",
+   "foil"
+  ],
+  "spec": {
+   "Size": "21 x 15 cm",
+   "Pages": "13, printed both sides",
+   "Stand": "Kraft board"
+  },
+  "tags": [
+   "calendar",
+   "desk",
+   "new year"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wall-calendar",
+  "name": "Wall calendar",
+  "category": "calendars",
+  "range": "everyday",
+  "blurb": "A3 month sheets on 170 GSM matte paper.",
+  "body": "Good for shop floors and clinics. Price is for one design across the full order.",
+  "prices": [
+   [
+    100,
+    79
+   ],
+   [
+    250,
+    62
+   ],
+   [
+    500,
+    52
+   ],
+   [
+    1000,
+    44
+   ],
+   [
+    2500,
+    39
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-wall-calendar"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "uv print",
+   "foil"
+  ],
+  "spec": {
+   "Size": "A3",
+   "Pages": "12, one side",
+   "Paper": "170 GSM matte"
+  },
+  "tags": [
+   "calendar",
+   "wall",
+   "new year"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wood-clip-calendar",
+  "name": "Calendar on a wood board",
+  "category": "calendars",
+  "range": "everyday",
+  "blurb": "Month cards held on a pine board by two metal rings.",
+  "body": "The board can be used again with new cards next year. We engrave the logo on the wood.",
+  "prices": [
+   [
+    50,
+    265
+   ],
+   [
+    100,
+    239
+   ],
+   [
+    250,
+    219
+   ],
+   [
+    500,
+    204
+   ],
+   [
+    1000,
+    195
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-wood-clip-calendar"
+  ],
+  "model": "",
+  "colours": [],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Size": "18 x 21 cm",
+   "Board": "Pine",
+   "Pages": "12 loose cards"
+  },
+  "tags": [
+   "calendar",
+   "wood",
+   "desk"
+  ],
+  "active": true
+ },
+ {
+  "slug": "spiral-planner",
+  "name": "Spiral monthly planner",
+  "category": "calendars",
+  "range": "everyday",
+  "blurb": "B5 planner with month grids that opens flat.",
+  "body": "Undated so spare copies do not go to waste. Good for sales teams and trainers.",
+  "prices": [
+   [
+    50,
+    165
+   ],
+   [
+    100,
+    149
+   ],
+   [
+    250,
+    138
+   ],
+   [
+    500,
+    128
+   ],
+   [
+    1000,
+    119
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-spiral-planner"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Aqua",
+    "#9fd6dc"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ],
+   [
+    "Pink",
+    "#e2467f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "foil"
+  ],
+  "spec": {
+   "Size": "B5",
+   "Pages": "120",
+   "Binding": "Wire, opens flat"
+  },
+  "tags": [
+   "planner",
+   "monthly",
+   "desk"
+  ],
+  "active": true
+ },
+ {
+  "slug": "hardbound-planner",
+  "name": "Hardbound monthly planner",
+  "category": "calendars",
+  "range": "everyday",
+  "blurb": "A5 hardbound planner with a month on each spread.",
+  "body": "Foil on the cloth cover looks better than ink. Pens in the picture are not included.",
+  "prices": [
+   [
+    50,
+    245
+   ],
+   [
+    100,
+    222
+   ],
+   [
+    250,
+    205
+   ],
+   [
+    500,
+    192
+   ],
+   [
+    1000,
+    182
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-hardbound-planner"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Teal",
+    "#1f6076"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Maroon",
+    "#6b1f2a"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "deboss"
+  ],
+  "spec": {
+   "Size": "A5",
+   "Pages": "160, 100 GSM",
+   "Cover": "Hard, cloth finish"
+  },
+  "tags": [
+   "planner",
+   "diary",
+   "monthly"
+  ],
+  "active": true
+ },
+ {
+  "slug": "tassel-bag-tag",
+  "name": "Bag tag with tassel",
+  "category": "travel",
+  "range": "everyday",
+  "blurb": "Faux leather tag with a woven panel and a tassel.",
+  "body": "Easy to spot on the belt. Name cards slide in from the side.",
+  "prices": [
+   [
+    50,
+    129
+   ],
+   [
+    100,
+    115
+   ],
+   [
+    250,
+    104
+   ],
+   [
+    500,
+    95
+   ],
+   [
+    1000,
+    88
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-tassel-bag-tag"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Tan",
+    "#a9633a"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "11 x 7 cm",
+   "Material": "Faux leather with woven panel",
+   "Strap": "Loop with tassel"
+  },
+  "tags": [
+   "luggage tag",
+   "bag tag",
+   "travel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "zip-pouch",
+  "name": "Zip pouch",
+  "category": "travel",
+  "range": "everyday",
+  "blurb": "Nylon pouch with a metal zip and brown tabs.",
+  "body": "Useful for cables, medicines or makeup. It wipes clean and folds flat for posting.",
+  "prices": [
+   [
+    50,
+    139
+   ],
+   [
+    100,
+    124
+   ],
+   [
+    250,
+    114
+   ],
+   [
+    500,
+    105
+   ],
+   [
+    1000,
+    98
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-zip-pouch"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Olive",
+    "#4b4a3f"
+   ],
+   [
+    "Orange",
+    "#c9752c"
+   ],
+   [
+    "Pink",
+    "#e2467f"
+   ],
+   [
+    "Teal",
+    "#17806f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "woven label"
+  ],
+  "spec": {
+   "Size": "22 x 14 x 8 cm",
+   "Material": "Nylon",
+   "Closure": "Metal zip"
+  },
+  "tags": [
+   "pouch",
+   "cable pouch",
+   "travel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "hanging-wash-bag",
+  "name": "Hanging wash bag",
+  "category": "travel",
+  "range": "everyday",
+  "blurb": "Fold out bag with mesh pockets and a hook.",
+  "body": "Hangs on any hotel door. The outside flap is the only flat place for a logo. Bottles are not included.",
+  "prices": [
+   [
+    50,
+    219
+   ],
+   [
+    100,
+    199
+   ],
+   [
+    250,
+    185
+   ],
+   [
+    500,
+    172
+   ],
+   [
+    1000,
+    162
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-hanging-wash-bag"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ],
+   [
+    "Grey",
+    "#8d9095"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "woven label"
+  ],
+  "spec": {
+   "Size": "24 x 20 cm folded",
+   "Material": "Polyester with mesh pockets",
+   "Hook": "Swivel"
+  },
+  "tags": [
+   "toiletry bag",
+   "wash bag",
+   "travel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "passport-wallet",
+  "name": "Passport wallet",
+  "category": "travel",
+  "range": "everyday",
+  "blurb": "Holds a passport, cards and boarding passes.",
+  "body": "A press mark on the front cover ages well. Real leather costs more so ask for a separate price.",
+  "prices": [
+   [
+    50,
+    289
+   ],
+   [
+    100,
+    262
+   ],
+   [
+    250,
+    245
+   ],
+   [
+    500,
+    229
+   ],
+   [
+    1000,
+    219
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-passport-wallet"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Tan",
+    "#a9633a"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Size": "14 x 11 cm closed",
+   "Material": "Faux leather",
+   "Holds": "Passport, 6 cards and notes"
+  },
+  "tags": [
+   "passport holder",
+   "wallet",
+   "travel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "canvas-duffel",
+  "name": "Weekend bag",
+  "category": "travel",
+  "range": "everyday",
+  "blurb": "35 litre canvas bag that fits cabin limits when not overfilled.",
+  "body": "Good for offsites of two or three nights. Canvas soaks up rain so keep it covered in the monsoon.",
+  "prices": [
+   [
+    25,
+    849
+   ],
+   [
+    50,
+    785
+   ],
+   [
+    100,
+    729
+   ],
+   [
+    500,
+    679
+   ],
+   [
+    1000,
+    649
+   ]
+  ],
+  "days": 14,
+  "images": [
+   "p-canvas-duffel"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Tan",
+    "#a9633a"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ],
+   [
+    "Green",
+    "#2f5d46"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label"
+  ],
+  "spec": {
+   "Capacity": "35 litres",
+   "Material": "Cotton canvas",
+   "Carry": "Handles and shoulder strap"
+  },
+  "tags": [
+   "duffel bag",
+   "weekend",
+   "offsite"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cabin-trolley",
+  "name": "Cabin trolley",
+  "category": "travel",
+  "range": "everyday",
+  "blurb": "Hard 55 cm trolley with four wheels and two latches.",
+  "body": "For long service gifts and top sales awards. Check your airline as cabin rules differ.",
+  "prices": [
+   [
+    10,
+    3490
+   ],
+   [
+    50,
+    3190
+   ],
+   [
+    100,
+    2990
+   ],
+   [
+    500,
+    2790
+   ],
+   [
+    1000,
+    2650
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-cabin-trolley"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8d9095"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Navy",
+    "#1f2b4d"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "55 cm, about 36 litres",
+   "Shell": "Hard",
+   "Closure": "Two latches with locks"
+  },
+  "tags": [
+   "trolley",
+   "suitcase",
+   "luggage"
+  ],
+  "active": true
+ },
+ {
+  "slug": "medal",
+  "name": "Medal",
+  "category": "awards",
+  "range": "everyday",
+  "blurb": "5 cm metal medal with a ribbon.",
+  "body": "For sports days and hackathons. A printed centre sticker is cheapest and engraving lasts longer.",
+  "prices": [
+   [
+    100,
+    85
+   ],
+   [
+    250,
+    72
+   ],
+   [
+    500,
+    64
+   ],
+   [
+    1000,
+    58
+   ],
+   [
+    2500,
+    54
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-medal"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Gold",
+    "#d8b550"
+   ],
+   [
+    "Silver",
+    "#c5c6c8"
+   ],
+   [
+    "Bronze",
+    "#8d5a44"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "5 cm",
+   "Material": "Zinc alloy",
+   "Ribbon": "Included, one colour"
+  },
+  "tags": [
+   "medal",
+   "sports day",
+   "event"
+  ],
+  "active": true
+ },
+ {
+  "slug": "small-cup-trophy",
+  "name": "Small metal cup",
+  "category": "awards",
+  "range": "everyday",
+  "blurb": "14 cm gold finish cup with an engraved plate.",
+  "body": "Made for prizes in numbers. One line of text fits on the plate.",
+  "prices": [
+   [
+    25,
+    189
+   ],
+   [
+    50,
+    172
+   ],
+   [
+    100,
+    159
+   ],
+   [
+    500,
+    146
+   ],
+   [
+    1000,
+    138
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-small-cup-trophy"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Gold",
+    "#d8b550"
+   ],
+   [
+    "Silver",
+    "#c5c6c8"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Height": "About 14 cm",
+   "Material": "Metal cup on a plastic base",
+   "Plate": "One, engraved"
+  },
+  "tags": [
+   "trophy",
+   "cup",
+   "sports"
+  ],
+  "active": true
+ },
+ {
+  "slug": "certificate-frame",
+  "name": "Framed certificate",
+  "category": "awards",
+  "range": "everyday",
+  "blurb": "A4 certificate printed and framed with a white border.",
+  "body": "Names are printed from your list so check the spellings twice. It hangs or stands.",
+  "prices": [
+   [
+    25,
+    345
+   ],
+   [
+    50,
+    315
+   ],
+   [
+    100,
+    289
+   ],
+   [
+    500,
+    268
+   ],
+   [
+    1000,
+    255
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-certificate-frame"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Copper",
+    "#b9805f"
+   ],
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Natural",
+    "#d9cbb0"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "uv print"
+  ],
+  "spec": {
+   "Size": "A3 frame, A4 window",
+   "Material": "Wood finish with acrylic front",
+   "Includes": "Printed certificate"
+  },
+  "tags": [
+   "certificate",
+   "frame",
+   "appreciation"
+  ],
+  "active": true
+ },
+ {
+  "slug": "star-trophy",
+  "name": "Star trophy",
+  "category": "awards",
+  "range": "everyday",
+  "blurb": "20 cm metal star figure on a black base.",
+  "body": "A good size for monthly and quarterly awards. The base takes a name, title and date.",
+  "prices": [
+   [
+    25,
+    449
+   ],
+   [
+    50,
+    412
+   ],
+   [
+    100,
+    379
+   ],
+   [
+    500,
+    349
+   ],
+   [
+    1000,
+    332
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-star-trophy"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Gold",
+    "#d8b550"
+   ],
+   [
+    "Silver",
+    "#c5c6c8"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Height": "About 20 cm",
+   "Material": "Metal figure on a black base",
+   "Plate": "One, engraved"
+  },
+  "tags": [
+   "trophy",
+   "star",
+   "quarterly award"
+  ],
+  "active": true
+ },
+ {
+  "slug": "black-plaque",
+  "name": "Engraved plaque",
+  "category": "awards",
+  "range": "everyday",
+  "blurb": "20 x 25 cm black plaque with white engraved text.",
+  "body": "For partners, retirements and speakers. Short text in a larger size reads better across a room.",
+  "prices": [
+   [
+    10,
+    690
+   ],
+   [
+    50,
+    599
+   ],
+   [
+    100,
+    549
+   ],
+   [
+    500,
+    499
+   ],
+   [
+    1000,
+    475
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-black-plaque"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f21"
+   ],
+   [
+    "Maroon",
+    "#6b1f2a"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Size": "20 x 25 cm",
+   "Material": "Lacquered wood finish",
+   "Text": "Up to 6 lines"
+  },
+  "tags": [
+   "plaque",
+   "appreciation",
+   "partner"
+  ],
+  "active": true
+ },
+ {
+  "slug": "classic-cup-trophy",
+  "name": "Gold cup on a base",
+  "category": "awards",
+  "range": "everyday",
+  "blurb": "25 cm two handled cup on a black base.",
+  "body": "The one for annual day. Order a spare plate if the cup passes from winner to winner.",
+  "prices": [
+   [
+    10,
+    849
+   ],
+   [
+    50,
+    749
+   ],
+   [
+    100,
+    689
+   ],
+   [
+    500,
+    635
+   ],
+   [
+    1000,
+    599
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-classic-cup-trophy"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Gold",
+    "#d8b550"
+   ],
+   [
+    "Silver",
+    "#c5c6c8"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Height": "About 25 cm",
+   "Material": "Metal cup on a round base",
+   "Plate": "One, engraved"
+  },
+  "tags": [
+   "trophy",
+   "cup",
+   "annual award"
+  ],
+  "active": true
+ }
+]

@@ -1,0 +1,24 @@
+'use client';
+import { useState, useTransition } from 'react';
+import type { Brief } from '@/lib/store/types';
+import { briefStatusAction, deleteBriefAction } from './actions';
+import { when } from './time';
+import { button } from './look';
+import { Button, Dialog, Empty, first, useSay } from './ui';
+
+const NAMES: Record<Brief['status'], string> = { new: 'New', answered: 'Answered', closed: 'Closed' };
+export function Briefs({ list, start }: { list: Brief[]; start: string }) {
+  const say = useSay(), [only, setOnly] = useState<Brief['status'] | ''>(''), [open, setOpen] = useState(start), [gone, setGone] = useState<Brief | null>(null), [busy, go] = useTransition(), shown = list.filter(b => !only || b.status === only);
+  const mark = (b: Brief, s: Brief['status']) => go(async () => { const r = await briefStatusAction(b.id, s); if (r.ok) say(`The brief from ${b.company} is marked as ${s}.`); else say(first(r.problems), true); });
+  const reply = (b: Brief) => `mailto:${encodeURIComponent(b.email).replace('%40', '@')}?subject=${encodeURIComponent('Your gift brief')}&body=${encodeURIComponent(`Hello ${b.name.split(' ')[0]},\n\n\n\nYou wrote on ${when(b.at)}:\n${[b.note, b.summary].filter(Boolean).join('\n\n').slice(0, 1200)}`)}`;
+  if (!list.length) return <Empty title="No briefs yet"><p>When someone fills in the form on the website it is kept here, also if the email copy fails. To get a copy by email or in another tool, set the values described in data/README.md.</p></Empty>;
+  return (
+    <><div role="group" aria-label="Show" className="mb-4 flex flex-wrap gap-1">{([['', 'All'], ['new', 'New'], ['answered', 'Answered'], ['closed', 'Closed']] as const).map(([k, n]) => <button key={k} type="button" aria-pressed={only === k} onClick={() => setOnly(k)} className="min-h-9 rounded-md border border-transparent px-3 hover:bg-mist aria-pressed:border-ink aria-pressed:bg-paper max-md:min-h-11">{n} <span className="text-soft tabular-nums">{list.filter(b => !k || b.status === k).length}</span></button>)}</div>
+      {!shown.length ? <Empty title="Nothing here"><p>No brief has this mark at the moment. Choose All to see the others.</p></Empty> : <ul className="border-t border-ink">{shown.map(b => { const on = open === b.id; return (
+        <li key={b.id} className={`border-b border-line ${on ? 'bg-paper' : ''}`}><button type="button" aria-expanded={on} onClick={() => setOpen(on ? '' : b.id)} className="grid w-full items-baseline gap-x-6 px-2 py-3 text-left hover:bg-mist md:grid-cols-[92px_minmax(0,1fr)_minmax(0,1.6fr)_160px]"><span><span className={`rounded-sm px-1.5 py-0.5 text-[.8125rem] ${b.status === 'new' ? 'bg-marigold font-medium' : 'bg-mist'}`}>{NAMES[b.status]}</span></span><span className="font-medium">{b.company}<span className="block text-[.875rem] font-normal text-soft">{b.name}</span></span><span className="line-clamp-2 text-soft">{b.note || b.summary || 'No message.'}</span><time dateTime={b.at} className="text-[.875rem] text-soft tabular-nums md:text-right">{when(b.at)}</time></button>
+          {on && <div className="grid gap-6 px-2 pt-2 pb-6 md:grid-cols-[minmax(0,1fr)_280px] md:pl-[124px]"><div className="grid content-start gap-4">{b.note && <div><h3 className="mb-1 text-[.9375rem]">Message</h3><p className="max-w-[70ch] break-words whitespace-pre-wrap">{b.note}</p></div>}{b.summary && <div><h3 className="mb-1 text-[.9375rem]">What they put together</h3><p className="max-w-[70ch] break-words whitespace-pre-wrap">{b.summary}</p></div>}{!b.note && !b.summary && <p className="text-soft">They left no message.</p>}</div>
+            <div className="grid content-start gap-3"><p className="break-words"><a className="link" href={`mailto:${encodeURIComponent(b.email).replace('%40', '@')}`}>{b.email}</a>{b.phone && <><br /><a className="link" href={`tel:${b.phone.replace(/[^+\d]/g, '')}`}>{b.phone}</a></>}</p>{b.copy === 'failed' && <p className="text-[.875rem] text-clay">The copy by email or webhook did not go out. This page is the only record.</p>}
+              <a href={reply(b)} className={button('solid')}>Reply by email</a><div className="flex flex-wrap gap-2">{(['new', 'answered', 'closed'] as const).filter(s => s !== b.status).map(s => <Button key={s} small disabled={busy} onClick={() => mark(b, s)}>Mark as {s}</Button>)}<Button small kind="quiet" onClick={() => setGone(b)}>Delete</Button></div></div></div>}</li>); })}</ul>}
+      {gone && <Dialog title={`Delete the brief from ${gone.company}?`} close={() => setGone(null)}><p>The message and the contact details are removed for good. Do this when someone asks you to forget them.</p><div className="mt-5 flex gap-2"><Button kind="danger" disabled={busy} onClick={() => go(async () => { const r = await deleteBriefAction(gone.id); if (r.ok) { say('The brief is deleted.'); setGone(null); } else say(first(r.problems), true); })}>Delete</Button><Button onClick={() => setGone(null)}>Cancel</Button></div></Dialog>}</>
+  );
+}

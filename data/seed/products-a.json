@@ -1,0 +1,4458 @@
+[
+ {
+  "slug": "kraft-wire-notebook",
+  "name": "Kraft wire-bound notebook",
+  "category": "notebooks",
+  "range": "everyday",
+  "blurb": "A5 with 100 plain pages and a brown board cover.",
+  "body": "It opens flat, so it suits training days and event kits. The board cover marks with rough use and is best for a few months.",
+  "prices": [
+   [
+    100,
+    48
+   ],
+   [
+    250,
+    43
+   ],
+   [
+    500,
+    40
+   ],
+   [
+    1000,
+    36
+   ],
+   [
+    2500,
+    34
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-kraft-wire-notebook"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Kraft",
+    "#c9a97c"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print",
+   "paper band"
+  ],
+  "spec": {
+   "Size": "A5",
+   "Pages": "100, plain",
+   "Cover": "Kraft board"
+  },
+  "tags": [
+   "notebook",
+   "kraft",
+   "training"
+  ],
+  "active": true
+ },
+ {
+  "slug": "pocket-ruled-notebook",
+  "name": "Pocket ruled notebook",
+  "category": "notebooks",
+  "range": "everyday",
+  "blurb": "A6 with 160 ruled pages and a hard black cover.",
+  "body": "Small enough for a shirt pocket or a site visit. The cover is narrow, so keep the logo simple.",
+  "prices": [
+   [
+    100,
+    89
+   ],
+   [
+    250,
+    80
+   ],
+   [
+    500,
+    74
+   ],
+   [
+    1000,
+    68
+   ],
+   [
+    2500,
+    62
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-pocket-ruled-notebook"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "foil",
+   "deboss",
+   "screen print"
+  ],
+  "spec": {
+   "Size": "A6",
+   "Pages": "160, ruled",
+   "Cover": "Hard board with PU"
+  },
+  "tags": [
+   "notebook",
+   "pocket",
+   "ruled"
+  ],
+  "active": true
+ },
+ {
+  "slug": "elastic-band-notebook",
+  "name": "A5 notebook with elastic band",
+  "category": "notebooks",
+  "range": "everyday",
+  "blurb": "A5 with 192 ruled pages, an elastic band and a ribbon.",
+  "body": "The usual choice for joining kits. Ask for the sample in your exact colour because blues differ between batches.",
+  "prices": [
+   [
+    50,
+    132
+   ],
+   [
+    100,
+    124
+   ],
+   [
+    250,
+    115
+   ],
+   [
+    500,
+    107
+   ],
+   [
+    1000,
+    100
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-elastic-band-notebook"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Blue",
+    "#1f5fbf"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Red",
+    "#b3262b"
+   ],
+   [
+    "Grey",
+    "#8d9196"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "foil",
+   "deboss"
+  ],
+  "spec": {
+   "Size": "A5",
+   "Pages": "192, ruled",
+   "Cover": "Soft-touch PU"
+  },
+  "tags": [
+   "notebook",
+   "diary",
+   "joining kit"
+  ],
+  "active": true
+ },
+ {
+  "slug": "textured-pu-diary",
+  "name": "Textured PU diary",
+  "category": "notebooks",
+  "range": "everyday",
+  "blurb": "A5 hard cover with a leather-like grain and 200 ruled pages.",
+  "body": "Deboss sits well in this grain and does not wear off. Very thin lines in a logo can get lost in the texture.",
+  "prices": [
+   [
+    50,
+    185
+   ],
+   [
+    100,
+    174
+   ],
+   [
+    250,
+    161
+   ],
+   [
+    500,
+    150
+   ],
+   [
+    1000,
+    141
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-textured-pu-diary"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Navy",
+    "#22314f"
+   ],
+   [
+    "Orange",
+    "#e0602a"
+   ],
+   [
+    "Slate",
+    "#4f6272"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Size": "A5",
+   "Pages": "200, ruled",
+   "Cover": "Grained PU over board"
+  },
+  "tags": [
+   "diary",
+   "new year",
+   "office"
+  ],
+  "active": true
+ },
+ {
+  "slug": "brown-hardbound-diary",
+  "name": "Brown hardbound diary",
+  "category": "notebooks",
+  "range": "everyday",
+  "blurb": "A5 with 240 ruled pages, a stiff brown cover and a black band.",
+  "body": "Thick enough to last a full year of meetings. It is PU and not leather, and we say so on the band.",
+  "prices": [
+   [
+    50,
+    245
+   ],
+   [
+    100,
+    230
+   ],
+   [
+    250,
+    213
+   ],
+   [
+    500,
+    198
+   ],
+   [
+    1000,
+    186
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-brown-hardbound-diary"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Brown",
+    "#6b3a22"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Size": "A5",
+   "Pages": "240, ruled",
+   "Cover": "Smooth PU over board",
+   "Closure": "Elastic band and ribbon"
+  },
+  "tags": [
+   "diary",
+   "clients",
+   "managers"
+  ],
+  "active": true
+ },
+ {
+  "slug": "pen-loop-planner",
+  "name": "Planner with pen loop",
+  "category": "notebooks",
+  "range": "everyday",
+  "blurb": "B6 with 256 pages and a loop that closes the cover with a pen.",
+  "body": "Good for people who carry one book everywhere. The loop fits pens up to 11 mm, so check the pen if you are pairing them.",
+  "prices": [
+   [
+    25,
+    340
+   ],
+   [
+    50,
+    323
+   ],
+   [
+    100,
+    309
+   ],
+   [
+    500,
+    286
+   ],
+   [
+    1000,
+    272
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-pen-loop-planner"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Mustard",
+    "#d39a1c"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Brown",
+    "#6b3a22"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Size": "B6",
+   "Pages": "256, ruled",
+   "Cover": "Soft PU with pen loop"
+  },
+  "tags": [
+   "planner",
+   "diary",
+   "pen loop"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-pencil",
+  "name": "Wooden pencil",
+  "category": "pens",
+  "range": "everyday",
+  "blurb": "HB pencil, 175 mm long, printed along one side.",
+  "body": "The lowest price for a name on a desk. They come unsharpened unless you ask for sharpened ones.",
+  "prices": [
+   [
+    100,
+    9.0
+   ],
+   [
+    250,
+    8.0
+   ],
+   [
+    500,
+    7.5
+   ],
+   [
+    1000,
+    7.0
+   ],
+   [
+    2500,
+    6.5
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-wooden-pencil"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Natural",
+    "#d8c7a3"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "foil"
+  ],
+  "spec": {
+   "Lead": "HB",
+   "Length": "175 mm",
+   "Body": "Wood, painted"
+  },
+  "tags": [
+   "pencil",
+   "events",
+   "low cost"
+  ],
+  "active": true
+ },
+ {
+  "slug": "soft-touch-click-pen",
+  "name": "Soft-touch click pen",
+  "category": "pens",
+  "range": "everyday",
+  "blurb": "Matt plastic click pen with blue ink.",
+  "body": "Made for large counts such as conferences and front desks. The print area is about 50 by 6 mm, so use a short logo.",
+  "prices": [
+   [
+    100,
+    14.0
+   ],
+   [
+    250,
+    12.5
+   ],
+   [
+    500,
+    11.5
+   ],
+   [
+    1000,
+    10.5
+   ],
+   [
+    2500,
+    10.0
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-soft-touch-click-pen"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Blue",
+    "#1f5fbf"
+   ],
+   [
+    "Red",
+    "#b3262b"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Ink": "Blue, 0.7 mm",
+   "Body": "ABS plastic, matt"
+  },
+  "tags": [
+   "pen",
+   "events",
+   "giveaway"
+  ],
+  "active": true
+ },
+ {
+  "slug": "aluminium-click-pen",
+  "name": "Aluminium click pen",
+  "category": "pens",
+  "range": "everyday",
+  "blurb": "Metal click pen that takes a silver laser engraving.",
+  "body": "The engraving cuts through the colour and will not rub off. A sensible step up from plastic for very little money.",
+  "prices": [
+   [
+    100,
+    26
+   ],
+   [
+    250,
+    23
+   ],
+   [
+    500,
+    22
+   ],
+   [
+    1000,
+    20.0
+   ],
+   [
+    2500,
+    18.0
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-aluminium-click-pen"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Purple",
+    "#4b2a86"
+   ],
+   [
+    "Pink",
+    "#c0359a"
+   ],
+   [
+    "Blue",
+    "#1f5fbf"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Silver",
+    "#c3c7cb"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Ink": "Blue, 0.7 mm",
+   "Body": "Anodised aluminium"
+  },
+  "tags": [
+   "pen",
+   "metal",
+   "engraved"
+  ],
+  "active": true
+ },
+ {
+  "slug": "stylus-pen",
+  "name": "Stylus ball pen",
+  "category": "pens",
+  "range": "everyday",
+  "blurb": "Twist pen with a rubber touch tip on the other end.",
+  "body": "Handy for signing on phones and tablets. The rubber tip wears with daily use on rough screen guards.",
+  "prices": [
+   [
+    100,
+    34
+   ],
+   [
+    250,
+    31
+   ],
+   [
+    500,
+    28
+   ],
+   [
+    1000,
+    26
+   ],
+   [
+    2500,
+    24
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-stylus-pen"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Silver",
+    "#c3c7cb"
+   ],
+   [
+    "Blue",
+    "#1f5fbf"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Ink": "Black, 0.7 mm",
+   "Body": "Aluminium",
+   "Tip": "Rubber stylus on the end"
+  },
+  "tags": [
+   "pen",
+   "stylus",
+   "tablet"
+  ],
+  "active": true
+ },
+ {
+  "slug": "white-metal-ball-pen",
+  "name": "White metal ball pen",
+  "category": "pens",
+  "range": "everyday",
+  "blurb": "Lacquered brass pen that weighs about 22 g.",
+  "body": "The weight is what people notice. Add a sleeve or box if it is going to clients.",
+  "prices": [
+   [
+    50,
+    78
+   ],
+   [
+    100,
+    73
+   ],
+   [
+    250,
+    68
+   ],
+   [
+    500,
+    63
+   ],
+   [
+    1000,
+    59
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-white-metal-ball-pen"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Ink": "Blue, 0.7 mm",
+   "Body": "Lacquered brass",
+   "Weight": "About 22 g"
+  },
+  "tags": [
+   "pen",
+   "metal",
+   "clients"
+  ],
+  "active": true
+ },
+ {
+  "slug": "brass-fountain-pen",
+  "name": "Brass fountain pen",
+  "category": "pens",
+  "range": "everyday",
+  "blurb": "Solid brass body with a steel medium nib.",
+  "body": "Bare brass darkens with handling and can be polished back. Give it to people who like to write and include ink cartridges.",
+  "prices": [
+   [
+    25,
+    340
+   ],
+   [
+    50,
+    323
+   ],
+   [
+    100,
+    309
+   ],
+   [
+    500,
+    286
+   ],
+   [
+    1000,
+    272
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-brass-fountain-pen"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Gold",
+    "#c9a24b"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Nib": "Steel, medium",
+   "Body": "Brass",
+   "Filling": "Cartridge or converter"
+  },
+  "tags": [
+   "fountain pen",
+   "brass",
+   "managers"
+  ],
+  "active": true
+ },
+ {
+  "slug": "white-ceramic-mug",
+  "name": "White ceramic mug",
+  "category": "mugs",
+  "range": "everyday",
+  "blurb": "350 ml ceramic mug that takes a full-colour print all round.",
+  "body": "Sublimation costs the same for one colour or many, so photographs work too. Safe in a microwave.",
+  "prices": [
+   [
+    100,
+    79
+   ],
+   [
+    250,
+    71
+   ],
+   [
+    500,
+    66
+   ],
+   [
+    1000,
+    60
+   ],
+   [
+    2500,
+    55
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-white-ceramic-mug"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Cream",
+    "#efe8d8"
+   ]
+  ],
+  "marks": [
+   "sublimation",
+   "screen print"
+  ],
+  "spec": {
+   "Capacity": "350 ml",
+   "Material": "Glazed ceramic",
+   "Print area": "200 by 80 mm"
+  },
+  "tags": [
+   "mug",
+   "coffee",
+   "full colour"
+  ],
+  "active": true
+ },
+ {
+  "slug": "round-white-mug",
+  "name": "Rounded white mug",
+  "category": "mugs",
+  "range": "everyday",
+  "blurb": "320 ml mug with a curved body and a smooth glaze.",
+  "body": "It looks good plain with a small logo. A wraparound print does not sit well on the curve.",
+  "prices": [
+   [
+    50,
+    115
+   ],
+   [
+    100,
+    108
+   ],
+   [
+    250,
+    100
+   ],
+   [
+    500,
+    93
+   ],
+   [
+    1000,
+    87
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-round-white-mug"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Cream",
+    "#efe8d8"
+   ]
+  ],
+  "marks": [
+   "screen print"
+  ],
+  "spec": {
+   "Capacity": "320 ml",
+   "Material": "Glazed ceramic"
+  },
+  "tags": [
+   "mug",
+   "tea",
+   "office"
+  ],
+  "active": true
+ },
+ {
+  "slug": "black-glazed-mug",
+  "name": "Black glazed mug",
+  "category": "mugs",
+  "range": "everyday",
+  "blurb": "330 ml gloss black mug with a white or engraved logo.",
+  "body": "Engraving shows as a pale mark and stays through washing. Print in white or gold because dark inks disappear.",
+  "prices": [
+   [
+    50,
+    129
+   ],
+   [
+    100,
+    121
+   ],
+   [
+    250,
+    112
+   ],
+   [
+    500,
+    104
+   ],
+   [
+    1000,
+    98
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-black-glazed-mug"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Capacity": "330 ml",
+   "Material": "Glazed ceramic"
+  },
+  "tags": [
+   "mug",
+   "black",
+   "engraved"
+  ],
+  "active": true
+ },
+ {
+  "slug": "ribbed-mug",
+  "name": "Ribbed mug",
+  "category": "mugs",
+  "range": "everyday",
+  "blurb": "360 ml stoneware mug with fine ribs you can feel.",
+  "body": "The logo goes on the base or on a tag because the ribs break up print. Good for gifts that should not look like adverts.",
+  "prices": [
+   [
+    50,
+    165
+   ],
+   [
+    100,
+    155
+   ],
+   [
+    250,
+    144
+   ],
+   [
+    500,
+    134
+   ],
+   [
+    1000,
+    125
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-ribbed-mug"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Sage",
+    "#a9b18c"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Grey",
+    "#8d9196"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "woven label"
+  ],
+  "spec": {
+   "Capacity": "360 ml",
+   "Material": "Glazed stoneware"
+  },
+  "tags": [
+   "mug",
+   "stoneware",
+   "gift"
+  ],
+  "active": true
+ },
+ {
+  "slug": "enamel-mug",
+  "name": "Enamel mug",
+  "category": "mugs",
+  "range": "everyday",
+  "blurb": "350 ml enamelled steel mug that will not break.",
+  "body": "Good for offsites and outdoor teams. Keep it out of the microwave, and expect a chip if it falls on stone.",
+  "prices": [
+   [
+    50,
+    189
+   ],
+   [
+    100,
+    178
+   ],
+   [
+    250,
+    164
+   ],
+   [
+    500,
+    153
+   ],
+   [
+    1000,
+    144
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-enamel-mug"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "sublimation"
+  ],
+  "spec": {
+   "Capacity": "350 ml",
+   "Material": "Enamelled steel",
+   "Rim": "Steel"
+  },
+  "tags": [
+   "mug",
+   "enamel",
+   "offsite"
+  ],
+  "active": true
+ },
+ {
+  "slug": "stoneware-mug-pair",
+  "name": "Stoneware mugs, set of two",
+  "category": "mugs",
+  "range": "everyday",
+  "blurb": "Two heavy 300 ml mugs sold as one set.",
+  "body": "The price is for the pair. The glaze varies a little from mug to mug, which is normal for stoneware.",
+  "prices": [
+   [
+    25,
+    375
+   ],
+   [
+    50,
+    356
+   ],
+   [
+    100,
+    341
+   ],
+   [
+    500,
+    315
+   ],
+   [
+    1000,
+    300
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-stoneware-mug-pair"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Cream",
+    "#efe8d8"
+   ],
+   [
+    "Grey",
+    "#8d9196"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "paper band"
+  ],
+  "spec": {
+   "Capacity": "300 ml each",
+   "Material": "Stoneware",
+   "Set": "2 mugs"
+  },
+  "tags": [
+   "mug",
+   "set",
+   "stoneware"
+  ],
+  "active": true
+ },
+ {
+  "slug": "aluminium-sipper",
+  "name": "Aluminium sipper",
+  "category": "bottles",
+  "range": "everyday",
+  "blurb": "750 ml light metal bottle with a carry loop on the cap.",
+  "body": "Right for walkathons and sports days. It has one wall, so it will not keep water cold for long.",
+  "prices": [
+   [
+    100,
+    129
+   ],
+   [
+    250,
+    116
+   ],
+   [
+    500,
+    107
+   ],
+   [
+    1000,
+    98
+   ],
+   [
+    2500,
+    90
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-aluminium-sipper"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Silver",
+    "#c3c7cb"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Blue",
+    "#1f5fbf"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "laser engraving",
+   "sublimation"
+  ],
+  "spec": {
+   "Capacity": "750 ml",
+   "Material": "Aluminium, single wall",
+   "Weight": "About 110 g"
+  },
+  "tags": [
+   "bottle",
+   "sipper",
+   "sports"
+  ],
+  "active": true
+ },
+ {
+  "slug": "steel-tumbler",
+  "name": "Steel tumbler with lid",
+  "category": "bottles",
+  "range": "everyday",
+  "blurb": "350 ml double-wall tumbler with a clear lid.",
+  "body": "It keeps coffee hot for about two hours at a desk. The lid is not leakproof, so it should not go in a bag.",
+  "prices": [
+   [
+    50,
+    335
+   ],
+   [
+    100,
+    315
+   ],
+   [
+    250,
+    291
+   ],
+   [
+    500,
+    271
+   ],
+   [
+    1000,
+    255
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-steel-tumbler"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Grey",
+    "#8d9196"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Capacity": "350 ml",
+   "Material": "Steel, double wall",
+   "Lid": "Clear push-on lid"
+  },
+  "tags": [
+   "tumbler",
+   "coffee",
+   "commute"
+  ],
+  "active": true
+ },
+ {
+  "slug": "slim-insulated-bottle",
+  "name": "Slim insulated bottle",
+  "category": "bottles",
+  "range": "everyday",
+  "blurb": "500 ml steel bottle that keeps drinks hot for about 8 hours.",
+  "body": "It fits most bag pockets and car cup holders. The neck is narrow, so add a brush if people will use it for milk or juice.",
+  "prices": [
+   [
+    50,
+    345
+   ],
+   [
+    100,
+    324
+   ],
+   [
+    250,
+    300
+   ],
+   [
+    500,
+    279
+   ],
+   [
+    1000,
+    262
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-slim-insulated-bottle"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Blue",
+    "#1f5fbf"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Capacity": "500 ml",
+   "Material": "Steel, double wall",
+   "Hot": "About 8 hours"
+  },
+  "tags": [
+   "bottle",
+   "insulated",
+   "joining kit"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wood-finish-bottle",
+  "name": "Wood-finish bottle",
+  "category": "bottles",
+  "range": "everyday",
+  "blurb": "500 ml insulated steel bottle with a dark wood pattern.",
+  "body": "The wood is a printed finish on steel. A white logo reads best, and engraving shows the steel below.",
+  "prices": [
+   [
+    50,
+    385
+   ],
+   [
+    100,
+    362
+   ],
+   [
+    250,
+    335
+   ],
+   [
+    500,
+    312
+   ],
+   [
+    1000,
+    293
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-wood-finish-bottle"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Walnut",
+    "#5a3d2b"
+   ],
+   [
+    "Natural",
+    "#d8c7a3"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Capacity": "500 ml",
+   "Material": "Steel, double wall",
+   "Finish": "Printed wood pattern"
+  },
+  "tags": [
+   "bottle",
+   "insulated",
+   "wood look"
+  ],
+  "active": true
+ },
+ {
+  "slug": "matt-insulated-bottle",
+  "name": "Matt insulated bottle",
+  "category": "bottles",
+  "range": "everyday",
+  "blurb": "500 ml bottle with a soft matt coat and a wide steel mouth.",
+  "body": "The matt coat does not show fingerprints and engraves cleanly. Hand wash only because a dishwasher dulls the coat.",
+  "prices": [
+   [
+    25,
+    450
+   ],
+   [
+    50,
+    425
+   ],
+   [
+    100,
+    410
+   ],
+   [
+    500,
+    377
+   ],
+   [
+    1000,
+    359
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-matt-insulated-bottle"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Green",
+    "#3f6b4c"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Capacity": "500 ml",
+   "Material": "Steel, double wall",
+   "Hot": "About 12 hours"
+  },
+  "tags": [
+   "bottle",
+   "insulated",
+   "clients"
+  ],
+  "active": true
+ },
+ {
+  "slug": "steel-flask-with-cup",
+  "name": "Steel flask with cup",
+  "category": "bottles",
+  "range": "everyday",
+  "blurb": "750 ml brushed steel flask with a lid that is also a cup.",
+  "body": "For long drives, site teams and people who share tea. It is taller than a bottle and will not fit a cup holder.",
+  "prices": [
+   [
+    25,
+    595
+   ],
+   [
+    50,
+    565
+   ],
+   [
+    100,
+    540
+   ],
+   [
+    500,
+    500
+   ],
+   [
+    1000,
+    475
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-steel-flask-with-cup"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Silver",
+    "#c3c7cb"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Capacity": "750 ml",
+   "Material": "Steel, double wall",
+   "Hot": "About 16 hours"
+  },
+  "tags": [
+   "flask",
+   "tea",
+   "travel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "shaped-acrylic-keychain",
+  "name": "Cut-to-shape acrylic keychain",
+  "category": "keychains",
+  "range": "everyday",
+  "blurb": "3 mm acrylic cut to the outline you send us.",
+  "body": "Any flat shape works, such as a house, a van or your logo. Avoid thin points because they snap.",
+  "prices": [
+   [
+    100,
+    19.0
+   ],
+   [
+    250,
+    17.0
+   ],
+   [
+    500,
+    16.0
+   ],
+   [
+    1000,
+    14.5
+   ],
+   [
+    2500,
+    13.5
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-shaped-acrylic-keychain"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Clear",
+    "#e8eef0"
+   ]
+  ],
+  "marks": [
+   "uv print"
+  ],
+  "spec": {
+   "Size": "Up to 50 mm",
+   "Material": "Acrylic, 3 mm",
+   "Ring": "25 mm steel"
+  },
+  "tags": [
+   "keychain",
+   "acrylic",
+   "custom shape"
+  ],
+  "active": true
+ },
+ {
+  "slug": "steel-carabiner",
+  "name": "Steel carabiner clip",
+  "category": "keychains",
+  "range": "everyday",
+  "blurb": "60 mm steel clip with a screw lock.",
+  "body": "It clips keys or a badge to a bag. It is for keys only and must never be used for climbing.",
+  "prices": [
+   [
+    100,
+    32
+   ],
+   [
+    250,
+    29
+   ],
+   [
+    500,
+    27
+   ],
+   [
+    1000,
+    24
+   ],
+   [
+    2500,
+    22
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-steel-carabiner"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Silver",
+    "#c3c7cb"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "60 mm",
+   "Material": "Steel",
+   "Lock": "Screw sleeve"
+  },
+  "tags": [
+   "keychain",
+   "carabiner",
+   "travel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "floating-charm-keychain",
+  "name": "Clear charm keychain",
+  "category": "keychains",
+  "range": "everyday",
+  "blurb": "Small clear acrylic charm with glitter or dried flowers inside.",
+  "body": "A cheerful one for family days and college events. The logo goes on one flat face at about 20 mm wide.",
+  "prices": [
+   [
+    100,
+    38
+   ],
+   [
+    250,
+    34
+   ],
+   [
+    500,
+    32
+   ],
+   [
+    1000,
+    29
+   ],
+   [
+    2500,
+    27
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-floating-charm-keychain"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Clear",
+    "#e8eef0"
+   ],
+   [
+    "Pink",
+    "#c0359a"
+   ],
+   [
+    "Teal",
+    "#2f7f86"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Size": "About 45 mm",
+   "Material": "Clear acrylic",
+   "Inside": "Glitter or dried flowers"
+  },
+  "tags": [
+   "keychain",
+   "fun",
+   "events"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-cube-keychain",
+  "name": "Wooden cube keychain",
+  "category": "keychains",
+  "range": "everyday",
+  "blurb": "20 mm hardwood cube with a logo engraved on one face.",
+  "body": "Light and pleasant to hold. The grain differs on every piece, so no two engravings look quite the same.",
+  "prices": [
+   [
+    100,
+    45
+   ],
+   [
+    250,
+    40
+   ],
+   [
+    500,
+    37
+   ],
+   [
+    1000,
+    34
+   ],
+   [
+    2500,
+    31
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-wooden-cube-keychain"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Walnut",
+    "#5a3d2b"
+   ],
+   [
+    "Natural",
+    "#d8c7a3"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "20 mm cube",
+   "Material": "Hardwood",
+   "Ring": "25 mm steel"
+  },
+  "tags": [
+   "keychain",
+   "wood",
+   "engraved"
+  ],
+  "active": true
+ },
+ {
+  "slug": "leather-loop-keychain",
+  "name": "Leather loop keychain",
+  "category": "keychains",
+  "range": "everyday",
+  "blurb": "Leather strap that opens with a press button to add keys.",
+  "body": "Deboss is the cleanest mark here. Keep the logo narrow because the strap is only 20 mm wide.",
+  "prices": [
+   [
+    50,
+    79
+   ],
+   [
+    100,
+    74
+   ],
+   [
+    250,
+    69
+   ],
+   [
+    500,
+    64
+   ],
+   [
+    1000,
+    60
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-leather-loop-keychain"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8d9196"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Tan",
+    "#b5723a"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil",
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "100 by 20 mm",
+   "Material": "Leather strap",
+   "Ring": "30 mm steel"
+  },
+  "tags": [
+   "keychain",
+   "leather",
+   "car keys"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cast-metal-keychain",
+  "name": "Cast metal keychain",
+  "category": "keychains",
+  "range": "everyday",
+  "blurb": "Solid metal shape cast from your own drawing.",
+  "body": "The mould takes about a week, which is why the time is longer. The same mould can be used again for later orders.",
+  "prices": [
+   [
+    100,
+    95
+   ],
+   [
+    250,
+    86
+   ],
+   [
+    500,
+    79
+   ],
+   [
+    1000,
+    72
+   ],
+   [
+    2500,
+    66
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-cast-metal-keychain"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Bronze",
+    "#8a5a3c"
+   ],
+   [
+    "Silver",
+    "#c3c7cb"
+   ],
+   [
+    "Gold",
+    "#c9a24b"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "Up to 45 mm",
+   "Material": "Zinc alloy, plated",
+   "Ring": "30 mm steel"
+  },
+  "tags": [
+   "keychain",
+   "metal",
+   "custom shape"
+  ],
+  "active": true
+ },
+ {
+  "slug": "mesh-pen-cup",
+  "name": "Metal mesh pen cup",
+  "category": "desk",
+  "range": "everyday",
+  "blurb": "Steel mesh cup with a flat band for the logo.",
+  "body": "It holds around 20 pens and does not tip over. The solid band is the only place to print.",
+  "prices": [
+   [
+    50,
+    95
+   ],
+   [
+    100,
+    89
+   ],
+   [
+    250,
+    83
+   ],
+   [
+    500,
+    77
+   ],
+   [
+    1000,
+    72
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-mesh-pen-cup"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Silver",
+    "#c3c7cb"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Size": "80 by 100 mm",
+   "Material": "Powder-coated steel"
+  },
+  "tags": [
+   "pen stand",
+   "desk",
+   "office"
+  ],
+  "active": true
+ },
+ {
+  "slug": "matt-pen-cup",
+  "name": "Matt black pen cup",
+  "category": "desk",
+  "range": "everyday",
+  "blurb": "Ceramic cup with a matt glaze and a felt base.",
+  "body": "Heavy enough to stay put on a busy desk. White print looks sharp on the black.",
+  "prices": [
+   [
+    50,
+    125
+   ],
+   [
+    100,
+    118
+   ],
+   [
+    250,
+    109
+   ],
+   [
+    500,
+    101
+   ],
+   [
+    1000,
+    95
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-matt-pen-cup"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "75 by 90 mm",
+   "Material": "Ceramic, matt glaze"
+  },
+  "tags": [
+   "pen stand",
+   "ceramic",
+   "desk"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wooden-phone-stand",
+  "name": "Wooden phone stand",
+  "category": "desk",
+  "range": "everyday",
+  "blurb": "Beech stand that holds a phone upright for calls.",
+  "body": "There is room behind the slot for a charging cable. Thick phone covers may need a wider slot, so tell us.",
+  "prices": [
+   [
+    50,
+    165
+   ],
+   [
+    100,
+    155
+   ],
+   [
+    250,
+    144
+   ],
+   [
+    500,
+    134
+   ],
+   [
+    1000,
+    125
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-wooden-phone-stand"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#d8c7a3"
+   ],
+   [
+    "Walnut",
+    "#5a3d2b"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "80 by 95 mm",
+   "Material": "Beech or bamboo",
+   "Fits": "Phones up to 10 mm thick"
+  },
+  "tags": [
+   "phone stand",
+   "wood",
+   "video calls"
+  ],
+  "active": true
+ },
+ {
+  "slug": "file-holder",
+  "name": "Desk file holder",
+  "category": "desk",
+  "range": "everyday",
+  "blurb": "Steel holder for A4 files and magazines.",
+  "body": "It takes about 80 mm of paper. It ships flat in bulk and needs a minute to fold open.",
+  "prices": [
+   [
+    50,
+    265
+   ],
+   [
+    100,
+    249
+   ],
+   [
+    250,
+    231
+   ],
+   [
+    500,
+    215
+   ],
+   [
+    1000,
+    201
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-file-holder"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Size": "250 by 100 by 300 mm",
+   "Material": "Powder-coated steel"
+  },
+  "tags": [
+   "files",
+   "desk",
+   "office"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cork-desk-tray",
+  "name": "Cork desk tray",
+  "category": "desk",
+  "range": "everyday",
+  "blurb": "Oval cork tray with three sections for small things.",
+  "body": "Good for clips, cards and keys. Cork stains, so keep tea and coffee away from it.",
+  "prices": [
+   [
+    25,
+    345
+   ],
+   [
+    50,
+    328
+   ],
+   [
+    100,
+    314
+   ],
+   [
+    500,
+    290
+   ],
+   [
+    1000,
+    276
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-cork-desk-tray"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Cork",
+    "#c08a56"
+   ],
+   [
+    "Walnut",
+    "#5a3d2b"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "deboss"
+  ],
+  "spec": {
+   "Size": "260 by 150 mm",
+   "Material": "Pressed cork",
+   "Sections": "3"
+  },
+  "tags": [
+   "tray",
+   "cork",
+   "desk"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cork-desk-caddy",
+  "name": "Cork desk caddy with jars",
+  "category": "desk",
+  "range": "everyday",
+  "blurb": "Cork base with a pen cup and two small jars with lids.",
+  "body": "It keeps clips and pens in one place. The jars are clear plastic, and the sand timer in the picture is extra.",
+  "prices": [
+   [
+    25,
+    495
+   ],
+   [
+    50,
+    470
+   ],
+   [
+    100,
+    450
+   ],
+   [
+    500,
+    415
+   ],
+   [
+    1000,
+    396
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-cork-desk-caddy"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Cork",
+    "#c08a56"
+   ],
+   [
+    "Walnut",
+    "#5a3d2b"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "300 by 100 mm",
+   "Material": "Cork base and clear jars",
+   "Set": "Base, pen cup and 2 jars"
+  },
+  "tags": [
+   "organiser",
+   "cork",
+   "desk"
+  ],
+  "active": true
+ },
+ {
+  "slug": "printed-mouse-pad",
+  "name": "Printed mouse pad",
+  "category": "mice",
+  "range": "everyday",
+  "blurb": "240 by 200 mm pad with a rubber base and any print you like.",
+  "body": "The whole surface can carry your design. Keep the middle quiet because some mice track badly on strong patterns.",
+  "prices": [
+   [
+    100,
+    49
+   ],
+   [
+    250,
+    44
+   ],
+   [
+    500,
+    41
+   ],
+   [
+    1000,
+    37
+   ],
+   [
+    2500,
+    34
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-printed-mouse-pad"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8d9196"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "sublimation",
+   "uv print"
+  ],
+  "spec": {
+   "Size": "240 by 200 mm",
+   "Thickness": "3 mm",
+   "Base": "Rubber"
+  },
+  "tags": [
+   "mouse pad",
+   "full colour",
+   "desk"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wired-mouse",
+  "name": "Wired optical mouse",
+  "category": "mice",
+  "range": "everyday",
+  "blurb": "USB mouse with three buttons and a 1.3 m cable.",
+  "body": "No battery and no pairing, which suits labs and call centres. Newer laptops without USB-A will need an adapter.",
+  "prices": [
+   [
+    50,
+    135
+   ],
+   [
+    100,
+    127
+   ],
+   [
+    250,
+    117
+   ],
+   [
+    500,
+    109
+   ],
+   [
+    1000,
+    103
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-wired-mouse"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Connection": "USB-A, 1.3 m cable",
+   "Resolution": "1000 DPI"
+  },
+  "tags": [
+   "mouse",
+   "wired",
+   "computer"
+  ],
+  "active": true
+ },
+ {
+  "slug": "felt-mouse-pad",
+  "name": "Felt mouse pad",
+  "category": "mice",
+  "range": "everyday",
+  "blurb": "Grey felt pad, 260 by 210 mm, with a small label or deboss.",
+  "body": "Quiet and warm under the hand. Brush off crumbs and do not machine wash it.",
+  "prices": [
+   [
+    50,
+    185
+   ],
+   [
+    100,
+    174
+   ],
+   [
+    250,
+    161
+   ],
+   [
+    500,
+    150
+   ],
+   [
+    1000,
+    141
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-felt-mouse-pad"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8d9196"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "woven label",
+   "laser engraving"
+  ],
+  "spec": {
+   "Size": "260 by 210 mm",
+   "Thickness": "3 mm",
+   "Material": "Wool-blend felt"
+  },
+  "tags": [
+   "mouse pad",
+   "felt",
+   "desk"
+  ],
+  "active": true
+ },
+ {
+  "slug": "slim-wireless-mouse",
+  "name": "Slim wireless mouse",
+  "category": "mice",
+  "range": "everyday",
+  "blurb": "Flat wireless mouse with quiet buttons and a USB receiver.",
+  "body": "It slides into a laptop sleeve easily. People with large hands may prefer the contoured one.",
+  "prices": [
+   [
+    50,
+    239
+   ],
+   [
+    100,
+    225
+   ],
+   [
+    250,
+    208
+   ],
+   [
+    500,
+    194
+   ],
+   [
+    1000,
+    182
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-slim-wireless-mouse"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Grey",
+    "#8d9196"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Connection": "2.4 GHz USB receiver",
+   "Resolution": "Up to 1600 DPI",
+   "Power": "1 AA battery"
+  },
+  "tags": [
+   "mouse",
+   "wireless",
+   "laptop"
+  ],
+  "active": true
+ },
+ {
+  "slug": "leather-mouse-pad",
+  "name": "Leather-look mouse pad",
+  "category": "mice",
+  "range": "everyday",
+  "blurb": "Stitched PU pad, 260 by 200 mm, with a debossed logo.",
+  "body": "It wipes clean and ages well. It is PU, and real leather can be quoted on request.",
+  "prices": [
+   [
+    50,
+    249
+   ],
+   [
+    100,
+    234
+   ],
+   [
+    250,
+    217
+   ],
+   [
+    500,
+    202
+   ],
+   [
+    1000,
+    189
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-leather-mouse-pad"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Tan",
+    "#b5723a"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Brown",
+    "#6b3a22"
+   ]
+  ],
+  "marks": [
+   "deboss",
+   "foil"
+  ],
+  "spec": {
+   "Size": "260 by 200 mm",
+   "Material": "PU with stitched edge",
+   "Base": "Non-slip"
+  },
+  "tags": [
+   "mouse pad",
+   "desk",
+   "clients"
+  ],
+  "active": true
+ },
+ {
+  "slug": "contoured-wireless-mouse",
+  "name": "Contoured wireless mouse",
+  "category": "mice",
+  "range": "everyday",
+  "blurb": "Curved wireless mouse with rubber grips on both sides.",
+  "body": "Better than a flat mouse for a full day of work. The shape suits both left and right hands.",
+  "prices": [
+   [
+    25,
+    329
+   ],
+   [
+    50,
+    313
+   ],
+   [
+    100,
+    299
+   ],
+   [
+    500,
+    276
+   ],
+   [
+    1000,
+    263
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-contoured-wireless-mouse"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Copper",
+    "#a8693f"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Grey",
+    "#8d9196"
+   ]
+  ],
+  "marks": [
+   "uv print"
+  ],
+  "spec": {
+   "Connection": "2.4 GHz USB receiver",
+   "Resolution": "Up to 1600 DPI",
+   "Grip": "Rubber sides"
+  },
+  "tags": [
+   "mouse",
+   "wireless",
+   "comfortable"
+  ],
+  "active": true
+ },
+ {
+  "slug": "slim-wireless-keyboard",
+  "name": "Slim wireless keyboard",
+  "category": "keyboards",
+  "range": "everyday",
+  "blurb": "Low flat keys and a USB receiver, with quiet typing.",
+  "body": "A clean fit for a small home desk. It has no backlight.",
+  "prices": [
+   [
+    25,
+    475
+   ],
+   [
+    50,
+    455
+   ],
+   [
+    100,
+    440
+   ],
+   [
+    500,
+    415
+   ],
+   [
+    1000,
+    399
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-slim-wireless-keyboard"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print"
+  ],
+  "spec": {
+   "Connection": "2.4 GHz USB receiver",
+   "Layout": "English",
+   "Power": "2 AAA batteries"
+  },
+  "tags": [
+   "keyboard",
+   "wireless",
+   "low profile"
+  ],
+  "active": true
+ },
+ {
+  "slug": "keyboard-mouse-combo",
+  "name": "Keyboard and mouse set",
+  "category": "keyboards",
+  "range": "everyday",
+  "blurb": "Slim wireless keyboard and mouse that share one receiver.",
+  "body": "The easiest choice for a new joiner with a laptop. Keep the receiver safe because a spare is hard to match.",
+  "prices": [
+   [
+    25,
+    690
+   ],
+   [
+    50,
+    660
+   ],
+   [
+    100,
+    640
+   ],
+   [
+    500,
+    600
+   ],
+   [
+    1000,
+    580
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-keyboard-mouse-combo"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print"
+  ],
+  "spec": {
+   "Connection": "One 2.4 GHz receiver for both",
+   "Layout": "English"
+  },
+  "tags": [
+   "keyboard",
+   "mouse",
+   "joining kit"
+  ],
+  "active": true
+ },
+ {
+  "slug": "compact-mechanical-keyboard",
+  "name": "Compact mechanical keyboard",
+  "category": "keyboards",
+  "range": "everyday",
+  "blurb": "Small 60 percent board with a USB-C cable and clicky keys.",
+  "body": "It leaves room for a notebook on the desk. There are no arrow keys, which some people miss.",
+  "prices": [
+   [
+    25,
+    1390
+   ],
+   [
+    50,
+    1335
+   ],
+   [
+    100,
+    1290
+   ],
+   [
+    500,
+    1210
+   ],
+   [
+    1000,
+    1170
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-compact-mechanical-keyboard"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Slate",
+    "#4f6272"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Layout": "60 percent, English",
+   "Connection": "USB-C cable",
+   "Keys": "Can be swapped"
+  },
+  "tags": [
+   "keyboard",
+   "mechanical",
+   "compact"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wired-mechanical-keyboard",
+  "name": "Wired mechanical keyboard",
+  "category": "keyboards",
+  "range": "everyday",
+  "blurb": "75 percent mechanical board with arrow keys and firm switches.",
+  "body": "Good for people who type all day. Ask for the quiet switches if the office is open plan.",
+  "prices": [
+   [
+    25,
+    1690
+   ],
+   [
+    50,
+    1620
+   ],
+   [
+    100,
+    1570
+   ],
+   [
+    500,
+    1475
+   ],
+   [
+    1000,
+    1420
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-wired-mechanical-keyboard"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Layout": "75 percent, English",
+   "Connection": "USB-C cable",
+   "Case": "ABS"
+  },
+  "tags": [
+   "keyboard",
+   "mechanical",
+   "typing"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wireless-mechanical-keyboard",
+  "name": "Wireless mechanical keyboard",
+  "category": "keyboards",
+  "range": "everyday",
+  "blurb": "Bluetooth mechanical board that switches between three devices.",
+  "body": "It works with most laptops and tablets. One key can carry your logo as a printed cap.",
+  "prices": [
+   [
+    10,
+    2290
+   ],
+   [
+    25,
+    2235
+   ],
+   [
+    100,
+    2145
+   ],
+   [
+    500,
+    2050
+   ],
+   [
+    1000,
+    1995
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-wireless-mechanical-keyboard"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Grey",
+    "#8d9196"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Layout": "75 percent, English",
+   "Connection": "Bluetooth or USB-C",
+   "Pairs with": "3 devices"
+  },
+  "tags": [
+   "keyboard",
+   "mechanical",
+   "bluetooth"
+  ],
+  "active": true
+ },
+ {
+  "slug": "metal-keyboard-with-knob",
+  "name": "Metal keyboard with volume knob",
+  "category": "keyboards",
+  "range": "everyday",
+  "blurb": "Aluminium keyboard with a volume knob, about 1.4 kg.",
+  "body": "A gift for people who care about their desk. It is heavy, so plan the courier cost.",
+  "prices": [
+   [
+    10,
+    2790
+   ],
+   [
+    25,
+    2725
+   ],
+   [
+    100,
+    2610
+   ],
+   [
+    500,
+    2500
+   ],
+   [
+    1000,
+    2435
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-metal-keyboard-with-knob"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Silver",
+    "#c3c7cb"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Layout": "75 percent, English",
+   "Case": "Aluminium",
+   "Connection": "Bluetooth or USB-C",
+   "Weight": "About 1.4 kg"
+  },
+  "tags": [
+   "keyboard",
+   "mechanical",
+   "leadership"
+  ],
+  "active": true
+ },
+ {
+  "slug": "usb-wall-charger",
+  "name": "USB wall charger",
+  "category": "chargers",
+  "range": "everyday",
+  "blurb": "12 W charger with one USB-A port and Indian pins.",
+  "body": "Fine for phones and earbuds and too weak for laptops. Check the BIS mark on your sample.",
+  "prices": [
+   [
+    50,
+    165
+   ],
+   [
+    100,
+    157
+   ],
+   [
+    250,
+    148
+   ],
+   [
+    500,
+    140
+   ],
+   [
+    1000,
+    133
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-usb-wall-charger"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Output": "12 W, one USB-A port",
+   "Plug": "Two round pins, India"
+  },
+  "tags": [
+   "charger",
+   "adapter",
+   "travel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wireless-charging-pad",
+  "name": "Wireless charging pad",
+  "category": "chargers",
+  "range": "everyday",
+  "blurb": "Round 15 W pad with a 1 m USB-C cable.",
+  "body": "The whole top is free for your logo. A plug is not included and thick phone covers slow it down.",
+  "prices": [
+   [
+    25,
+    345
+   ],
+   [
+    50,
+    331
+   ],
+   [
+    100,
+    320
+   ],
+   [
+    500,
+    301
+   ],
+   [
+    1000,
+    290
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-wireless-charging-pad"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Output": "Up to 15 W",
+   "Size": "95 mm across",
+   "Cable": "USB-C, 1 m"
+  },
+  "tags": [
+   "wireless charger",
+   "desk",
+   "phone"
+  ],
+  "active": true
+ },
+ {
+  "slug": "slim-power-bank",
+  "name": "Slim power bank 5000 mAh",
+  "category": "chargers",
+  "range": "everyday",
+  "blurb": "5000 mAh in a thin metal case, about one phone charge.",
+  "body": "It slips into a jacket pocket. On flights it must go in cabin baggage.",
+  "prices": [
+   [
+    25,
+    395
+   ],
+   [
+    50,
+    379
+   ],
+   [
+    100,
+    367
+   ],
+   [
+    500,
+    344
+   ],
+   [
+    1000,
+    332
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-slim-power-bank"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Silver",
+    "#c3c7cb"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Capacity": "5000 mAh",
+   "Body": "Aluminium",
+   "Ports": "USB-A and USB-C"
+  },
+  "tags": [
+   "power bank",
+   "slim",
+   "travel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "compact-power-bank",
+  "name": "Compact power bank 10000 mAh",
+  "category": "chargers",
+  "range": "everyday",
+  "blurb": "10000 mAh with fast charging, about two phone charges.",
+  "body": "The most useful size for people who travel. Check the BIS mark on the sample and carry it in cabin baggage.",
+  "prices": [
+   [
+    25,
+    595
+   ],
+   [
+    50,
+    570
+   ],
+   [
+    100,
+    550
+   ],
+   [
+    500,
+    520
+   ],
+   [
+    1000,
+    500
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-compact-power-bank"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Capacity": "10000 mAh",
+   "Output": "Up to 22.5 W",
+   "Ports": "USB-A and USB-C"
+  },
+  "tags": [
+   "power bank",
+   "fast charging",
+   "travel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "stone-top-wireless-charger",
+  "name": "Stone-look wireless charger",
+  "category": "chargers",
+  "range": "everyday",
+  "blurb": "15 W pad with a marble-look top and a metal edge.",
+  "body": "It looks like a coaster when no phone is on it. Engrave the edge or print small on the top.",
+  "prices": [
+   [
+    25,
+    690
+   ],
+   [
+    50,
+    660
+   ],
+   [
+    100,
+    640
+   ],
+   [
+    500,
+    600
+   ],
+   [
+    1000,
+    580
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-stone-top-wireless-charger"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Output": "Up to 15 W",
+   "Top": "Marble pattern",
+   "Edge": "Gold-coloured metal"
+  },
+  "tags": [
+   "wireless charger",
+   "desk",
+   "clients"
+  ],
+  "active": true
+ },
+ {
+  "slug": "solar-power-bank",
+  "name": "Solar power bank",
+  "category": "chargers",
+  "range": "everyday",
+  "blurb": "10000 mAh with rubber edges, a torch and a small solar panel.",
+  "body": "Made for field teams and treks. The sun only tops it up slowly, so charge it from the wall first.",
+  "prices": [
+   [
+    25,
+    890
+   ],
+   [
+    50,
+    855
+   ],
+   [
+    100,
+    825
+   ],
+   [
+    500,
+    775
+   ],
+   [
+    1000,
+    750
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-solar-power-bank"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Orange",
+    "#e0602a"
+   ]
+  ],
+  "marks": [
+   "uv print"
+  ],
+  "spec": {
+   "Capacity": "10000 mAh",
+   "Body": "Rubber edges",
+   "Extra": "Solar panel and torch"
+  },
+  "tags": [
+   "power bank",
+   "solar",
+   "field teams"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wired-earphones",
+  "name": "Wired earphones",
+  "category": "audio",
+  "range": "everyday",
+  "blurb": "In-ear pair with a mic and a 3.5 mm plug.",
+  "body": "Print goes on the pouch because the earphones are too small. Many new phones have no 3.5 mm socket.",
+  "prices": [
+   [
+    100,
+    89
+   ],
+   [
+    250,
+    80
+   ],
+   [
+    500,
+    74
+   ],
+   [
+    1000,
+    68
+   ],
+   [
+    2500,
+    62
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-wired-earphones"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Mustard",
+    "#d39a1c"
+   ],
+   [
+    "Rose",
+    "#d99a86"
+   ],
+   [
+    "Orange",
+    "#e0602a"
+   ]
+  ],
+  "marks": [
+   "paper band",
+   "screen print"
+  ],
+  "spec": {
+   "Plug": "3.5 mm",
+   "Cable": "1.2 m",
+   "Mic": "Yes"
+  },
+  "tags": [
+   "earphones",
+   "calls",
+   "low cost"
+  ],
+  "active": true
+ },
+ {
+  "slug": "mini-speaker",
+  "name": "Mini speaker with loop",
+  "category": "audio",
+  "range": "everyday",
+  "blurb": "5 W Bluetooth speaker the size of a fist.",
+  "body": "Loud enough for a hotel room or a small desk. It is not meant for a party.",
+  "prices": [
+   [
+    25,
+    345
+   ],
+   [
+    50,
+    331
+   ],
+   [
+    100,
+    320
+   ],
+   [
+    500,
+    301
+   ],
+   [
+    1000,
+    290
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-mini-speaker"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Blue",
+    "#1f5fbf"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "screen print"
+  ],
+  "spec": {
+   "Output": "5 W",
+   "Size": "About 80 mm",
+   "Battery": "About 5 hours"
+  },
+  "tags": [
+   "speaker",
+   "bluetooth",
+   "small"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wired-headphones",
+  "name": "Wired headphones with mic",
+  "category": "audio",
+  "range": "everyday",
+  "blurb": "On-ear pair with soft pads and a flat cable that resists knots.",
+  "body": "Good for training rooms and support teams. Order a USB adapter if the laptops have no audio socket.",
+  "prices": [
+   [
+    25,
+    395
+   ],
+   [
+    50,
+    379
+   ],
+   [
+    100,
+    367
+   ],
+   [
+    500,
+    344
+   ],
+   [
+    1000,
+    332
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-wired-headphones"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Grey",
+    "#8d9196"
+   ]
+  ],
+  "marks": [
+   "uv print"
+  ],
+  "spec": {
+   "Plug": "3.5 mm",
+   "Cable": "1.2 m, flat",
+   "Fit": "Folding headband"
+  },
+  "tags": [
+   "headphones",
+   "calls",
+   "training"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wireless-earbuds",
+  "name": "Wireless earbuds",
+  "category": "audio",
+  "range": "everyday",
+  "blurb": "Pair with a charging case, about 20 hours in all.",
+  "body": "Your logo goes on the case lid. Voice calls are clear indoors and weaker in traffic.",
+  "prices": [
+   [
+    25,
+    690
+   ],
+   [
+    50,
+    660
+   ],
+   [
+    100,
+    640
+   ],
+   [
+    500,
+    600
+   ],
+   [
+    1000,
+    580
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-wireless-earbuds"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Battery": "About 20 hours with case",
+   "Connection": "Bluetooth 5.3",
+   "Case": "USB-C"
+  },
+  "tags": [
+   "earbuds",
+   "bluetooth",
+   "joining kit"
+  ],
+  "active": true
+ },
+ {
+  "slug": "wireless-headphones",
+  "name": "Wireless headphones",
+  "category": "audio",
+  "range": "everyday",
+  "blurb": "Folding over-ear pair with about 20 hours of battery.",
+  "body": "Comfortable for long calls. It softens office noise but has no active noise cancelling.",
+  "prices": [
+   [
+    25,
+    845
+   ],
+   [
+    50,
+    810
+   ],
+   [
+    100,
+    785
+   ],
+   [
+    500,
+    735
+   ],
+   [
+    1000,
+    710
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-wireless-headphones"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Battery": "About 20 hours",
+   "Connection": "Bluetooth 5.3",
+   "Fit": "Folding, over the ear"
+  },
+  "tags": [
+   "headphones",
+   "bluetooth",
+   "work from home"
+  ],
+  "active": true
+ },
+ {
+  "slug": "room-speaker",
+  "name": "Room speaker 20 W",
+  "category": "audio",
+  "range": "everyday",
+  "blurb": "20 W upright speaker that fills a living room.",
+  "body": "A good single gift for clients or milestones. It weighs about 1 kg, so plan the courier cost.",
+  "prices": [
+   [
+    10,
+    1290
+   ],
+   [
+    25,
+    1260
+   ],
+   [
+    100,
+    1205
+   ],
+   [
+    500,
+    1155
+   ],
+   [
+    1000,
+    1125
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-room-speaker"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Grey",
+    "#8d9196"
+   ]
+  ],
+  "marks": [
+   "uv print",
+   "laser engraving"
+  ],
+  "spec": {
+   "Output": "20 W",
+   "Height": "About 180 mm",
+   "Battery": "About 10 hours"
+  },
+  "tags": [
+   "speaker",
+   "bluetooth",
+   "clients"
+  ],
+  "active": true
+ },
+ {
+  "slug": "usb-c-cable",
+  "name": "USB-C charging cable",
+  "category": "cables",
+  "range": "everyday",
+  "blurb": "1 m USB-C cable that carries up to 3 A.",
+  "body": "Tell us whether the other end should be USB-A or USB-C. Print goes on the plug or on a paper band.",
+  "prices": [
+   [
+    100,
+    45
+   ],
+   [
+    250,
+    40
+   ],
+   [
+    500,
+    37
+   ],
+   [
+    1000,
+    34
+   ],
+   [
+    2500,
+    31
+   ]
+  ],
+  "days": 5,
+  "images": [
+   "p-usb-c-cable"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "paper band"
+  ],
+  "spec": {
+   "Length": "1 m",
+   "Connector": "USB-C",
+   "Current": "3 A"
+  },
+  "tags": [
+   "cable",
+   "usb-c",
+   "charging"
+  ],
+  "active": true
+ },
+ {
+  "slug": "three-in-one-cable",
+  "name": "Three-in-one charging cable",
+  "category": "cables",
+  "range": "everyday",
+  "blurb": "One braided cable with three plugs for most phones.",
+  "body": "It charges and does not move files. With three phones at once each one charges slowly.",
+  "prices": [
+   [
+    100,
+    79
+   ],
+   [
+    250,
+    71
+   ],
+   [
+    500,
+    66
+   ],
+   [
+    1000,
+    60
+   ],
+   [
+    2500,
+    55
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-three-in-one-cable"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Orange",
+    "#e0602a"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Blue",
+    "#1f5fbf"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "screen print"
+  ],
+  "spec": {
+   "Length": "1.2 m, braided",
+   "Connectors": "USB-C, 8-pin and micro USB"
+  },
+  "tags": [
+   "cable",
+   "charging",
+   "travel"
+  ],
+  "active": true
+ },
+ {
+  "slug": "basic-usb-drive",
+  "name": "USB drive 16 GB",
+  "category": "cables",
+  "range": "everyday",
+  "blurb": "16 GB drive with a large flat side for the logo.",
+  "body": "We can load your files before it ships. Flash memory prices move, so ask for a fresh price on large orders.",
+  "prices": [
+   [
+    50,
+    225
+   ],
+   [
+    100,
+    214
+   ],
+   [
+    250,
+    202
+   ],
+   [
+    500,
+    191
+   ],
+   [
+    1000,
+    182
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-basic-usb-drive"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Green",
+    "#3f6b4c"
+   ],
+   [
+    "Blue",
+    "#1f5fbf"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "uv print"
+  ],
+  "spec": {
+   "Capacity": "16 GB",
+   "Speed": "USB 2.0",
+   "Body": "Plastic with cap"
+  },
+  "tags": [
+   "usb drive",
+   "events",
+   "files"
+  ],
+  "active": true
+ },
+ {
+  "slug": "crystal-usb-drive",
+  "name": "Metal and crystal USB drive 32 GB",
+  "category": "cables",
+  "range": "everyday",
+  "blurb": "32 GB drive with a clear block that holds a 3D engraving.",
+  "body": "The logo sits inside the block and lights up when plugged in. Popular with photographers and builders.",
+  "prices": [
+   [
+    25,
+    345
+   ],
+   [
+    50,
+    331
+   ],
+   [
+    100,
+    320
+   ],
+   [
+    500,
+    301
+   ],
+   [
+    1000,
+    290
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-crystal-usb-drive"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Rose",
+    "#d99a86"
+   ],
+   [
+    "Silver",
+    "#c3c7cb"
+   ],
+   [
+    "Gold",
+    "#c9a24b"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Capacity": "32 GB",
+   "Speed": "USB 2.0",
+   "Body": "Metal cap and clear block"
+  },
+  "tags": [
+   "usb drive",
+   "engraved",
+   "photos"
+  ],
+  "active": true
+ },
+ {
+  "slug": "fast-usb-drive",
+  "name": "Fast USB drive 64 GB",
+  "category": "cables",
+  "range": "everyday",
+  "blurb": "64 GB drive with a fast USB 3.2 plug that slides in.",
+  "body": "There is no cap to lose. Old USB 2.0 ports will read it at a slower speed.",
+  "prices": [
+   [
+    25,
+    545
+   ],
+   [
+    50,
+    525
+   ],
+   [
+    100,
+    505
+   ],
+   [
+    500,
+    475
+   ],
+   [
+    1000,
+    460
+   ]
+  ],
+  "days": 8,
+  "images": [
+   "p-fast-usb-drive"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Silver",
+    "#c3c7cb"
+   ]
+  ],
+  "marks": [
+   "laser engraving",
+   "uv print"
+  ],
+  "spec": {
+   "Capacity": "64 GB",
+   "Speed": "USB 3.2",
+   "Body": "Plastic, retractable plug"
+  },
+  "tags": [
+   "usb drive",
+   "fast",
+   "work"
+  ],
+  "active": true
+ },
+ {
+  "slug": "usb-c-hub",
+  "name": "USB-C hub",
+  "category": "cables",
+  "range": "everyday",
+  "blurb": "Aluminium hub that adds HDMI and USB-A to a thin laptop.",
+  "body": "It solves the usual meeting-room problem. Screens need a laptop port that supports video, so check that first.",
+  "prices": [
+   [
+    25,
+    795
+   ],
+   [
+    50,
+    765
+   ],
+   [
+    100,
+    740
+   ],
+   [
+    500,
+    695
+   ],
+   [
+    1000,
+    670
+   ]
+  ],
+  "days": 10,
+  "images": [
+   "p-usb-c-hub"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8d9196"
+   ],
+   [
+    "Silver",
+    "#c3c7cb"
+   ]
+  ],
+  "marks": [
+   "laser engraving"
+  ],
+  "spec": {
+   "Ports": "HDMI, 2 USB-A and USB-C power",
+   "Body": "Aluminium",
+   "Cable": "150 mm"
+  },
+  "tags": [
+   "hub",
+   "laptop",
+   "work from home"
+  ],
+  "active": true
+ },
+ {
+  "slug": "non-woven-bag",
+  "name": "Non-woven carry bag",
+  "category": "bags",
+  "range": "everyday",
+  "blurb": "Reusable 90 gsm bag that stands up on its own.",
+  "body": "Cheap enough for every visitor at an exhibition. One or two flat colours print best.",
+  "prices": [
+   [
+    100,
+    28
+   ],
+   [
+    250,
+    25
+   ],
+   [
+    500,
+    23
+   ],
+   [
+    1000,
+    21
+   ],
+   [
+    2500,
+    19.5
+   ]
+  ],
+  "days": 6,
+  "images": [
+   "p-non-woven-bag"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Kraft",
+    "#c9a97c"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ],
+   [
+    "Green",
+    "#3f6b4c"
+   ]
+  ],
+  "marks": [
+   "screen print"
+  ],
+  "spec": {
+   "Size": "350 by 380 by 100 mm",
+   "Material": "Non-woven, 90 gsm"
+  },
+  "tags": [
+   "bag",
+   "events",
+   "low cost"
+  ],
+  "active": true
+ },
+ {
+  "slug": "drawstring-pouch",
+  "name": "Cotton drawstring pouch",
+  "category": "bags",
+  "range": "everyday",
+  "blurb": "250 by 300 mm cotton pouch with a pull cord.",
+  "body": "Use it in place of a gift box or for shoes and cables. The cotton shrinks a little in the first wash.",
+  "prices": [
+   [
+    100,
+    59
+   ],
+   [
+    250,
+    53
+   ],
+   [
+    500,
+    49
+   ],
+   [
+    1000,
+    45
+   ],
+   [
+    2500,
+    41
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-drawstring-pouch"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Blue",
+    "#1f5fbf"
+   ],
+   [
+    "White",
+    "#f6f6f3"
+   ],
+   [
+    "Natural",
+    "#d8c7a3"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "woven label"
+  ],
+  "spec": {
+   "Size": "250 by 300 mm",
+   "Material": "Cotton, 140 gsm"
+  },
+  "tags": [
+   "pouch",
+   "cotton",
+   "packing"
+  ],
+  "active": true
+ },
+ {
+  "slug": "cotton-tote",
+  "name": "Cotton tote",
+  "category": "bags",
+  "range": "everyday",
+  "blurb": "220 gsm cotton tote with long handles.",
+  "body": "People use these for years, so choose a design they would wear. White ink on black needs two passes.",
+  "prices": [
+   [
+    100,
+    95
+   ],
+   [
+    250,
+    86
+   ],
+   [
+    500,
+    79
+   ],
+   [
+    1000,
+    72
+   ],
+   [
+    2500,
+    66
+   ]
+  ],
+  "days": 7,
+  "images": [
+   "p-cotton-tote"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Natural",
+    "#d8c7a3"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "embroidery",
+   "woven label"
+  ],
+  "spec": {
+   "Size": "380 by 420 mm",
+   "Material": "Cotton canvas, 220 gsm",
+   "Handles": "Long, fits a shoulder"
+  },
+  "tags": [
+   "tote",
+   "cotton",
+   "events"
+  ],
+  "active": true
+ },
+ {
+  "slug": "jute-bag",
+  "name": "Jute bag with rope handles",
+  "category": "bags",
+  "range": "everyday",
+  "blurb": "Laminated jute bag with soft rope handles.",
+  "body": "Strong enough for bottles and books. Fine detail is lost in the weave, so keep the logo bold.",
+  "prices": [
+   [
+    50,
+    165
+   ],
+   [
+    100,
+    155
+   ],
+   [
+    250,
+    144
+   ],
+   [
+    500,
+    134
+   ],
+   [
+    1000,
+    125
+   ]
+  ],
+  "days": 9,
+  "images": [
+   "p-jute-bag"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Natural",
+    "#d8c7a3"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "woven label"
+  ],
+  "spec": {
+   "Size": "350 by 300 by 150 mm",
+   "Material": "Laminated jute",
+   "Handles": "Cotton rope"
+  },
+  "tags": [
+   "jute",
+   "gift bag",
+   "lunch"
+  ],
+  "active": true
+ },
+ {
+  "slug": "everyday-backpack",
+  "name": "Everyday backpack",
+  "category": "bags",
+  "range": "everyday",
+  "blurb": "18 litre backpack with a front pocket.",
+  "body": "Light and simple for commuting. It has no padded laptop section, so see the laptop backpack for that.",
+  "prices": [
+   [
+    25,
+    445
+   ],
+   [
+    50,
+    425
+   ],
+   [
+    100,
+    405
+   ],
+   [
+    500,
+    374
+   ],
+   [
+    1000,
+    356
+   ]
+  ],
+  "days": 12,
+  "images": [
+   "p-everyday-backpack"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ],
+   [
+    "Grey",
+    "#8d9196"
+   ]
+  ],
+  "marks": [
+   "screen print",
+   "embroidery",
+   "woven label"
+  ],
+  "spec": {
+   "Capacity": "18 litres",
+   "Material": "Polyester",
+   "Pockets": "2"
+  },
+  "tags": [
+   "backpack",
+   "commute",
+   "joining kit"
+  ],
+  "active": true
+ },
+ {
+  "slug": "laptop-backpack",
+  "name": "Laptop backpack",
+  "category": "bags",
+  "range": "everyday",
+  "blurb": "24 litre bag with a padded section for a 15.6 inch laptop.",
+  "body": "Water runs off in light rain but it is not waterproof. Small embroidery on the front pocket lasts longest.",
+  "prices": [
+   [
+    25,
+    745
+   ],
+   [
+    50,
+    710
+   ],
+   [
+    100,
+    680
+   ],
+   [
+    500,
+    625
+   ],
+   [
+    1000,
+    595
+   ]
+  ],
+  "days": 15,
+  "images": [
+   "p-laptop-backpack"
+  ],
+  "model": "",
+  "colours": [
+   [
+    "Grey",
+    "#8d9196"
+   ],
+   [
+    "Black",
+    "#1f1f1f"
+   ],
+   [
+    "Navy",
+    "#22314f"
+   ]
+  ],
+  "marks": [
+   "embroidery",
+   "woven label",
+   "screen print"
+  ],
+  "spec": {
+   "Capacity": "24 litres",
+   "Laptop": "Up to 15.6 inches",
+   "Material": "Melange polyester, padded back"
+  },
+  "tags": [
+   "backpack",
+   "laptop",
+   "commute"
+  ],
+  "active": true
+ }
+]

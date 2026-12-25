@@ -1,0 +1,126 @@
+@import 'tailwindcss';
+
+/* Overhand design tokens. Ground: duck-egg shell. Dark: cocoa. One accent: marigold, always a fill behind ink and never the colour of text on a light ground. */
+@theme {
+  --color-*: initial;
+  --color-white: #fff;
+  --color-shell: #c3d6da;
+  --color-mist: #e1eaeb;
+  --color-page: #f6f8f7;
+  --color-paper: #fcfdfc;
+  --color-cocoa: #2f1f17;
+  --color-ink: #1f1612;
+  --color-soft: #5f564f;
+  --color-line: #cdd8d9;
+  --color-edge: #7a8c90;
+  --color-marigold: #f2b134;
+  --color-clay: #a63d1c;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --font-display: var(--font-fam), var(--font-fam-x), 'Avenir Next', 'Segoe UI', sans-serif;
+  --font-sans: var(--font-han), var(--font-han-x), 'Segoe UI', Roboto, sans-serif;
+
+  --text-small: 0.92rem;
+  --text-small--line-height: 1.5;
+  --text-body: 1.0313rem;
+  --text-body--line-height: 1.6;
+  --text-lead: clamp(1.12rem, 1.5vw, 1.3rem);
+  --text-lead--line-height: 1.5;
+  --text-h4: 1.16rem;
+  --text-h4--line-height: 1.28;
+  --text-h3: clamp(1.25rem, 1.7vw, 1.5rem);
+  --text-h3--line-height: 1.2;
+  --text-h2: clamp(1.8rem, 3.3vw, 2.85rem);
+  --text-h2--line-height: 1.08;
+  --text-h1: clamp(2.2rem, 4.7vw, 4.1rem);
+  --text-h1--line-height: 1.02;
+  --text-figure: clamp(2.6rem, 6vw, 4.9rem);
+  --text-figure--line-height: 1;
+
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --container-page: 1400px;
+  --container-read: 700px;
+  --spacing-gut: clamp(18px, 4.2vw, 64px);
+  --spacing-band: clamp(72px, 9vw, 112px);
+  --spacing-wall: clamp(8px, 0.9vw, 12px);
+  --ease-slow: cubic-bezier(0.22, 0.7, 0.2, 1);
+  --default-transition-duration: 350ms;
+  --default-transition-timing-function: var(--ease-slow);
+
+  --animate-settle: settle 0.9s var(--ease-slow) both;
+  @keyframes settle { from { opacity: 0; transform: translateY(-5%); } to { opacity: 1; transform: none; } }
+  --animate-rise: rise 0.5s var(--ease-slow) both;
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+}
+
+@layer base {
+  html { scroll-padding-top: 96px; color-scheme: light; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-page font-sans text-body text-ink antialiased; overflow-x: clip; }
+  h1, h2, h3, h4 { @apply font-display font-medium; letter-spacing: -0.03em; text-wrap: balance; }
+  h1 { @apply text-h1; } h2 { @apply text-h2; } h3 { @apply text-h3; } h4 { @apply text-h4; }
+  p { text-wrap: pretty; }
+  a { text-underline-offset: 0.22em; text-decoration-color: var(--color-marigold); }
+  button, select, summary, [role='radio'] { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-ink); outline-offset: 3px; border-radius: 2px; }
+  ::selection { background: var(--color-marigold); color: var(--color-ink); }
+  input[type='number'] { appearance: textfield; } input::-webkit-inner-spin-button { display: none; }
+  .on-dark { --color-soft: #c9bcb0; --color-line: #57443a; --color-edge: #7d6a5e; color: #f4efe9; }
+  .on-dark :focus-visible { outline-color: var(--color-marigold); }
+}
+
+/* page width with side gutters */
+@utility wrap { width: 100%; max-width: var(--container-page); margin-inline: auto; padding-inline: var(--spacing-gut); }
+/* the plan of the box: one large cell and two small ones. Used as the grid across the site. */
+@utility tray {
+  display: grid; gap: var(--spacing-wall); padding: var(--spacing-wall); background: var(--color-cocoa); border-radius: var(--radius-lg);
+  & > * { min-width: 0; overflow: hidden; border-radius: var(--radius-sm); background: var(--color-page); }
+  @media (width >= 50rem) { grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); & > :first-child { grid-row: 1 / span 2; } }
+}
+@utility link { text-decoration: underline; text-decoration-thickness: 2px; &:hover { text-decoration-thickness: 4px; } }
+/* a marker stroke behind a word */
+@utility marker {
+  background: linear-gradient(var(--color-marigold), var(--color-marigold)) no-repeat 0 72% / 0 46%; text-decoration: none; transition: background-size 0.45s var(--ease-slow);
+  &:hover, &[aria-current] { background-size: 100% 46%; }
+}
+/* a length of rope, used for sequences */
+@utility rope {
+  height: 9px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath fill='%232f1f17' d='M0 1h14v7H0z'/%3E%3Cpath d='M-3 9C1 7 3 2 7 0M4 9c4-2 6-7 10-9M11 9c4-2 6-7 10-9' fill='none' stroke='%23c3d6da' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x left center / 14px 9px;
+}
+/* a turned pull that slides on its rail */
+@utility bead {
+  appearance: none; width: 100%; height: 44px; background: none; cursor: grab;
+  &::-webkit-slider-runnable-track { height: 4px; background: var(--color-cocoa); border-radius: 2px; }
+  &::-moz-range-track { height: 4px; background: var(--color-cocoa); border-radius: 2px; }
+  &::-webkit-slider-thumb { appearance: none; width: 30px; height: 30px; margin-top: -13px; border-radius: 50%; background: var(--color-marigold); border: 3px solid var(--color-ink); }
+  &::-moz-range-thumb { width: 26px; height: 26px; border: 3px solid var(--color-ink); border-radius: 50%; background: var(--color-marigold); }
+}
+@utility field {
+  width: 100%; min-height: 52px; padding: 12px 14px; background: var(--color-paper); border: 1px solid var(--color-edge); border-radius: var(--radius-md); font-size: 1.0625rem;
+  &:focus { outline: 2px solid var(--color-ink); outline-offset: 1px; }
+}
+@utility field-select {
+  appearance: none; padding-right: 40px; background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(-45deg, transparent 50%, currentColor 50%);
+  background-size: 6px 6px; background-position: right 20px center, right 14px center; background-repeat: no-repeat;
+}
+/* a blank to fill in: ink on a marigold marker stroke */
+@utility blank {
+  appearance: none; display: inline-block; height: 1.34em; line-height: 1.34em; vertical-align: baseline; max-width: 100%; padding: 0 0.2em; color: var(--color-ink); background: var(--color-marigold); border: 0; border-radius: 2px; font-family: inherit; font-size: inherit; font-weight: inherit; letter-spacing: inherit; field-sizing: content; cursor: pointer; text-overflow: ellipsis;
+  &:hover { background: color-mix(in oklab, var(--color-marigold) 86%, white); }
+  & option { font: 400 1rem var(--font-sans); color: var(--color-ink); background: #fff; }
+}
+@layer components {
+  .prose { max-width: var(--container-read); }
+  .prose > * + * { margin-top: 1em; } .prose h2 { font-size: clamp(1.5rem, 2.2vw, 1.95rem); margin-top: 1.7em; } .prose h2 + * { margin-top: 0.55em; }
+  .prose ul { padding-left: 1.2em; list-style: disc; } .prose li { margin: 0.35em 0; } .prose li::marker { color: var(--color-edge); }
+  .prose a { text-decoration: underline; text-decoration-color: var(--color-marigold); text-decoration-thickness: 2px; }
+  .sheet { width: 100%; border-collapse: collapse; } .sheet th, .sheet td { text-align: left; padding: 13px 16px 13px 0; border-bottom: 1px solid var(--color-line); vertical-align: top; } .sheet th { font-weight: 500; } .sheet :is(th, td).r { text-align: right; font-variant-numeric: tabular-nums; } .sheet :is(th, td):last-child { padding-right: 0; }
+  .sheet caption { text-align: left; color: var(--color-soft); padding-bottom: 8px; }
+  @media (width < 40rem) { .sheet { font-size: 0.96rem; } .sheet th, .sheet td { padding: 11px 10px 11px 0; } }
+}
+/* the header sits on the photograph on pages that open with one */
+body:has([data-ground]) header.top { background: var(--color-shell); }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
+@media print { header.top, footer { display: none; } }
